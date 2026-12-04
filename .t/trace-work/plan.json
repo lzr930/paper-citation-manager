@@ -1,0 +1,3008 @@
+{
+  "slots": [
+    {
+      "slot_id": "c001",
+      "kind": "author_year",
+      "block_id": "b0004",
+      "sid": "b0004s01",
+      "span": [
+        249,
+        318
+      ],
+      "absolute": [
+        492,
+        561
+      ],
+      "items": [
+        {
+          "text": "Cheenpracha et al., 2006",
+          "status": "resolved",
+          "record_id": "rec-0011",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Cheenpracha",
+                2006
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2006
+        },
+        {
+          "text": "Godara et al., 2024",
+          "status": "resolved",
+          "record_id": "rec-0035",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Godara",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        },
+        {
+          "text": "Turani et al., 2024",
+          "status": "resolved",
+          "record_id": "rec-0018",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Turani",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        }
+      ],
+      "records": [
+        "rec-0011",
+        "rec-0035",
+        "rec-0018"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c002",
+      "kind": "author_year",
+      "block_id": "b0004",
+      "sid": "b0004s03",
+      "span": [
+        714,
+        763
+      ],
+      "absolute": [
+        957,
+        1006
+      ],
+      "items": [
+        {
+          "text": "Chimenti et al., 2010",
+          "status": "resolved",
+          "record_id": "rec-0022",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Chimenti",
+                2010
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2010
+        },
+        {
+          "text": "Sashidhara et al., 2010",
+          "status": "resolved",
+          "record_id": "rec-0023",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Sashidhara",
+                2010
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2010
+        }
+      ],
+      "records": [
+        "rec-0022",
+        "rec-0023"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c003",
+      "kind": "author_year",
+      "block_id": "b0006",
+      "sid": "b0006s01",
+      "span": [
+        401,
+        553
+      ],
+      "absolute": [
+        1990,
+        2142
+      ],
+      "items": [
+        {
+          "text": "Godara and Tripathi, 2024",
+          "status": "resolved",
+          "record_id": "rec-0035",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Godara",
+                "Tripathi",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        },
+        {
+          "text": "Dotta et al., 2025",
+          "status": "resolved",
+          "record_id": "rec-0021",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Dotta",
+                2025
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2025
+        },
+        {
+          "text": "Lahyani et al., 2013",
+          "status": "resolved",
+          "record_id": "rec-0032",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Lahyani",
+                2013
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2013
+        },
+        {
+          "text": "Qian et al., 2011",
+          "status": "resolved",
+          "record_id": "rec-0026",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Qian",
+                2011
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2011
+        },
+        {
+          "text": "Shen et al., 2008",
+          "status": "resolved",
+          "record_id": "rec-0028",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Shen",
+                2008
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2008
+        },
+        {
+          "text": "Tedesco et al., 2026",
+          "status": "resolved",
+          "record_id": "rec-0033",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Tedesco",
+                2026
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2026
+        },
+        {
+          "text": "Yadav and Wagh, 2020",
+          "status": "resolved",
+          "record_id": "rec-0014",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Yadav",
+                "Wagh",
+                2020
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2020
+        }
+      ],
+      "records": [
+        "rec-0035",
+        "rec-0021",
+        "rec-0032",
+        "rec-0026",
+        "rec-0028",
+        "rec-0033",
+        "rec-0014"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c004",
+      "kind": "author_year",
+      "block_id": "b0007",
+      "sid": "b0007s04",
+      "span": [
+        773,
+        793
+      ],
+      "absolute": [
+        3380,
+        3400
+      ],
+      "items": [
+        {
+          "text": "Adhi et al., 2034",
+          "status": "unresolved",
+          "record_id": null,
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "adhi",
+                2034
+              ],
+              "detail": "looked up Adhi / 2034"
+            }
+          ],
+          "reason": "no record in the library has this author surname and year",
+          "year_tolerance": null,
+          "cited_year": null
+        }
+      ],
+      "records": [],
+      "status": "needs_review",
+      "inserted": false
+    },
+    {
+      "slot_id": "c005",
+      "kind": "author_year",
+      "block_id": "b0008",
+      "sid": "b0008s03",
+      "span": [
+        690,
+        738
+      ],
+      "absolute": [
+        4093,
+        4141
+      ],
+      "items": [
+        {
+          "text": "Organic Syntheses, 1922",
+          "status": "resolved",
+          "record_id": "rec-0001",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "group_author",
+              "matched": [
+                "Organic Syntheses"
+              ],
+              "detail": "the display name matches the container/title of the record"
+            }
+          ],
+          "reason": "matched as a group or corporate author",
+          "year_tolerance": null,
+          "cited_year": null
+        },
+        {
+          "text": "Yadav and Wagh, 2020",
+          "status": "resolved",
+          "record_id": "rec-0014",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Yadav",
+                "Wagh",
+                2020
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2020
+        }
+      ],
+      "records": [
+        "rec-0001",
+        "rec-0014"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c006",
+      "kind": "author_year",
+      "block_id": "b0010",
+      "sid": "b0010s03",
+      "span": [
+        437,
+        477
+      ],
+      "absolute": [
+        5121,
+        5161
+      ],
+      "items": [
+        {
+          "text": "Constable et al., 2002",
+          "status": "resolved",
+          "record_id": "rec-0005",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Constable",
+                2002
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2002
+        },
+        {
+          "text": "Sheldon, 2018",
+          "status": "resolved",
+          "record_id": "rec-0012",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Sheldon",
+                2018
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "disambiguated by title overlap with the sentence",
+          "year_tolerance": null,
+          "cited_year": 2018
+        }
+      ],
+      "records": [
+        "rec-0005",
+        "rec-0012"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c007",
+      "kind": "author_year",
+      "block_id": "b0011",
+      "sid": "b0011s02",
+      "span": [
+        268,
+        297
+      ],
+      "absolute": [
+        5432,
+        5461
+      ],
+      "items": [
+        {
+          "text": "Sheldon, 2018",
+          "status": "resolved",
+          "record_id": "rec-0012",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Sheldon",
+                2018
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "disambiguated by title overlap with the sentence",
+          "year_tolerance": null,
+          "cited_year": 2018
+        },
+        {
+          "text": "Trost, 1991",
+          "status": "resolved",
+          "record_id": "rec-0006",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Trost",
+                1991
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 1991
+        }
+      ],
+      "records": [
+        "rec-0012",
+        "rec-0006"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c008",
+      "kind": "author_year",
+      "block_id": "b0011",
+      "sid": "b0011s03",
+      "span": [
+        475,
+        495
+      ],
+      "absolute": [
+        5639,
+        5659
+      ],
+      "items": [
+        {
+          "text": "Prat et al., 2011",
+          "status": "unresolved",
+          "record_id": null,
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "prat",
+                2011
+              ],
+              "detail": "looked up Prat / 2011"
+            }
+          ],
+          "reason": "no record in the library has this author surname and year",
+          "year_tolerance": null,
+          "cited_year": null
+        }
+      ],
+      "records": [],
+      "status": "needs_review",
+      "inserted": false
+    },
+    {
+      "slot_id": "c009",
+      "kind": "author_year",
+      "block_id": "b0011",
+      "sid": "b0011s05",
+      "span": [
+        777,
+        793
+      ],
+      "absolute": [
+        5941,
+        5957
+      ],
+      "items": [
+        {
+          "text": "Sheldon, 2017",
+          "status": "resolved",
+          "record_id": "rec-0012",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Sheldon",
+                2017
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "disambiguated by title overlap with the sentence",
+          "year_tolerance": null,
+          "cited_year": 2017
+        }
+      ],
+      "records": [
+        "rec-0012"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c010",
+      "kind": "author_year",
+      "block_id": "b0012",
+      "sid": "b0012s04",
+      "span": [
+        549,
+        589
+      ],
+      "absolute": [
+        6509,
+        6549
+      ],
+      "items": [
+        {
+          "text": "Constable et al., 2002",
+          "status": "resolved",
+          "record_id": "rec-0005",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Constable",
+                2002
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2002
+        },
+        {
+          "text": "Sheldon, 2018",
+          "status": "resolved",
+          "record_id": "rec-0013",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Sheldon",
+                2018
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "disambiguated by title overlap with the sentence",
+          "year_tolerance": null,
+          "cited_year": 2018
+        }
+      ],
+      "records": [
+        "rec-0005",
+        "rec-0013"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c011",
+      "kind": "author_year",
+      "block_id": "b0014",
+      "sid": "b0014s01",
+      "span": [
+        163,
+        210
+      ],
+      "absolute": [
+        7118,
+        7165
+      ],
+      "items": [
+        {
+          "text": "Martínez et al., 2022",
+          "status": "resolved",
+          "record_id": "rec-0002",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Martínez",
+                2022
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2022
+        },
+        {
+          "text": "Van Aken et al., 2006",
+          "status": "resolved",
+          "record_id": "rec-0029",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Van Aken",
+                2006
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2006
+        }
+      ],
+      "records": [
+        "rec-0002",
+        "rec-0029"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c012",
+      "kind": "author_year",
+      "block_id": "b0014",
+      "sid": "b0014s03",
+      "span": [
+        720,
+        743
+      ],
+      "absolute": [
+        7675,
+        7698
+      ],
+      "items": [
+        {
+          "text": "McElroy et al., 2015",
+          "status": "resolved",
+          "record_id": "rec-0017",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "McElroy",
+                2015
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2015
+        }
+      ],
+      "records": [
+        "rec-0017"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c013",
+      "kind": "author_year",
+      "block_id": "b0015",
+      "sid": "b0015s03",
+      "span": [
+        663,
+        683
+      ],
+      "absolute": [
+        8673,
+        8693
+      ],
+      "items": [
+        {
+          "text": "Adhi et al., 2024",
+          "status": "resolved",
+          "record_id": "rec-0019",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Adhi",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        }
+      ],
+      "records": [
+        "rec-0019"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c014",
+      "kind": "author_year",
+      "block_id": "b0024",
+      "sid": "b0024s02",
+      "span": [
+        410,
+        427
+      ],
+      "absolute": [
+        13213,
+        13230
+      ],
+      "items": [
+        {
+          "text": "Mulugeta, 2022",
+          "status": "resolved",
+          "record_id": "rec-0010",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Mulugeta",
+                2022
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2022
+        }
+      ],
+      "records": [
+        "rec-0010"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c015",
+      "kind": "author_year",
+      "block_id": "b0024",
+      "sid": "b0024s03",
+      "span": [
+        592,
+        641
+      ],
+      "absolute": [
+        13395,
+        13444
+      ],
+      "items": [
+        {
+          "text": "Lahyani et al., 2013",
+          "status": "resolved",
+          "record_id": "rec-0032",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Lahyani",
+                2013
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2013
+        },
+        {
+          "text": "Narender and Reddy, 2007",
+          "status": "resolved",
+          "record_id": "rec-0025",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Narender",
+                "Reddy",
+                2007
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2007
+        }
+      ],
+      "records": [
+        "rec-0032",
+        "rec-0025"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c016",
+      "kind": "author_year",
+      "block_id": "b0025",
+      "sid": "b0025s02",
+      "span": [
+        284,
+        290
+      ],
+      "absolute": [
+        13731,
+        13737
+      ],
+      "items": [
+        {
+          "text": "Syntheses, 1922",
+          "status": "resolved",
+          "record_id": "rec-0001",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "group_author",
+              "matched": [
+                "Syntheses"
+              ],
+              "detail": "the display name matches the container/title of the record"
+            }
+          ],
+          "reason": "matched as a group or corporate author",
+          "year_tolerance": null,
+          "cited_year": null
+        }
+      ],
+      "records": [
+        "rec-0001"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c017",
+      "kind": "author_year",
+      "block_id": "b0025",
+      "sid": "b0025s02",
+      "span": [
+        508,
+        556
+      ],
+      "absolute": [
+        13955,
+        14003
+      ],
+      "items": [
+        {
+          "text": "Organic Syntheses, 1922",
+          "status": "resolved",
+          "record_id": "rec-0001",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "group_author",
+              "matched": [
+                "Organic Syntheses"
+              ],
+              "detail": "the display name matches the container/title of the record"
+            }
+          ],
+          "reason": "matched as a group or corporate author",
+          "year_tolerance": null,
+          "cited_year": null
+        },
+        {
+          "text": "Yadav and Wagh, 2020",
+          "status": "resolved",
+          "record_id": "rec-0014",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Yadav",
+                "Wagh",
+                2020
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2020
+        }
+      ],
+      "records": [
+        "rec-0001",
+        "rec-0014"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c018",
+      "kind": "author_year",
+      "block_id": "b0030",
+      "sid": "b0030s02",
+      "span": [
+        466,
+        511
+      ],
+      "absolute": [
+        16927,
+        16972
+      ],
+      "items": [
+        {
+          "text": "Climent et al., 1995",
+          "status": "resolved",
+          "record_id": "rec-0039",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Climent",
+                1995
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 1995
+        },
+        {
+          "text": "Yadav and Wagh, 2020",
+          "status": "resolved",
+          "record_id": "rec-0014",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Yadav",
+                "Wagh",
+                2020
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2020
+        }
+      ],
+      "records": [
+        "rec-0039",
+        "rec-0014"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c019",
+      "kind": "author_year",
+      "block_id": "b0030",
+      "sid": "b0030s03",
+      "span": [
+        582,
+        588
+      ],
+      "absolute": [
+        17043,
+        17049
+      ],
+      "items": [
+        {
+          "text": "Lahyani et al., 2013",
+          "status": "resolved",
+          "record_id": "rec-0032",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Lahyani",
+                2013
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2013
+        }
+      ],
+      "records": [
+        "rec-0032"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c020",
+      "kind": "author_year",
+      "block_id": "b0031",
+      "sid": "b0031s01",
+      "span": [
+        15,
+        21
+      ],
+      "absolute": [
+        17282,
+        17288
+      ],
+      "items": [
+        {
+          "text": "Lahyani et al., 2013",
+          "status": "resolved",
+          "record_id": "rec-0032",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Lahyani",
+                2013
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2013
+        }
+      ],
+      "records": [
+        "rec-0032"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c021",
+      "kind": "author_year",
+      "block_id": "b0034",
+      "sid": "b0034s02",
+      "span": [
+        362,
+        404
+      ],
+      "absolute": [
+        18906,
+        18948
+      ],
+      "items": [
+        {
+          "text": "Yadav and Wagh, 2020",
+          "status": "resolved",
+          "record_id": "rec-0014",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Yadav",
+                "Wagh",
+                2020
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2020
+        },
+        {
+          "text": "Yang et al., 2016",
+          "status": "resolved",
+          "record_id": "rec-0031",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Yang",
+                2016
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2016
+        }
+      ],
+      "records": [
+        "rec-0014",
+        "rec-0031"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c022",
+      "kind": "author_year",
+      "block_id": "b0034",
+      "sid": "b0034s03",
+      "span": [
+        464,
+        470
+      ],
+      "absolute": [
+        19008,
+        19014
+      ],
+      "items": [
+        {
+          "text": "Tedesco et al., 2026",
+          "status": "resolved",
+          "record_id": "rec-0033",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Tedesco",
+                2026
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2026
+        }
+      ],
+      "records": [
+        "rec-0033"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c023",
+      "kind": "author_year",
+      "block_id": "b0035",
+      "sid": "b0035s01",
+      "span": [
+        15,
+        21
+      ],
+      "absolute": [
+        19194,
+        19200
+      ],
+      "items": [
+        {
+          "text": "Tedesco et al., 2026",
+          "status": "resolved",
+          "record_id": "rec-0033",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Tedesco",
+                2026
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2026
+        }
+      ],
+      "records": [
+        "rec-0033"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c024",
+      "kind": "author_year",
+      "block_id": "b0040",
+      "sid": "b0040s01",
+      "span": [
+        262,
+        341
+      ],
+      "absolute": [
+        21083,
+        21162
+      ],
+      "items": [
+        {
+          "text": "Adhi and Aqsha, 2024",
+          "status": "resolved",
+          "record_id": "rec-0019",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Adhi",
+                "Aqsha",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        },
+        {
+          "text": "Smith et al., 2014",
+          "status": "resolved",
+          "record_id": "rec-0007",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Smith",
+                2014
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2014
+        },
+        {
+          "text": "Welton, 1999",
+          "status": "resolved",
+          "record_id": "rec-0009",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Welton",
+                1999
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 1999
+        },
+        {
+          "text": "Yadav and Wagh, 2020",
+          "status": "resolved",
+          "record_id": "rec-0014",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Yadav",
+                "Wagh",
+                2020
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2020
+        }
+      ],
+      "records": [
+        "rec-0019",
+        "rec-0007",
+        "rec-0009",
+        "rec-0014"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c025",
+      "kind": "author_year",
+      "block_id": "b0040",
+      "sid": "b0040s02",
+      "span": [
+        480,
+        502
+      ],
+      "absolute": [
+        21301,
+        21323
+      ],
+      "items": [
+        {
+          "text": "Tiecco et al., 2016",
+          "status": "resolved",
+          "record_id": "rec-0027",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Tiecco",
+                2016
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2016
+        }
+      ],
+      "records": [
+        "rec-0027"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c026",
+      "kind": "author_year",
+      "block_id": "b0042",
+      "sid": "b0042s01",
+      "span": [
+        113,
+        119
+      ],
+      "absolute": [
+        22147,
+        22153
+      ],
+      "items": [
+        {
+          "text": "Dotta et al., 2025",
+          "status": "resolved",
+          "record_id": "rec-0021",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Dotta",
+                2025
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2025
+        }
+      ],
+      "records": [
+        "rec-0021"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c027",
+      "kind": "author_year",
+      "block_id": "b0046",
+      "sid": "b0046s03",
+      "span": [
+        649,
+        696
+      ],
+      "absolute": [
+        23765,
+        23812
+      ],
+      "items": [
+        {
+          "text": "Hessel et al., 2005",
+          "status": "resolved",
+          "record_id": "rec-0008",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Hessel",
+                2005
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2005
+        },
+        {
+          "text": "Plutschack et al., 2017",
+          "status": "resolved",
+          "record_id": "rec-0004",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Plutschack",
+                2017
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2017
+        }
+      ],
+      "records": [
+        "rec-0008",
+        "rec-0004"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c028",
+      "kind": "author_year",
+      "block_id": "b0046",
+      "sid": "b0046s04",
+      "span": [
+        726,
+        732
+      ],
+      "absolute": [
+        23842,
+        23848
+      ],
+      "items": [
+        {
+          "text": "Pucihar et al., 2025",
+          "status": "resolved",
+          "record_id": "rec-0030",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Pucihar",
+                2025
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2025
+        }
+      ],
+      "records": [
+        "rec-0030"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c029",
+      "kind": "author_year",
+      "block_id": "b0051",
+      "sid": "b0051s02",
+      "span": [
+        140,
+        146
+      ],
+      "absolute": [
+        25459,
+        25465
+      ],
+      "items": [
+        {
+          "text": "Turani et al., 2024",
+          "status": "resolved",
+          "record_id": "rec-0018",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Turani",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        }
+      ],
+      "records": [
+        "rec-0018"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c030",
+      "kind": "author_year",
+      "block_id": "b0055",
+      "sid": "b0055s02",
+      "span": [
+        149,
+        155
+      ],
+      "absolute": [
+        26529,
+        26535
+      ],
+      "items": [
+        {
+          "text": "Calvino et al., 2006",
+          "status": "resolved",
+          "record_id": "rec-0015",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Calvino",
+                2006
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2006
+        }
+      ],
+      "records": [
+        "rec-0015"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c031",
+      "kind": "author_year",
+      "block_id": "b0059",
+      "sid": "b0059s02",
+      "span": [
+        116,
+        122
+      ],
+      "absolute": [
+        27418,
+        27424
+      ],
+      "items": [
+        {
+          "text": "Adnan et al., 2020",
+          "status": "resolved",
+          "record_id": "rec-0024",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Adnan",
+                2020
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2020
+        }
+      ],
+      "records": [
+        "rec-0024"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c032",
+      "kind": "author_year",
+      "block_id": "b0063",
+      "sid": "b0063s03",
+      "span": [
+        348,
+        374
+      ],
+      "absolute": [
+        28541,
+        28567
+      ],
+      "items": [
+        {
+          "text": "Organic Syntheses, 1922",
+          "status": "resolved",
+          "record_id": "rec-0001",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "group_author",
+              "matched": [
+                "Organic Syntheses"
+              ],
+              "detail": "the display name matches the container/title of the record"
+            }
+          ],
+          "reason": "matched as a group or corporate author",
+          "year_tolerance": null,
+          "cited_year": null
+        }
+      ],
+      "records": [
+        "rec-0001"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c033",
+      "kind": "author_year",
+      "block_id": "b0064",
+      "sid": "b0064s01",
+      "span": [
+        142,
+        178
+      ],
+      "absolute": [
+        28980,
+        29016
+      ],
+      "items": [
+        {
+          "text": "Trost, 1991",
+          "status": "resolved",
+          "record_id": "rec-0006",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Trost",
+                1991
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 1991
+        },
+        {
+          "text": "Yadav and Wagh, 2020",
+          "status": "resolved",
+          "record_id": "rec-0014",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Yadav",
+                "Wagh",
+                2020
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2020
+        }
+      ],
+      "records": [
+        "rec-0006",
+        "rec-0014"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c034",
+      "kind": "author_year",
+      "block_id": "b0065",
+      "sid": "b0065s02",
+      "span": [
+        151,
+        157
+      ],
+      "absolute": [
+        29349,
+        29355
+      ],
+      "items": [
+        {
+          "text": "Syntheses, 1922",
+          "status": "resolved",
+          "record_id": "rec-0001",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "group_author",
+              "matched": [
+                "Syntheses"
+              ],
+              "detail": "the display name matches the container/title of the record"
+            }
+          ],
+          "reason": "matched as a group or corporate author",
+          "year_tolerance": null,
+          "cited_year": null
+        }
+      ],
+      "records": [
+        "rec-0001"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c035",
+      "kind": "author_year",
+      "block_id": "b0065",
+      "sid": "b0065s03",
+      "span": [
+        422,
+        428
+      ],
+      "absolute": [
+        29620,
+        29626
+      ],
+      "items": [
+        {
+          "text": "Adnan et al., 2020",
+          "status": "resolved",
+          "record_id": "rec-0024",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Adnan",
+                2020
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2020
+        }
+      ],
+      "records": [
+        "rec-0024"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c036",
+      "kind": "author_year",
+      "block_id": "b0065",
+      "sid": "b0065s03",
+      "span": [
+        546,
+        552
+      ],
+      "absolute": [
+        29744,
+        29750
+      ],
+      "items": [
+        {
+          "text": "Tedesco et al., 2026",
+          "status": "resolved",
+          "record_id": "rec-0033",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Tedesco",
+                2026
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2026
+        }
+      ],
+      "records": [
+        "rec-0033"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c037",
+      "kind": "author_year",
+      "block_id": "b0067",
+      "sid": "b0067s01",
+      "span": [
+        57,
+        63
+      ],
+      "absolute": [
+        30184,
+        30190
+      ],
+      "items": [
+        {
+          "text": "Tedesco et al., 2026",
+          "status": "resolved",
+          "record_id": "rec-0033",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Tedesco",
+                2026
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2026
+        }
+      ],
+      "records": [
+        "rec-0033"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c038",
+      "kind": "author_year",
+      "block_id": "b0067",
+      "sid": "b0067s01",
+      "span": [
+        245,
+        251
+      ],
+      "absolute": [
+        30372,
+        30378
+      ],
+      "items": [
+        {
+          "text": "Turani et al., 2024",
+          "status": "resolved",
+          "record_id": "rec-0018",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Turani",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        }
+      ],
+      "records": [
+        "rec-0018"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c039",
+      "kind": "author_year",
+      "block_id": "b0067",
+      "sid": "b0067s02",
+      "span": [
+        340,
+        346
+      ],
+      "absolute": [
+        30467,
+        30473
+      ],
+      "items": [
+        {
+          "text": "Lahyani et al., 2013",
+          "status": "resolved",
+          "record_id": "rec-0032",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Lahyani",
+                2013
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2013
+        }
+      ],
+      "records": [
+        "rec-0032"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c040",
+      "kind": "author_year",
+      "block_id": "b0068",
+      "sid": "b0068s02",
+      "span": [
+        246,
+        252
+      ],
+      "absolute": [
+        31142,
+        31148
+      ],
+      "items": [
+        {
+          "text": "Dotta et al., 2025",
+          "status": "resolved",
+          "record_id": "rec-0021",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Dotta",
+                2025
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2025
+        }
+      ],
+      "records": [
+        "rec-0021"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c041",
+      "kind": "author_year",
+      "block_id": "b0068",
+      "sid": "b0068s02",
+      "span": [
+        367,
+        373
+      ],
+      "absolute": [
+        31263,
+        31269
+      ],
+      "items": [
+        {
+          "text": "Lahyani et al., 2013",
+          "status": "resolved",
+          "record_id": "rec-0032",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Lahyani",
+                2013
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2013
+        }
+      ],
+      "records": [
+        "rec-0032"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c042",
+      "kind": "author_year",
+      "block_id": "b0068",
+      "sid": "b0068s02",
+      "span": [
+        445,
+        451
+      ],
+      "absolute": [
+        31341,
+        31347
+      ],
+      "items": [
+        {
+          "text": "Calvino et al., 2006",
+          "status": "resolved",
+          "record_id": "rec-0015",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Calvino",
+                2006
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2006
+        }
+      ],
+      "records": [
+        "rec-0015"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c043",
+      "kind": "author_year",
+      "block_id": "b0068",
+      "sid": "b0068s02",
+      "span": [
+        494,
+        500
+      ],
+      "absolute": [
+        31390,
+        31396
+      ],
+      "items": [
+        {
+          "text": "Tedesco et al., 2026",
+          "status": "resolved",
+          "record_id": "rec-0033",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Tedesco",
+                2026
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2026
+        }
+      ],
+      "records": [
+        "rec-0033"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c044",
+      "kind": "author_year",
+      "block_id": "b0069",
+      "sid": "b0069s01",
+      "span": [
+        78,
+        84
+      ],
+      "absolute": [
+        31624,
+        31630
+      ],
+      "items": [
+        {
+          "text": "Turani et al., 2024",
+          "status": "resolved",
+          "record_id": "rec-0018",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Turani",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        }
+      ],
+      "records": [
+        "rec-0018"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c045",
+      "kind": "author_year",
+      "block_id": "b0069",
+      "sid": "b0069s02",
+      "span": [
+        538,
+        544
+      ],
+      "absolute": [
+        32084,
+        32090
+      ],
+      "items": [
+        {
+          "text": "McElroy et al., 2015",
+          "status": "resolved",
+          "record_id": "rec-0017",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "McElroy",
+                2015
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2015
+        }
+      ],
+      "records": [
+        "rec-0017"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c046",
+      "kind": "author_year",
+      "block_id": "b0069",
+      "sid": "b0069s03",
+      "span": [
+        808,
+        814
+      ],
+      "absolute": [
+        32354,
+        32360
+      ],
+      "items": [
+        {
+          "text": "Dotta et al., 2025",
+          "status": "resolved",
+          "record_id": "rec-0021",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Dotta",
+                2025
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2025
+        }
+      ],
+      "records": [
+        "rec-0021"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c047",
+      "kind": "author_year",
+      "block_id": "b0070",
+      "sid": "b0070s04",
+      "span": [
+        641,
+        647
+      ],
+      "absolute": [
+        33059,
+        33065
+      ],
+      "items": [
+        {
+          "text": "Henderson et al., 2011",
+          "status": "resolved",
+          "record_id": "rec-0034",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Henderson",
+                2011
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2011
+        }
+      ],
+      "records": [
+        "rec-0034"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c048",
+      "kind": "author_year",
+      "block_id": "b0071",
+      "sid": "b0071s02",
+      "span": [
+        207,
+        230
+      ],
+      "absolute": [
+        33312,
+        33335
+      ],
+      "items": [
+        {
+          "text": "Lahyani et al., 2013",
+          "status": "resolved",
+          "record_id": "rec-0032",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Lahyani",
+                2013
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2013
+        }
+      ],
+      "records": [
+        "rec-0032"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c049",
+      "kind": "author_year",
+      "block_id": "b0071",
+      "sid": "b0071s02",
+      "span": [
+        260,
+        282
+      ],
+      "absolute": [
+        33365,
+        33387
+      ],
+      "items": [
+        {
+          "text": "Turani et al., 2024",
+          "status": "resolved",
+          "record_id": "rec-0018",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Turani",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        }
+      ],
+      "records": [
+        "rec-0018"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c050",
+      "kind": "author_year",
+      "block_id": "b0071",
+      "sid": "b0071s02",
+      "span": [
+        380,
+        403
+      ],
+      "absolute": [
+        33485,
+        33508
+      ],
+      "items": [
+        {
+          "text": "Tedesco et al., 2026",
+          "status": "resolved",
+          "record_id": "rec-0033",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Tedesco",
+                2026
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2026
+        }
+      ],
+      "records": [
+        "rec-0033"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c051",
+      "kind": "author_year",
+      "block_id": "b0071",
+      "sid": "b0071s03",
+      "span": [
+        493,
+        499
+      ],
+      "absolute": [
+        33598,
+        33604
+      ],
+      "items": [
+        {
+          "text": "Dotta et al., 2025",
+          "status": "resolved",
+          "record_id": "rec-0021",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Dotta",
+                2025
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2025
+        }
+      ],
+      "records": [
+        "rec-0021"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c052",
+      "kind": "author_year",
+      "block_id": "b0074",
+      "sid": "b0074s01",
+      "span": [
+        106,
+        112
+      ],
+      "absolute": [
+        35039,
+        35045
+      ],
+      "items": [
+        {
+          "text": "Turani et al., 2024",
+          "status": "resolved",
+          "record_id": "rec-0018",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Turani",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        }
+      ],
+      "records": [
+        "rec-0018"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c053",
+      "kind": "author_year",
+      "block_id": "b0074",
+      "sid": "b0074s02",
+      "span": [
+        324,
+        330
+      ],
+      "absolute": [
+        35257,
+        35263
+      ],
+      "items": [
+        {
+          "text": "Lahyani et al., 2013",
+          "status": "resolved",
+          "record_id": "rec-0032",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Lahyani",
+                2013
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2013
+        }
+      ],
+      "records": [
+        "rec-0032"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c054",
+      "kind": "author_year",
+      "block_id": "b0076",
+      "sid": "b0076s01",
+      "span": [
+        50,
+        56
+      ],
+      "absolute": [
+        35983,
+        35989
+      ],
+      "items": [
+        {
+          "text": "Dotta et al., 2025",
+          "status": "resolved",
+          "record_id": "rec-0021",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Dotta",
+                2025
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2025
+        }
+      ],
+      "records": [
+        "rec-0021"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c055",
+      "kind": "author_year",
+      "block_id": "b0076",
+      "sid": "b0076s02",
+      "span": [
+        183,
+        206
+      ],
+      "absolute": [
+        36116,
+        36139
+      ],
+      "items": [
+        {
+          "text": "Lahyani et al., 2013",
+          "status": "resolved",
+          "record_id": "rec-0032",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Lahyani",
+                2013
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2013
+        }
+      ],
+      "records": [
+        "rec-0032"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c056",
+      "kind": "author_year",
+      "block_id": "b0076",
+      "sid": "b0076s03",
+      "span": [
+        408,
+        414
+      ],
+      "absolute": [
+        36341,
+        36347
+      ],
+      "items": [
+        {
+          "text": "Tedesco et al., 2026",
+          "status": "resolved",
+          "record_id": "rec-0033",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Tedesco",
+                2026
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2026
+        }
+      ],
+      "records": [
+        "rec-0033"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c057",
+      "kind": "author_year",
+      "block_id": "b0076",
+      "sid": "b0076s04",
+      "span": [
+        672,
+        678
+      ],
+      "absolute": [
+        36605,
+        36611
+      ],
+      "items": [
+        {
+          "text": "Calvino et al., 2006",
+          "status": "resolved",
+          "record_id": "rec-0015",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Calvino",
+                2006
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2006
+        }
+      ],
+      "records": [
+        "rec-0015"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c058",
+      "kind": "author_year",
+      "block_id": "b0076",
+      "sid": "b0076s05",
+      "span": [
+        837,
+        843
+      ],
+      "absolute": [
+        36770,
+        36776
+      ],
+      "items": [
+        {
+          "text": "Adnan et al., 2020",
+          "status": "resolved",
+          "record_id": "rec-0024",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Adnan",
+                2020
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2020
+        }
+      ],
+      "records": [
+        "rec-0024"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c059",
+      "kind": "author_year",
+      "block_id": "b0076",
+      "sid": "b0076s06",
+      "span": [
+        1056,
+        1062
+      ],
+      "absolute": [
+        36989,
+        36995
+      ],
+      "items": [
+        {
+          "text": "Turani et al., 2024",
+          "status": "resolved",
+          "record_id": "rec-0018",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Turani",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        }
+      ],
+      "records": [
+        "rec-0018"
+      ],
+      "status": "resolved",
+      "inserted": false
+    },
+    {
+      "slot_id": "c060",
+      "kind": "author_year",
+      "block_id": "b0087",
+      "sid": "b0087s01",
+      "span": [
+        234,
+        282
+      ],
+      "absolute": [
+        44073,
+        44121
+      ],
+      "items": [
+        {
+          "text": "Kernaghan et al., 2024",
+          "status": "resolved",
+          "record_id": "rec-0036",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Kernaghan",
+                2024
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2024
+        },
+        {
+          "text": "Martínez et al., 2022",
+          "status": "resolved",
+          "record_id": "rec-0002",
+          "candidates": [],
+          "basis": [
+            {
+              "signal": "surname_year",
+              "matched": [
+                "Martínez",
+                2022
+              ],
+              "detail": "author and year resolve to exactly one record"
+            }
+          ],
+          "reason": "unique record for this author surname and year",
+          "year_tolerance": null,
+          "cited_year": 2022
+        }
+      ],
+      "records": [
+        "rec-0036",
+        "rec-0002"
+      ],
+      "status": "resolved",
+      "inserted": false
+    }
+  ],
+  "numbering": {
+    "system": "numeric",
+    "order": [
+      "rec-0011",
+      "rec-0035",
+      "rec-0018",
+      "rec-0022",
+      "rec-0023",
+      "rec-0021",
+      "rec-0032",
+      "rec-0026",
+      "rec-0028",
+      "rec-0033",
+      "rec-0014",
+      "rec-0001",
+      "rec-0005",
+      "rec-0012",
+      "rec-0006",
+      "rec-0013",
+      "rec-0002",
+      "rec-0029",
+      "rec-0017",
+      "rec-0019",
+      "rec-0010",
+      "rec-0025",
+      "rec-0039",
+      "rec-0031",
+      "rec-0007",
+      "rec-0009",
+      "rec-0027",
+      "rec-0008",
+      "rec-0004",
+      "rec-0030",
+      "rec-0015",
+      "rec-0024",
+      "rec-0034",
+      "rec-0036"
+    ],
+    "numbers": {
+      "rec-0011": 1,
+      "rec-0035": 2,
+      "rec-0018": 3,
+      "rec-0022": 4,
+      "rec-0023": 5,
+      "rec-0021": 6,
+      "rec-0032": 7,
+      "rec-0026": 8,
+      "rec-0028": 9,
+      "rec-0033": 10,
+      "rec-0014": 11,
+      "rec-0001": 12,
+      "rec-0005": 13,
+      "rec-0012": 14,
+      "rec-0006": 15,
+      "rec-0013": 16,
+      "rec-0002": 17,
+      "rec-0029": 18,
+      "rec-0017": 19,
+      "rec-0019": 20,
+      "rec-0010": 21,
+      "rec-0025": 22,
+      "rec-0039": 23,
+      "rec-0031": 24,
+      "rec-0007": 25,
+      "rec-0009": 26,
+      "rec-0027": 27,
+      "rec-0008": 28,
+      "rec-0004": 29,
+      "rec-0030": 30,
+      "rec-0015": 31,
+      "rec-0024": 32,
+      "rec-0034": 33,
+      "rec-0036": 34
+    }
+  },
+  "inserted": [],
+  "unresolved": [
+    {
+      "text": "Adhi et al., 2034",
+      "status": "unresolved",
+      "record_id": null,
+      "candidates": [],
+      "basis": [
+        {
+          "signal": "surname_year",
+          "matched": [
+            "adhi",
+            2034
+          ],
+          "detail": "looked up Adhi / 2034"
+        }
+      ],
+      "reason": "no record in the library has this author surname and year",
+      "year_tolerance": null,
+      "cited_year": null
+    },
+    {
+      "text": "Prat et al., 2011",
+      "status": "unresolved",
+      "record_id": null,
+      "candidates": [],
+      "basis": [
+        {
+          "signal": "surname_year",
+          "matched": [
+            "prat",
+            2011
+          ],
+          "detail": "looked up Prat / 2011"
+        }
+      ],
+      "reason": "no record in the library has this author surname and year",
+      "year_tolerance": null,
+      "cited_year": null
+    }
+  ],
+  "stats": {
+    "slots": 60,
+    "inserted": 0,
+    "resolved_items": 82,
+    "unresolved_items": 2,
+    "slots_needing_review": 2
+  }
+}

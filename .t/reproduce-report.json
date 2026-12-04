@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "name": "budget: resource files",
+      "ok": true,
+      "detail": "38 resources + 18 example outputs (cap 50 on resources)"
+    },
+    {
+      "name": "budget: total size",
+      "ok": true,
+      "detail": "455 KB of 2048 KB"
+    },
+    {
+      "name": "budget: largest file",
+      "ok": true,
+      "detail": "111 KB max"
+    },
+    {
+      "name": "budget: no symlinks",
+      "ok": true,
+      "detail": "0 symlinks"
+    },
+    {
+      "name": "budget: utf-8 readable",
+      "ok": true,
+      "detail": "55 text files read"
+    },
+    {
+      "name": "syntax: python compiles",
+      "ok": true,
+      "detail": "16 modules"
+    },
+    {
+      "name": "deterministic: two runs",
+      "ok": true,
+      "detail": "15 files identical"
+    },
+    {
+      "name": "example: committed output",
+      "ok": true,
+      "detail": "15 artefacts match"
+    },
+    {
+      "name": "selfcheck: audit + tampers",
+      "ok": true,
+      "detail": "27/27 checks passed"
+    },
+    {
+      "name": "docx: opens and parses",
+      "ok": true,
+      "detail": "6 parts, 142 paragraphs, 60 superscript runs"
+    },
+    {
+      "name": "baseline: naive comparison",
+      "ok": true,
+      "detail": "table in .baseline/baseline.json"
+    }
+  ],
+  "passed": 11,
+  "total": 11,
+  "built_at": "2026-12-04T00:00:00Z"
+}

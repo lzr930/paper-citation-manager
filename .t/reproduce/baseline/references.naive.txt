@@ -1,0 +1,27 @@
+[1] Cheenpracha, Sarot. Anti-HIV-1 protease activity of compounds from Boesenbergia pandurata. Bioorganic &amp; Medicinal Chemistry, 2006.
+[2] Godara, Rajni. Rapid synthesis and antifungal evaluation of prenylated chalcones: A structure-activity relationship and molecular docking study. Results in Chemistry, 2024.
+[3] Turani, Ornella. Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach. ChemMedChem, 2024.
+[4] Chimenti, Franco. A new series of flavones, thioflavones, and flavanones as selective monoamine oxidase-B inhibitors. Bioorganic &amp; Medicinal Chemistry, 2010.
+[5] Sashidhara, Koneni V.. Synthesis and in vitro evaluation of novel coumarin–chalcone hybrids as potential anticancer agents. Bioorganic &amp; Medicinal Chemistry Letters, 2010.
+[6] Dotta, Davide. Chalcone Synthesis by Green Claisen–Schmidt Reaction in Cationic and Nonionic Micellar Media. The Journal of Organic Chemistry, 2025.
+[7] Lahyani, Achraf. Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation. Ultrasonics Sonochemistry, 2013.
+[8] Qian, Hua. Synthesis of Chalcones via Claisen-Schmidt Reaction Catalyzed by Sulfonic Acid-Functional Ionic Liquids. Industrial &amp; Engineering Chemistry Research, 2011.
+[9] Shen, Jianghan. Brønsted acidic ionic liquids as dual catalyst and solvent for environmentally friendly synthesis of chalcone. Journal of Molecular Catalysis A: Chemical, 2008.
+[10] Tedesco, Laura. Sustainable route to antiviral furano-chalcones <i>via</i> microwave-assisted solvent-free synthesis with recyclable MgO. Green Chemistry, 2026.
+[11] Yadav, Ganapati D.. Claisen‐Schmidt Condensation using Green Catalytic Processes: A Critical Review. ChemistrySelect, 2020.
+[12] Constable, David J. C.. Metrics to ‘green’ chemistry—which are the best?. Green Chem., 2002.
+[13] Trost, BM. The Atom Economy—A Search for Synthetic Efficiency. Science, 1991.
+[14] Sheldon, Roger A.. The E factor 25 years on: the rise of green chemistry and sustainability. Green Chemistry, 2017.
+[15] Martínez, Joel. Green Chemistry Metrics, A Review. Processes, 2022.
+[16] McElroy, C. Robert. Towards a holistic approach to metrics for the 21st century pharmaceutical industry. Green Chemistry, 2015.
+[17] Adhi, T. P.. Comparative studies on thermal, microwave‐assisted, and ultrasound‐promoted preparations. Green chemical synthesis with microwaves and ultrasound, 2024.
+[18] Mulugeta, Dinka. A Review of Synthesis Methods of Chalcones, Flavonoids, and Coumarins. Science Journal of Chemistry, 2022.
+[19] Narender, T.. A simple and highly efficient method for the synthesis of chalcones by using borontrifluoride-etherate. Tetrahedron Letters, 2007.
+[20] Climent, M.J.. Base Catalysis for Fine Chemicals Production: Claisen-Schmidt Condensation on Zeolites and Hydrotalcites for the Production of Chalcones and Flavanones of Pharmaceutical Interest. Journal of Catalysis, 1995.
+[21] Yang, Shuliang. Hierarchical flowerlike magnesium oxide hollow spheres with extremely high surface area for adsorption and catalysis. Journal of Materials Chemistry A, 2016.
+[22] Smith, Emma L.. Deep Eutectic Solvents (DESs) and Their Applications. Chemical Reviews, 2014.
+[23] Welton, Thomas. Room-Temperature Ionic Liquids. Solvents for Synthesis and Catalysis. Chemical Reviews, 1999.
+[24] Tiecco, Matteo. Carbon–carbon bond formation in acid deep eutectic solvent: chalcones synthesis via Claisen–Schmidt reaction. RSC Advances, 2016.
+[25] Hessel, Volker. Micromixers—a review on passive and active mixing principles. Chemical Engineering Science, 2005.
+[26] Plutschack, Matthew B.. The Hitchhiker’s Guide to Flow Chemistry. Chemical Reviews, 2017.
+[27] Kernaghan, Sarah M.. A tutorial review for research laboratories to support the vital path toward inherently sustainable and green synthetic chemistry. RSC Sustainability, 2024.

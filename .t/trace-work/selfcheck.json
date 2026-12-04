@@ -1,0 +1,147 @@
+{
+  "passed": 27,
+  "total": 27,
+  "checks": [
+    {
+      "name": "replay: audit is reproducible",
+      "ok": true,
+      "detail": "31 checks, 0 error, 4 warning"
+    },
+    {
+      "name": "outputs: hash manifest",
+      "ok": true,
+      "detail": "17 files, 0 bad"
+    },
+    {
+      "name": "outputs: every listed artifact exists",
+      "ok": true,
+      "detail": "12 listed, 18 on disk"
+    },
+    {
+      "name": "outputs: contract fields filled",
+      "ok": true,
+      "detail": "8 fields"
+    },
+    {
+      "name": "invariant: numbering is derived",
+      "ok": true,
+      "detail": "34 records, first [1, 2, 3, 4, 5]"
+    },
+    {
+      "name": "invariant: deletion renumbers",
+      "ok": true,
+      "detail": "removed c001 (1 records), 33 survivors renumbered 1..33"
+    },
+    {
+      "name": "invariant: insertion renumbers",
+      "ok": true,
+      "detail": "new record -> #1, 34 existing shifted"
+    },
+    {
+      "name": "invariant: markers carry their number",
+      "ok": true,
+      "detail": "40 markers spot-checked"
+    },
+    {
+      "name": "tamper: skipped number",
+      "ok": true,
+      "detail": "caught by LIST_MATCHES_MARKERS"
+    },
+    {
+      "name": "tamper: marker out of range",
+      "ok": true,
+      "detail": "caught by MARKER_RESOLVES"
+    },
+    {
+      "name": "tamper: dropped sentence",
+      "ok": true,
+      "detail": "caught by MANUSCRIPT_PRESERVED"
+    },
+    {
+      "name": "tamper: marker in caption",
+      "ok": true,
+      "detail": "caught by MARKER_NOT_IN_CAPTION"
+    },
+    {
+      "name": "tamper: marker outside sentence",
+      "ok": true,
+      "detail": "caught by MARKER_IN_CLAIM_SENTENCE"
+    },
+    {
+      "name": "tamper: fabricated DOI",
+      "ok": true,
+      "detail": "caught by NO_FABRICATED_METADATA"
+    },
+    {
+      "name": "tamper: duplicate entry",
+      "ok": true,
+      "detail": "caught by NO_DUPLICATE_ENTRY"
+    },
+    {
+      "name": "tamper: resolved without basis",
+      "ok": true,
+      "detail": "caught by BASIS_RECORDED"
+    },
+    {
+      "name": "tamper: offset off by one",
+      "ok": true,
+      "detail": "caught by OFFSET_ROUNDTRIP"
+    },
+    {
+      "name": "tamper: untraceable record",
+      "ok": true,
+      "detail": "caught by RECORD_TRACEABLE"
+    },
+    {
+      "name": "tamper: merge without basis",
+      "ok": true,
+      "detail": "caught by DEDUP_JUSTIFIED"
+    },
+    {
+      "name": "tamper: missing verdict",
+      "ok": true,
+      "detail": "caught by VERDICT_PRESENT"
+    },
+    {
+      "name": "tamper: gap not reported",
+      "ok": true,
+      "detail": "caught by UNSUPPORTED_FLAGGED"
+    },
+    {
+      "name": "tamper: truncated change log",
+      "ok": true,
+      "detail": "caught by CHANGE_LOG_COMPLETE"
+    },
+    {
+      "name": "tamper: contract key missing",
+      "ok": true,
+      "detail": "caught by RESULT_CONTRACT"
+    },
+    {
+      "name": "tamper: action uncovered",
+      "ok": true,
+      "detail": "caught by ACTION_COVERAGE"
+    },
+    {
+      "name": "tamper: source without licence",
+      "ok": true,
+      "detail": "caught by SOURCE_IDENTITY"
+    },
+    {
+      "name": "tamper: required field hidden",
+      "ok": true,
+      "detail": "caught by REQUIRED_FIELDS_FLAGGED"
+    },
+    {
+      "name": "tamper: entry breaks the style",
+      "ok": true,
+      "detail": "caught by STYLE_CONFORMANCE"
+    }
+  ],
+  "audit": {
+    "checks": 31,
+    "errors": 0,
+    "warnings": 4,
+    "passed": 27
+  }
+}

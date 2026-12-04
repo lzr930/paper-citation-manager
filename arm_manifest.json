@@ -12,7 +12,8 @@
       "编得顺：插入/删除/调序后正文编号与文末列表同步",
       "收得净：中英文题名、预印本与正式版、不同数据库导出的重复条目合并并说明依据",
       "对得上：每条引用真实存在、元数据准确、论断与所引文献匹配"
-    ]
+    ],
+    "github_url": "https://github.com/lzr930/paper-citation-manager"
   },
   "entrypoint": "scripts/run_all.py",
   "entrypoint_args": [
@@ -235,5 +236,32 @@
       "trace": "22 步 trace 由 src/write_trace.py 生成，随提交命令在静态资源集之外上传",
       "characterization": "characterization.json 按四个考察点给出对照值"
     }
+  },
+  "qa": {
+    "audit_checks": 31,
+    "audit_errors": 0,
+    "audit_warnings": 4,
+    "library_records": 41,
+    "after_dedup": 39,
+    "dedup_merges": 2,
+    "dedup_refusals": 1,
+    "citation_slots": 60,
+    "citations_verified": 84,
+    "verify_ok": 82,
+    "verify_weak": 32,
+    "verify_undetermined": 48,
+    "unresolved_items": 2,
+    "selfcheck": "src/reproduce.py 11/11 rows passed",
+    "reproduce": "RESULT: PASS (baseline comparison table in .baseline/baseline.json)"
+  },
+  "evidence_map": {
+    "result": "examples/demo-case/output/result.json",
+    "citation_map": "examples/demo-case/output/citation-map.json",
+    "dedup_log": "examples/demo-case/output/dedup-log.json",
+    "verification": "examples/demo-case/output/verification.json",
+    "uncertainty": "examples/demo-case/output/uncertainty.json",
+    "rubric_mapping": "references/quality-rubric.md",
+    "output_contract": "references/output-contract.md",
+    "run_log": "results/run.txt"
   }
 }

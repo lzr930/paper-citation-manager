@@ -1,0 +1,678 @@
+[
+  {
+    "block_id": "b0004",
+    "section": "1. Introduction",
+    "before_sha256": "d331dd7796739277fd274400f323f73c4c3db4239a633b4aab82d6c5189499ff",
+    "after_sha256": "e5108f4c9768e673e9caa3a64f3780605294b873a729d76435ad900e41507e59",
+    "slots": [
+      {
+        "slot_id": "c001",
+        "kind": "converted",
+        "before": " (Cheenpracha et al., 2006; Godara et al., 2024; Turani et al., 2024)",
+        "after": "[1-3]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c002",
+        "kind": "converted",
+        "before": " (Chimenti et al., 2010; Sashidhara et al., 2010)",
+        "after": "[4,5]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0006",
+    "section": "1. Introduction",
+    "before_sha256": "43f706ca7f8a9ab9677827d65b89726952aa66f3f9a49349e29be5e83a468df4",
+    "after_sha256": "b5a11e6ca076ecd2f7378c2fbc4c3ba9ea580f9627f69ed09f16d2ae347acd8c",
+    "slots": [
+      {
+        "slot_id": "c003",
+        "kind": "converted",
+        "before": " (Godara and Tripathi, 2024; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020)",
+        "after": "[2,6-11]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0007",
+    "section": "1. Introduction",
+    "before_sha256": "29ddf58abd71833492112c39fb810e03c5408084a48d1677d9c93a06be51428b",
+    "after_sha256": "9a10e261f102c55a99732765eddec6a5a8647aab47698c770638cd737a8ed64f",
+    "slots": [
+      {
+        "slot_id": "c004",
+        "kind": "converted",
+        "before": " (Adhi et al., 2034)",
+        "after": "[?]",
+        "status": "needs_review"
+      }
+    ]
+  },
+  {
+    "block_id": "b0008",
+    "section": "1. Introduction",
+    "before_sha256": "acb4163e37e0cfffcef1162811b98bf30d1965be3f368d8c9943bc0ca6c38f74",
+    "after_sha256": "6745f0bd35bb3f8fa2778cdfb77618d617db412f35a2564c7880c17fdfa5ad78",
+    "slots": [
+      {
+        "slot_id": "c005",
+        "kind": "converted",
+        "before": " (Organic Syntheses, 1922; Yadav and Wagh, 2020)",
+        "after": "[11,12]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0010",
+    "section": "2. Sustainability metrics in organic synthesis",
+    "before_sha256": "195d892f1212da7f37e8064acd16f885d13866352579663cae4fb95b829a77b1",
+    "after_sha256": "30a93ada62e0135b940857be38ce1e7be651b474eecd854c5babd92b8777fb15",
+    "slots": [
+      {
+        "slot_id": "c006",
+        "kind": "converted",
+        "before": " (Constable et al., 2002; Sheldon, 2018)",
+        "after": "[13,14]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0011",
+    "section": "2. Sustainability metrics in organic synthesis",
+    "before_sha256": "8bda68ca81e2e4dfe0ab160d617a325014eb4a1b36f7a36371e6ff141a79b6c9",
+    "after_sha256": "483560535d8f0c3968f1d99ea76bdc60375dcf9e5b49185280eaae413bd1f515",
+    "slots": [
+      {
+        "slot_id": "c007",
+        "kind": "converted",
+        "before": " (Sheldon, 2018; Trost, 1991)",
+        "after": "[14,15]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c008",
+        "kind": "converted",
+        "before": " (Prat et al., 2011)",
+        "after": "[?]",
+        "status": "needs_review"
+      },
+      {
+        "slot_id": "c009",
+        "kind": "converted",
+        "before": " (Sheldon, 2017)",
+        "after": "[14]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0012",
+    "section": "2. Sustainability metrics in organic synthesis",
+    "before_sha256": "c3dbc227cf6214c2a3babaa1c7672c30dce89e6b2f1fc3e955f5c288ee179b0f",
+    "after_sha256": "b1d11bb6d795d9a742c123021102d2913e8d39ec8519645eda96876ea8eb0fb8",
+    "slots": [
+      {
+        "slot_id": "c010",
+        "kind": "converted",
+        "before": " (Constable et al., 2002; Sheldon, 2018)",
+        "after": "[13,16]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0014",
+    "section": "2. Sustainability metrics in organic synthesis",
+    "before_sha256": "5eb9facf8a8ba394d2b6cb4f5ef6df10a75f6986a42fa0899e89a6a3dabf909c",
+    "after_sha256": "f2ba0da12f7ab49321ad0576247f173bfe42ceac4c164c53535c78694be5b154",
+    "slots": [
+      {
+        "slot_id": "c011",
+        "kind": "converted",
+        "before": " (Martínez et al., 2022; Van Aken et al., 2006)",
+        "after": "[17,18]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c012",
+        "kind": "converted",
+        "before": " (McElroy et al., 2015)",
+        "after": "[19]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0015",
+    "section": "2. Sustainability metrics in organic synthesis",
+    "before_sha256": "4f63c2a8c4bd8b1ccc6847e7001ec2f300a7151912f61d257b46038c53cff4fc",
+    "after_sha256": "f4599f48946c9f730270f6e734a495550444bff1d3c2e2e2c22afdd6eedf22be",
+    "slots": [
+      {
+        "slot_id": "c013",
+        "kind": "converted",
+        "before": " (Adhi et al., 2024)",
+        "after": "[20]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0024",
+    "section": "3.1. Conventional methodology",
+    "before_sha256": "c29d8c911f686069a92f83a2a5e6d8d7fc1e72798ed7ff2fb32658604a7196f1",
+    "after_sha256": "2b84582ac208ec645dc663e74eac288626d3e63af55b80b0a8407f345fa6c84d",
+    "slots": [
+      {
+        "slot_id": "c014",
+        "kind": "converted",
+        "before": " (Mulugeta, 2022)",
+        "after": "[21]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c015",
+        "kind": "converted",
+        "before": " (Lahyani et al., 2013; Narender and Reddy, 2007)",
+        "after": "[7,22]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0025",
+    "section": "3.1. Conventional methodology",
+    "before_sha256": "bc0abca1badfd83ac7ea0ba642761aa39b094256982ae0717f22fece26d39da5",
+    "after_sha256": "f96759369bd131849f1f68ee9d33e504e7e69941a047139e082bf3c2ed9bc206",
+    "slots": [
+      {
+        "slot_id": "c016",
+        "kind": "converted",
+        "before": "(1922)",
+        "after": "[12]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c017",
+        "kind": "converted",
+        "before": " (Organic Syntheses, 1922; Yadav and Wagh, 2020)",
+        "after": "[11,12]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0030",
+    "section": "3.2.1. Solid acid/base catalysts",
+    "before_sha256": "1b4c14bc72ba1efa6274bca7f48b9f805f467bef42b7e543119f60af5dd69353",
+    "after_sha256": "a5a80dc3e178133ebcbb3727c05eee8fd169b3927be741cbbb65be1f939ff66f",
+    "slots": [
+      {
+        "slot_id": "c018",
+        "kind": "converted",
+        "before": " (Climent et al., 1995; Yadav and Wagh, 2020)",
+        "after": "[11,23]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c019",
+        "kind": "converted",
+        "before": "(2013)",
+        "after": "[7]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0031",
+    "section": "3.2.1. Solid acid/base catalysts",
+    "before_sha256": "34d6b66f03eafb2d20cd81ec04ffc22446e45f66cc6d64e4f96c5b8354defd20",
+    "after_sha256": "0bbeff16b3350d9f1e5f3a90ee3352055b4ea96207759e01c674f22c38c6e248",
+    "slots": [
+      {
+        "slot_id": "c020",
+        "kind": "converted",
+        "before": "(2013)",
+        "after": "[7]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0034",
+    "section": "3.2.2. Nanocatalysts",
+    "before_sha256": "631708cbd923b937572ea416b284c7e61d65be1f1bb5c99868fced7d52fc967c",
+    "after_sha256": "ea69b5c2b18bb97ded3c387ac2374b1d24507af831e2e9284795ce839a106d9a",
+    "slots": [
+      {
+        "slot_id": "c021",
+        "kind": "converted",
+        "before": " (Yadav and Wagh, 2020; Yang et al., 2016)",
+        "after": "[11,24]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c022",
+        "kind": "converted",
+        "before": "(2026)",
+        "after": "[10]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0035",
+    "section": "3.2.2. Nanocatalysts",
+    "before_sha256": "9e6573390308c2bf6d257a19b3287f0f9e412fd9f8f02180b9d64921dbffd65b",
+    "after_sha256": "c8733f9affa61e390cfa0e362d67c6b73261473bb5664c5f5cf9442b293bd1b7",
+    "slots": [
+      {
+        "slot_id": "c023",
+        "kind": "converted",
+        "before": "(2026)",
+        "after": "[10]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0040",
+    "section": "3.2.3. Alternative catalytic media",
+    "before_sha256": "b1cd829f3f7fbf872d3a2ec6f14b999291af6f010f9e9a4d8b8903e7a16659d7",
+    "after_sha256": "6c8bed26a11f439726cd1379990508674936e237aea445140c2e9b166afb80a2",
+    "slots": [
+      {
+        "slot_id": "c024",
+        "kind": "converted",
+        "before": " (Adhi and Aqsha, 2024; Smith et al., 2014; Welton, 1999; Yadav and Wagh, 2020)",
+        "after": "[11,20,25,26]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c025",
+        "kind": "converted",
+        "before": " (Tiecco et al., 2016)",
+        "after": "[27]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0042",
+    "section": "3.2.3. Alternative catalytic media",
+    "before_sha256": "64acba2af18b3a445c81338288bce65de21138a1715233834f8c5bd0cb9374cd",
+    "after_sha256": "f031d27abcbc982bce039b9cd6c1e18619545fd6db9874d67687b1d89571de15",
+    "slots": [
+      {
+        "slot_id": "c026",
+        "kind": "converted",
+        "before": "(2025)",
+        "after": "[6]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0046",
+    "section": "3.3. Process intensification strategies",
+    "before_sha256": "856ed5ce728958379ff56559773891df30b4c39a3c0b8f6e88cff2793f80cf87",
+    "after_sha256": "18c9fe5ea9884f75c9297c36f06fd4a170be33b8fff262fafeab84e5aa639423",
+    "slots": [
+      {
+        "slot_id": "c027",
+        "kind": "converted",
+        "before": " (Hessel et al., 2005; Plutschack et al., 2017)",
+        "after": "[28,29]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c028",
+        "kind": "converted",
+        "before": "(2025)",
+        "after": "[30]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0051",
+    "section": "3.3.1. Microwave-assisted reactions",
+    "before_sha256": "d23e0f7181eaf7837d6375398858169bf2d444af08f93bf478b1c31ef5ca18ed",
+    "after_sha256": "4b11d2963a7dfee443e8779c0704f058d13e1848a78ddcd720c9be7989556e3d",
+    "slots": [
+      {
+        "slot_id": "c029",
+        "kind": "converted",
+        "before": "(2024)",
+        "after": "[3]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0055",
+    "section": "3.3.2. Ultrasound-assisted reactions",
+    "before_sha256": "11f2e3ea2f488d79fc2c28e00a9ca1953faad30238d0d6312ffab2928546e52f",
+    "after_sha256": "3a9047798721a53d91f89d40b7794ba7385ee2113697bae4d484d50bb5f8786e",
+    "slots": [
+      {
+        "slot_id": "c030",
+        "kind": "converted",
+        "before": "(2006)",
+        "after": "[31]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0059",
+    "section": "3.3.3. Solvent-free mechanochemical approaches",
+    "before_sha256": "5bc63d272d4952b003d2cc3c94bb72470cd1b96e1e16aae60aca54cd0a4026a8",
+    "after_sha256": "cf7cfb3a4499b5c702f17aa77e0e80b919c86511c6a443694f2d883471983bd5",
+    "slots": [
+      {
+        "slot_id": "c031",
+        "kind": "converted",
+        "before": "(2020)",
+        "after": "[32]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0063",
+    "section": "4. Comparative analysis of green metrics and process performance",
+    "before_sha256": "07f6f02278d66fcb52bb62d10b9dfdc3b8aa19eb07d94086c59558f7ce13ffe3",
+    "after_sha256": "d67e1ad8ad5d0a697aaa22bba5160dffb5ca627e59c12de74805f20027c7cd3b",
+    "slots": [
+      {
+        "slot_id": "c032",
+        "kind": "converted",
+        "before": " (Organic Syntheses, 1922)",
+        "after": "[12]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0064",
+    "section": "4. Comparative analysis of green metrics and process performance",
+    "before_sha256": "765777a920ffafdcbb8b6a3fc552aec9af0a91ac12eaac8e69c3a81901164f55",
+    "after_sha256": "2683bf426129d718321f5932f12e0eedd0e6cb384d1b63d9e00681ce26ba8b75",
+    "slots": [
+      {
+        "slot_id": "c033",
+        "kind": "converted",
+        "before": " (Trost, 1991; Yadav and Wagh, 2020)",
+        "after": "[11,15]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0065",
+    "section": "4. Comparative analysis of green metrics and process performance",
+    "before_sha256": "3c746d19cf49a38ad81f5473ccf1f8b3bf4dde8dab3be2262ab5219177af882d",
+    "after_sha256": "eeb26fa689a598d2e23b558f58d8864eba3e3f0671bd1192b14cb6e4ed03d2bc",
+    "slots": [
+      {
+        "slot_id": "c034",
+        "kind": "converted",
+        "before": "(1922)",
+        "after": "[12]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c035",
+        "kind": "converted",
+        "before": "(2020)",
+        "after": "[32]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c036",
+        "kind": "converted",
+        "before": "(2026)",
+        "after": "[10]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0067",
+    "section": "4. Comparative analysis of green metrics and process performance",
+    "before_sha256": "602787c2e2918a17a52807fba77703796bbbc92ab537163da80cba124ae29f12",
+    "after_sha256": "dd35bcc75e209dd38ed67e5ddb630345977b00801cadc0d3ce80fe2f44ae303b",
+    "slots": [
+      {
+        "slot_id": "c037",
+        "kind": "converted",
+        "before": "(2026)",
+        "after": "[10]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c038",
+        "kind": "converted",
+        "before": "(2024)",
+        "after": "[3]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c039",
+        "kind": "converted",
+        "before": "(2013)",
+        "after": "[7]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0068",
+    "section": "4. Comparative analysis of green metrics and process performance",
+    "before_sha256": "068073aa38ef13de9fbfa35d5c758f3607547825d65aa2f4a6a30cff9f3b2099",
+    "after_sha256": "64bebd18bc37b6c154a406a5e2e50f433cbdef704aedf5de2527bc8a174750e5",
+    "slots": [
+      {
+        "slot_id": "c040",
+        "kind": "converted",
+        "before": "(2025)",
+        "after": "[6]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c041",
+        "kind": "converted",
+        "before": "(2013)",
+        "after": "[7]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c042",
+        "kind": "converted",
+        "before": "(2006)",
+        "after": "[31]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c043",
+        "kind": "converted",
+        "before": "(2026)",
+        "after": "[10]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0069",
+    "section": "4. Comparative analysis of green metrics and process performance",
+    "before_sha256": "01cd31adcfd10c30f8f2610d6e5802995aed2a67c999a25832ca643ff786b5da",
+    "after_sha256": "f4c862451cd9f10f5795b8c3f7d0d62260d327523a1e20f21cf099000f6768da",
+    "slots": [
+      {
+        "slot_id": "c044",
+        "kind": "converted",
+        "before": "(2024)",
+        "after": "[3]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c045",
+        "kind": "converted",
+        "before": "(2015)",
+        "after": "[19]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c046",
+        "kind": "converted",
+        "before": "(2025)",
+        "after": "[6]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0070",
+    "section": "4. Comparative analysis of green metrics and process performance",
+    "before_sha256": "ad6b6eb9b80348ff6476c8a96f354f7b21c80967e945ec8991259984d7e7c170",
+    "after_sha256": "652d6102810cac1299998df3073d35761f6f0a82ecdf6f3755bda84be45e27d1",
+    "slots": [
+      {
+        "slot_id": "c047",
+        "kind": "converted",
+        "before": "(2011)",
+        "after": "[33]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0071",
+    "section": "4. Comparative analysis of green metrics and process performance",
+    "before_sha256": "30c3543bedc4166891d6a91a9871367c1d1991860654480ba40225648cb3794d",
+    "after_sha256": "9b1432542ea56c06277e3298e08d307d95b787606607f7210f62a4d182983dc8",
+    "slots": [
+      {
+        "slot_id": "c048",
+        "kind": "converted",
+        "before": " (Lahyani et al., 2013)",
+        "after": "[7]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c049",
+        "kind": "converted",
+        "before": " (Turani et al., 2024)",
+        "after": "[3]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c050",
+        "kind": "converted",
+        "before": " (Tedesco et al., 2026)",
+        "after": "[10]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c051",
+        "kind": "converted",
+        "before": "(2025)",
+        "after": "[6]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0074",
+    "section": "4. Comparative analysis of green metrics and process performance",
+    "before_sha256": "9696a52a2476f6313458b63ad36a391b818f5a279f2853d8b6efebc4dd91fc2e",
+    "after_sha256": "0ca55275fc765df30de4e25773235058f1a67c33a01af52eab3fffc4f0f26611",
+    "slots": [
+      {
+        "slot_id": "c052",
+        "kind": "converted",
+        "before": "(2024)",
+        "after": "[3]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c053",
+        "kind": "converted",
+        "before": "(2013)",
+        "after": "[7]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0076",
+    "section": "4. Comparative analysis of green metrics and process performance",
+    "before_sha256": "a71451bbf5305fce99d3f524b141f5672ee9a3f8abcb65ebf5f4323529ce7ee7",
+    "after_sha256": "e9cf6233b892ca6a9b4cb7869d4ba3eb263d2401660c08fc3c4482e03a8c5614",
+    "slots": [
+      {
+        "slot_id": "c054",
+        "kind": "converted",
+        "before": "(2025)",
+        "after": "[6]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c055",
+        "kind": "converted",
+        "before": " (Lahyani et al., 2013)",
+        "after": "[7]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c056",
+        "kind": "converted",
+        "before": "(2026)",
+        "after": "[10]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c057",
+        "kind": "converted",
+        "before": "(2006)",
+        "after": "[31]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c058",
+        "kind": "converted",
+        "before": "(2020)",
+        "after": "[32]",
+        "status": "resolved"
+      },
+      {
+        "slot_id": "c059",
+        "kind": "converted",
+        "before": "(2024)",
+        "after": "[3]",
+        "status": "resolved"
+      }
+    ]
+  },
+  {
+    "block_id": "b0087",
+    "section": "5. Perspectives and future directions",
+    "before_sha256": "1a0d15b20d9b7a8fda24ae0a2c55e6176a1438e1058247bbadcff78178d77951",
+    "after_sha256": "f181a1578f1a29e354a84395e0d6f6374b23e373c93cda79e8a1881b739ebf34",
+    "slots": [
+      {
+        "slot_id": "c060",
+        "kind": "converted",
+        "before": " (Kernaghan et al., 2024; Martínez et al., 2022)",
+        "after": "[17,34]",
+        "status": "resolved"
+      }
+    ]
+  }
+]

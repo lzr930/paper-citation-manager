@@ -1,0 +1,637 @@
+[
+  {
+    "sid": "b0004s02",
+    "block_id": "b0004",
+    "sentence": "Their structural simplicity, combined with pharmacological potential, has positioned them as privileged scaffolds in medicinal chemistry and as key intermediates in the synthesis of flavonoids and other bioactive molecules.",
+    "best": "rec-0010",
+    "score": 0.374,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "flavonoids",
+          "synthesis"
+        ],
+        "detail": "2 of 5 title terms appear in the claim (weighted 5.14)"
+      },
+      {
+        "signal": "container_terms",
+        "matched": [
+          "chemistry"
+        ],
+        "detail": "the claim names the venue or its field"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0005s01",
+    "block_id": "b0005",
+    "sentence": "The Claisen–Schmidt condensation remains the most widely employed synthetic route to chalcones, typically involving base-catalyzed aldol condensation between acetophenone derivatives and aromatic aldehydes.",
+    "best": "rec-0015",
+    "score": 0.471,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "route",
+          "condensation",
+          "claisen",
+          "schmidt",
+          "chalcones"
+        ],
+        "detail": "5 of 8 title terms appear in the claim (weighted 10.35)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0007s03",
+    "block_id": "b0007",
+    "sentence": "Green chemistry metrics—such as reaction mass efficiency (RME), process mass intensity (PMI), and E-factor—offer reliable tools to quantify material efficiency and environmental impact, yet their application in chalcone synthesis remains limited and often non-uniform.",
+    "best": "rec-0002",
+    "score": 0.497,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0008s02",
+    "block_id": "b0008",
+    "sentence": "To the best of our knowledge, no previous review has comprehensively evaluated representative Claisen–Schmidt condensation methodologies through the simultaneous application of mass-based and energy-based green metrics.",
+    "best": "rec-0005",
+    "score": 0.634,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "best",
+          "metrics",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 7.58)"
+      },
+      {
+        "signal": "container_terms",
+        "matched": [
+          "green"
+        ],
+        "detail": "the claim names the venue or its field"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0008s04",
+    "block_id": "b0008",
+    "sentence": "Accordingly, this Mini Review critically examines recent advances in sustainable chalcone synthesis, emphasizing the opportunities and limitations associated with the interpretation of green chemistry metrics.",
+    "best": "rec-0002",
+    "score": 0.701,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "review",
+          "chemistry",
+          "green"
+        ],
+        "detail": "4 of 4 title terms appear in the claim (weighted 7.67)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0010s02",
+    "block_id": "b0010",
+    "sentence": "In this context, green chemistry metrics have emerged as valuable instruments for assessing material efficiency, waste generation, and overall process performance.",
+    "best": "rec-0002",
+    "score": 0.524,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0012s01",
+    "block_id": "b0012",
+    "sentence": "Despite their widespread use, these metrics present inherent limitations.",
+    "best": "rec-0013",
+    "score": 0.398,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "present",
+          "metrics"
+        ],
+        "detail": "2 of 7 title terms appear in the claim (weighted 6.06)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0015s01",
+    "block_id": "b0015",
+    "sentence": "In addition to mass-based metrics, specific energy consumption (SEC) is especially relevant for evaluating electrically assisted process-intensification techniques, particularly microwave- or ultrasound-assisted reactions.",
+    "best": "rec-0019",
+    "score": 0.372,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "assisted",
+          "microwave",
+          "ultrasound"
+        ],
+        "detail": "3 of 7 title terms appear in the claim (weighted 8.68)"
+      },
+      {
+        "signal": "container_terms",
+        "matched": [
+          "ultrasound"
+        ],
+        "detail": "the claim names the venue or its field"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0016s02",
+    "block_id": "b0016",
+    "sentence": "In many cases, incomplete experimental information—such as missing solvent quantities, unreported purification steps, undefined reaction scales, or insufficient details regarding catalyst recovery—limits the accurate calculation of green chemistry metrics and hinders meaningful cross-comparison between methodologies.",
+    "best": "rec-0002",
+    "score": 0.484,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0018s01",
+    "block_id": "b0018",
+    "sentence": "In the present review, representative Claisen–Schmidt condensation methodologies were evaluated using a common set of sustainability metrics whenever sufficient experimental information was available.",
+    "best": "rec-0002",
+    "score": 0.407,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "review"
+        ],
+        "detail": "2 of 4 title terms appear in the claim (weighted 4.39)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0019s01",
+    "block_id": "b0019",
+    "sentence": "Therefore, while green chemistry metrics provide a valuable framework for evaluating synthetic methodologies, their meaningful application requires careful consideration of system boundaries, transparent reporting, and critical interpretation of results.",
+    "best": "rec-0002",
+    "score": 0.503,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0021s04",
+    "block_id": "b0021",
+    "sentence": "Only methodologies providing sufficient experimental information to enable recalculation of the harmonized green chemistry metrics under the common benchmark framework adopted in this review were selected for detailed comparative analysis.",
+    "best": "rec-0002",
+    "score": 0.683,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "review",
+          "chemistry",
+          "green"
+        ],
+        "detail": "4 of 4 title terms appear in the claim (weighted 7.67)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0022s01",
+    "block_id": "b0022",
+    "sentence": "Representative reaction conditions and the corresponding green chemistry metrics are summarized in Table 1, whereas the main green strategies discussed throughout this section are illustrated in Figure 1.",
+    "best": "rec-0002",
+    "score": 0.515,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0025s03",
+    "block_id": "b0025",
+    "sentence": "To ensure a meaningful comparison, the corresponding green chemistry metrics were calculated for the benchmark reaction between benzaldehyde and acetophenone using the same methodological assumptions applied to all sustainable methodologies discussed throughout this review.",
+    "best": "rec-0002",
+    "score": 0.686,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "review",
+          "chemistry",
+          "green"
+        ],
+        "detail": "4 of 4 title terms appear in the claim (weighted 7.67)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0026s06",
+    "block_id": "b0026",
+    "sentence": "The following sections critically examine these approaches using a common set of green chemistry metrics, with the conventional homogeneous protocol serving as the reference benchmark for comparison.",
+    "best": "rec-0002",
+    "score": 0.518,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0034s01",
+    "block_id": "b0034",
+    "sentence": "Nanostructured catalysts have attracted considerable attention due to their high surface area and tunable catalytic properties.",
+    "best": "rec-0031",
+    "score": 0.35,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "area",
+          "high",
+          "surface"
+        ],
+        "detail": "3 of 12 title terms appear in the claim (weighted 11.07)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0039s01",
+    "block_id": "b0039",
+    "sentence": "Alternative reaction media such as micellar systems can act simultaneously as solvents and reaction promoters.",
+    "best": "rec-0021",
+    "score": 0.476,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "media",
+          "micellar",
+          "reaction"
+        ],
+        "detail": "3 of 10 title terms appear in the claim (weighted 9.75)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0039s02",
+    "block_id": "b0039",
+    "sentence": "Whereas micellar catalysis relies on substrate compartmentalization within surfactant aggregates, ionic liquids (ILs) and deep eutectic solvents (DESs) frequently act simultaneously as reaction medium and promoter through their intrinsic physicochemical properties.",
+    "best": "rec-0007",
+    "score": 0.602,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "dess",
+          "deep",
+          "eutectic",
+          "solvents"
+        ],
+        "detail": "4 of 5 title terms appear in the claim (weighted 12.75)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0041s01",
+    "block_id": "b0041",
+    "sentence": "Although these alternative media have emerged as promising strategies for sustainable organic synthesis, the available literature generally does not provide sufficient experimental information to enable recalculation of harmonized green chemistry metrics using the standardized methodology adopted in this review.",
+    "best": "rec-0002",
+    "score": 0.665,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "review",
+          "chemistry",
+          "green"
+        ],
+        "detail": "4 of 4 title terms appear in the claim (weighted 7.67)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0042s02",
+    "block_id": "b0042",
+    "sentence": "It was therefore selected as the representative case study because it provides sufficiently complete experimental information to enable transparent recalculation of all green chemistry metrics within the same harmonized benchmark framework.",
+    "best": "rec-0002",
+    "score": 0.514,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0044s01",
+    "block_id": "b0044",
+    "sentence": "A notable aspect of this study is the explicit comparison between conventional and micellar systems, illustrating how differences in reaction media and the definition of system boundaries can significantly influence the calculated green chemistry metrics.",
+    "best": "rec-0002",
+    "score": 0.503,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0047s03",
+    "block_id": "b0047",
+    "sentence": "As a result, it was not possible to recalculate the green chemistry metrics using the standardized methodology adopted throughout this review.",
+    "best": "rec-0002",
+    "score": 0.785,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "review",
+          "chemistry",
+          "green"
+        ],
+        "detail": "4 of 4 title terms appear in the claim (weighted 7.67)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0048s02",
+    "block_id": "b0048",
+    "sentence": "While the latter generally emphasize reactor performance, process control, and process optimization, they do not always report the experimental information required for standardized green metrics assessment.",
+    "best": "rec-0002",
+    "score": 0.351,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "green"
+        ],
+        "detail": "2 of 4 title terms appear in the claim (weighted 3.89)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0049s01",
+    "block_id": "b0049",
+    "sentence": "Consequently, despite their considerable potential for sustainable process development, only methodologies providing the minimum experimental dataset required for consistent green chemistry metrics calculations were considered for the comparative analysis presented in Table 1.",
+    "best": "rec-0002",
+    "score": 0.494,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0056s01",
+    "block_id": "b0056",
+    "sentence": "The reactions proceeded under mild conditions (30 °C–50 °C) in solvent-free systems, affording chalcones with conversions of up to 75%.",
+    "best": "rec-0024",
+    "score": 0.429,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "mild",
+          "free",
+          "solvent",
+          "chalcones"
+        ],
+        "detail": "4 of 10 title terms appear in the claim (weighted 10.27)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0075s01",
+    "block_id": "b0075",
+    "sentence": "Furthermore, the comparative analysis indicates that no single methodology simultaneously maximizes all green chemistry metrics.",
+    "best": "rec-0002",
+    "score": 0.558,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0081s01",
+    "block_id": "b0081",
+    "sentence": "A broader limitation arises from the intrinsic nature of commonly used green chemistry metrics.",
+    "best": "rec-0002",
+    "score": 0.589,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0081s03",
+    "block_id": "b0081",
+    "sentence": "A methodology exhibiting excellent reaction efficiency does not necessarily correspond to a more sustainable overall process, reinforcing the importance of interpreting complementary green chemistry metrics collectively rather than individually.",
+    "best": "rec-0002",
+    "score": 0.504,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0082s04",
+    "block_id": "b0082",
+    "sentence": "Differences in catalyst allocation, treatment of solvent recovery, inclusion or exclusion of downstream purification operations, and assumptions regarding auxiliary materials may substantially influence the calculated green chemistry metrics, even when identical synthetic transformations are evaluated.",
+    "best": "rec-0002",
+    "score": 0.489,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0083s02",
+    "block_id": "b0083",
+    "sentence": "While such approaches offer attractive opportunities to improve heat and mass transfer, process safety, scalability, and resource efficiency, their reporting is often oriented toward reactor performance and optimization variables rather than the mass-based inventories required for green chemistry metrics calculations.",
+    "best": "rec-0002",
+    "score": 0.484,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0086s01",
+    "block_id": "b0086",
+    "sentence": "Looking forward, the integration of green chemistry metrics into routine methodological reporting should be encouraged as a standard practice rather than an optional complement.",
+    "best": "rec-0002",
+    "score": 0.524,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "chemistry",
+          "green"
+        ],
+        "detail": "3 of 4 title terms appear in the claim (weighted 5.66)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  },
+  {
+    "sid": "b0090s01",
+    "block_id": "b0090",
+    "sentence": "This mini review critically examined recent sustainable methodologies for chalcone synthesis via Claisen–Schmidt condensation through the application of quantitative green chemistry metrics.",
+    "best": "rec-0002",
+    "score": 0.711,
+    "basis": [
+      {
+        "signal": "title_terms",
+        "matched": [
+          "metrics",
+          "review",
+          "chemistry",
+          "green"
+        ],
+        "detail": "4 of 4 title terms appear in the claim (weighted 7.67)"
+      }
+    ],
+    "status": "candidate_not_inserted"
+  }
+]

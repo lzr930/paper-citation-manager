@@ -1,0 +1,40 @@
+{
+  "naive": {
+    "label": "naive",
+    "lines": 27,
+    "markers": 25,
+    "duplicate_entry": 0,
+    "dangling_marker": 0,
+    "unresolved_visible": 0,
+    "author_year_left": 41,
+    "doi_in_list": 0,
+    "raw_markup": 5,
+    "verdicts": 0,
+    "basis": "0/0",
+    "merged": 0,
+    "flagged": 0,
+    "artifacts": 2,
+    "checks": 0
+  },
+  "arm": {
+    "label": "arm",
+    "lines": 34,
+    "markers": 60,
+    "duplicate_entry": 0,
+    "dangling_marker": 0,
+    "unresolved_visible": 2,
+    "author_year_left": 0,
+    "doi_in_list": 33,
+    "raw_markup": 0,
+    "verdicts": 84,
+    "basis": "82/82",
+    "merged": 2,
+    "flagged": 47,
+    "artifacts": 12,
+    "checks": 31
+  },
+  "inputs": {
+    "manuscript_bytes": 49343,
+    "library_records": 41
+  }
+}
