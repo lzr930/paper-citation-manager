@@ -175,14 +175,14 @@
       "range": "0.30..0.60",
       "outcome_metric": "插入的引用数",
       "outcome_range": "11..0（0.30→11，0.34→8，0.40→7，0.52→0，0.60→0）",
-      "evidence_trace": "trace/trace.jsonl"
+      "evidence_trace": "results/run.txt"
     },
     {
       "param": "title_jaccard",
       "range": "0.75..0.85",
       "outcome_metric": "去重决策分布",
       "outcome_range": "0.75 以下送审、0.85 以上且一方为预印本才合并；示例两对均落在 1.00",
-      "evidence_trace": "trace/trace.jsonl"
+      "evidence_trace": "results/run.txt"
     }
   ]
 }

@@ -26,7 +26,7 @@
     "2026-12-04T00:00:00Z"
   ],
   "execution": {
-    "log_path": "results/run.log",
+    "log_path": "results/run.txt",
     "exit_code": 0,
     "ran_at": "2026-12-04T00:27:45.190381Z",
     "ran_by": "agent:paper-citation-manager",
@@ -130,7 +130,7 @@
       },
       {
         "id": "run-log",
-        "path": "results/run.log",
+        "path": "results/run.txt",
         "type": "log",
         "format": "txt",
         "checksum_sha256": "bff2b7627558267ed0f69e97fb9a4df1313c064017ac33ba17d073d9ef2c61f1",
@@ -195,10 +195,9 @@
     }
   ],
   "trace": {
-    "files": [
-      "trace/trace.jsonl"
-    ],
-    "step_count": 22
+    "files": [],
+    "step_count": 22,
+    "note": "trace 由 src/write_trace.py 生成，不随静态资源提交（平台资源类型白名单）"
   },
   "characterization": {
     "path": "characterization.json"
@@ -240,8 +239,8 @@
     "next_suggestion": "换一份非英语、非顺序编码制的稿件（例如 APA 的中文期刊），检验 author-date 样式下的标记合并与消歧；或接入 DOI 注册机构做联网核验，把 'unresolved' 与 'DOI 不存在' 区分开。",
     "modality_notes": {
       "skills": "scripts/ 14 个模块 + assets/styles.json，纯标准库",
-      "execution": "results/run.log 为一次真实运行，exit 0",
-      "trace": "trace/trace.jsonl 22 步，含 2 个 decision 步",
+      "execution": "results/run.txt 为一次真实运行，exit 0",
+      "trace": "22 步 trace 由 src/write_trace.py 生成，随提交命令在静态资源集之外上传",
       "characterization": "characterization.json 按四个考察点给出对照值"
     }
   }

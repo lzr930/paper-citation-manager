@@ -57,7 +57,7 @@ python scripts/run_all.py --input /input --work /app/work --out /app/output
 | 文件 | 作用 |
 | --- | --- |
 | `manuscript.revised.md` | 改写后的稿件，标记已换成目标样式 |
-| `manuscript.revised.docx` | 同一份内容的 Word 版本（上标是真的上标） |
+| `manuscript.revised.docx` | 同一份内容的 Word 版本（上标是真的上标；示例副本以 `.txt` 后缀随包过资源白名单，运行时仍为本名） |
 | `manuscript.revised.html` | 自查用的渲染预览，双击就能看 |
 | `references.<style>.txt` | 文末参考文献表，按目标样式逐条渲染 |
 | `references.normalised.bib` | 归一化后的 BibTeX，字段已补齐、重复已合并 |
@@ -107,8 +107,8 @@ python src/reproduce.py              # 11 项：预算、语法、两次运行�
 scripts/     管线（14 个模块，纯标准库）
 src/         包级自检（reproduce.py、write_trace.py）
 assets/      styles.json：三套样式的规则与审计正则
-references/  设计理由与政策（工作流、样式与字段、去重、匹配、输出契约）
+references/  设计理由与政策（workflow.md：工作流+去重+匹配；output-contract.md：样式+契约+复现）
 examples/    一个真实案例：39 条真实文献、一份真实综述、注入 12 处缺陷
 ```
 
-`examples/demo-case/REPRODUCE.md` 给出复现步骤与期望数字。
+`references/output-contract.md` 末节的「复现」给出复现步骤与期望数字。

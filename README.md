@@ -190,7 +190,7 @@ scripts/
 src/
   reproduce.py           包级自检（预算/语法/确定性/示例一致/docx）
 assets/styles.json       三套样式的规则与审计正则
-references/              工作流、样式与字段、去重政策、匹配策略、输出契约
+references/              workflow.md（工作流+去重+匹配）/ output-contract.md（样式+契约+复现步骤）
 examples/demo-case/      真实案例 + 注入缺陷 + 基线对照
 ```
 

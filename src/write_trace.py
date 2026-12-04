@@ -6,7 +6,7 @@ it did, in order, with the timestamps and the file mtimes to prove it. Each
 at a file that exists inside the bundle, written during the run window.
 
     python src/write_trace.py --out examples/demo-case/output \\
-                              --trace trace/trace.jsonl --log results/run.log
+                              --trace <bundle 外路径> --log results/run.txt
 
 Steps, in order: thought → tool_call/tool_result (pipeline) → one artifact step per
 output → tool_call/tool_result (selfcheck) → tool_call/tool_result (reproduce) →
@@ -56,7 +56,7 @@ def main(argv=None):
     parser.add_argument("--out", default=os.path.join(ROOT, "examples", "demo-case", "output"))
     parser.add_argument("--work", default=os.path.join(ROOT, ".t", "trace-work"))
     parser.add_argument("--trace", default=os.path.join(ROOT, "trace", "trace.jsonl"))
-    parser.add_argument("--log", default=os.path.join(ROOT, "results", "run.log"))
+    parser.add_argument("--log", default=os.path.join(ROOT, "results", "run.txt"))
     parser.add_argument("--built-at", default=None)
     args = parser.parse_args(argv)
 

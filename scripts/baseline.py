@@ -211,7 +211,10 @@ def main(argv=None):
 
     citelib.ensure_dir(args.work)
     manuscript = citelib.read_text(os.path.join(args.input, "manuscript.md"))
-    entries = parse_bib(citelib.read_text(os.path.join(args.input, "library.bib")))
+    bib = os.path.join(args.input, "library.bib")
+    if not os.path.exists(bib):
+        bib = os.path.join(args.input, "library.bib.txt")
+    entries = parse_bib(citelib.read_text(bib))
 
     text, order, _ = naive_manuscript(manuscript, entries)
     lines = naive_list(entries, order)

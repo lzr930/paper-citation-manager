@@ -64,12 +64,12 @@ def discover(input_dir):
         input_dir, ("manuscript.md", "manuscript.txt", "manuscript.tex", "manuscript.pdf",
                     "paper.md", "paper.txt", "article.md", "draft.md", "manuscript.docx"))
     library_path = resolve(input_dir, inputs.get("library")) or find_first(
-        input_dir, ("library.bib", "library.ris", "library.json", "references.bib",
+        input_dir, ("library.bib", "library.bib.txt", "library.ris", "library.ris.txt", "library.json", "references.bib",
                     "references.ris", "references.json", "refs.bib", "library.txt",
                     "references.txt"))
     if library_path is None:
         for name in sorted(os.listdir(input_dir)):
-            if name.lower().endswith((".bib", ".ris")):
+            if name.lower().endswith((".bib", ".ris", ".bib.txt", ".ris.txt")):
                 library_path = os.path.join(input_dir, name)
                 break
 

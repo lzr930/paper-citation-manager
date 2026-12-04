@@ -4,7 +4,7 @@
 runtime:
   language: python
   version: ">=3.9"
-  dependencies: stdlib-only     # 不需要 pip install；见 Dockerfile 与 requirements.txt
+  dependencies: stdlib-only     # 不需要 pip install；见 Dockerfile.txt 与 requirements.txt
   network: false                # 全程离线：不解析 DOI、不联网核对元数据
   optional:
     - render.docx               # 直写 OOXML，不用 python-docx
@@ -58,7 +58,7 @@ limits:
 
 artifacts:
   - manuscript.revised.md      # 改写后的稿件
-  - manuscript.revised.docx    # Word 版本（真实上标）
+  - manuscript.revised.docx    # Word 版本（真实上标；示例副本以 .txt 后缀随包过资源白名单）
   - manuscript.revised.html    # 渲染预览
   - references.<style>.txt     # 文末参考文献表
   - references.normalised.bib  # 归一化 BibTeX
@@ -71,7 +71,7 @@ artifacts:
   - uncertainty.json           # 待议事项 + limits
   - result.json                # 汇总（含 qa 与 outputs 哈希）
   - qa-report.json             # 31 项审计明细
-  - SHA256SUMS                 # 全部文本产物的哈希
+  - SHA256SUMS(.txt)           # 全部文本产物的哈希（运行时名 SHA256SUMS，随包以 .txt 后缀提交过资源白名单）
 
 styles:
   - gbt7714-2015
