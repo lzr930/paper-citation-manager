@@ -108,6 +108,7 @@ def uncertainty_items(plan, model, verification, dedup_result, records, style_id
                       proposals, unsupported):
     items = []
     sentences = {}
+    by_record = {record["id"]: record for record in records}
     for block in model["blocks"]:
         for sentence in block["sentences"]:
             sentences[sentence["sid"]] = sentence
@@ -160,7 +161,10 @@ def uncertainty_items(plan, model, verification, dedup_result, records, style_id
             items.append({
                 "kind": "citation_suggested_not_inserted",
                 "sentence_id": entry["sid"], "block_id": entry["block_id"],
+                "sentence": entry.get("sentence"),
                 "best": entry["best"], "score": entry["score"],
+                "candidate": by_record.get(entry["best"], {}).get("title"),
+                "candidate_key": by_record.get(entry["best"], {}).get("raw_key"),
                 "reason": "similarity below the insertion threshold",
                 "recommended_action": "read the sentence and the candidate; insert manually if it fits",
             })

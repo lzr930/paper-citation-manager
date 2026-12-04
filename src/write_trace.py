@@ -141,8 +141,7 @@ def main(argv=None):
                    "slots over %d items (%d resolved); %d verdicts (%d supported / %d weak / %d "
                    "undetermined, %d group outliers); audit %d checks, %d error, %d warning; "
                    "%.1f s."
-                   % (result["bibliography"]["input_records"],
-                      result["bibliography"]["records"],
+                   % (result["dedup"]["input"], result["dedup"]["output"],
                       len(citelib.read_json(os.path.join(args.out, "dedup-log.json"))["merges"]),
                       len(citelib.read_json(os.path.join(args.out, "dedup-log.json"))["refusals"]),
                       result["citations"]["slots"], result["verification"]["citations"],
