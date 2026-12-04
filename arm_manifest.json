@@ -41,14 +41,6 @@
         "bytes": 55507
       },
       {
-        "id": "manuscript-revised-docx",
-        "path": "examples/demo-case/output/manuscript.revised.docx",
-        "type": "data",
-        "format": "other",
-        "checksum_sha256": "939110ff5c610538e29955182ab24ea1b41bf158be82cee6b482a81d25587bdb",
-        "bytes": 20687
-      },
-      {
         "id": "manuscript-revised-html",
         "path": "examples/demo-case/output/manuscript.revised.html",
         "type": "data",

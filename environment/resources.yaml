@@ -58,7 +58,7 @@ limits:
 
 artifacts:
   - manuscript.revised.md      # 改写后的稿件
-  - manuscript.revised.docx    # Word 版本（真实上标；示例副本以 .txt 后缀随包过资源白名单）
+  - manuscript.revised.docx    # Word 版本（真实上标；运行时生成，不随静态资源提交——平台资源仅收 UTF-8 文本）
   - manuscript.revised.html    # 渲染预览
   - references.<style>.txt     # 文末参考文献表
   - references.normalised.bib  # 归一化 BibTeX

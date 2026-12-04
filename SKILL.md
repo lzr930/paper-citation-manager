@@ -57,7 +57,7 @@ python scripts/run_all.py --input /input --work /app/work --out /app/output
 | 文件 | 作用 |
 | --- | --- |
 | `manuscript.revised.md` | 改写后的稿件，标记已换成目标样式 |
-| `manuscript.revised.docx` | 同一份内容的 Word 版本（上标是真的上标；示例副本以 `.txt` 后缀随包过资源白名单，运行时仍为本名） |
+| `manuscript.revised.docx` | 同一份内容的 Word 版本（上标是真的上标；运行时生成，不随示例包提交——平台资源仅收 UTF-8 文本） |
 | `manuscript.revised.html` | 自查用的渲染预览，双击就能看 |
 | `references.<style>.txt` | 文末参考文献表，按目标样式逐条渲染 |
 | `references.normalised.bib` | 归一化后的 BibTeX，字段已补齐、重复已合并 |

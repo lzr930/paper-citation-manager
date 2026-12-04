@@ -30,7 +30,7 @@
 | 文件 | 关键内容 |
 | --- | --- |
 | `manuscript.revised.md` | 标记已换样式，参考文献表在 `## References` |
-| `manuscript.revised.docx` | 同一份 segment 列表直写 OOXML，上标是真上标 |
+| `manuscript.revised.docx` | 同一份 segment 列表直写 OOXML，上标是真上标（运行时生成，不随示例包提交） |
 | `manuscript.revised.html` | 内嵌 CSS，`.marker` 上标，双击即看 |
 | `references.<style>.txt` | 仅被引用的条目，按编号顺序 |
 | `references.normalised.bib` | 归一化字段 + `note` 里记合并来源 |

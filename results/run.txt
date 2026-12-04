@@ -5,4 +5,4 @@ dedup: 41 -> 39 records (2 merges, 0 reviews, 1 refusals)
 citations: 60 slots (0 inserted, 2 unresolved items, 2 need review)
 verify: {"citations": 84, "group_outliers": 4, "ok": 82, "needs_review": 0, "unresolved": 2, "supported": 4, "weak": 32, "undetermined": 48}
 audit: 31 checks, 0 error, 4 warning
-status: success | 12 outputs | 1.2s
+status: success | 12 outputs | 1.4s
