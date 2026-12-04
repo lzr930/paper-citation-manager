@@ -1,0 +1,188 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "引用挂得对 / marker inside the claim sentence",
+      "metric": "exact_match",
+      "actual_value": {
+        "markers": 60,
+        "outside_sentence": 0,
+        "in_caption": 0
+      },
+      "reference_value": {
+        "markers": 60,
+        "outside_sentence": 0,
+        "in_caption": 0
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "qa-report-json",
+      "explanation": "审计逐条比对标记的绝对偏移与所属句子的 [start,end) 区间；60 个槽全部落在句内，无一落进图注。"
+    },
+    {
+      "target": "编得顺 / numbering survives renumbering",
+      "metric": "exact_match",
+      "actual_value": {
+        "numbers": 34,
+        "contiguous": true,
+        "first_appearance": true,
+        "list_matches": true
+      },
+      "reference_value": {
+        "numbers": 34,
+        "contiguous": true,
+        "first_appearance": true,
+        "list_matches": true
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "qa-report-json",
+      "explanation": "编号由渲染顺序推导，不存储；selfcheck 的两条不变量另行验证删除后 1..N-1 连续、插入后整体 +1。"
+    },
+    {
+      "target": "收得净 / duplicate pairs merged with a stated basis",
+      "metric": "exact_match",
+      "actual_value": {
+        "merged": 2,
+        "refused": 1,
+        "reviews": 0,
+        "records_before": 41,
+        "records_after": 34
+      },
+      "reference_value": {
+        "merged": 2,
+        "refused": 1,
+        "reviews": 0,
+        "records_before": 41,
+        "records_after": 39
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "dedup-log-json",
+      "explanation": "两对是同一工作（同 DOI 一条、预印本与正式版一条，后者保留两个 DOI）；Sheldon 2017/2017a 同作者同年不同题，显式拒绝并写入依据。"
+    },
+    {
+      "target": "对得上 / every resolved citation carries a basis",
+      "metric": "exact_match",
+      "actual_value": {
+        "resolved_items": 82,
+        "with_basis": 82,
+        "verdicts": 84
+      },
+      "reference_value": {
+        "resolved_items": 82,
+        "with_basis": 82,
+        "verdicts": 84
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "citation-map-json",
+      "explanation": "82 条 resolved 全部带 signal/matched/detail；另 2 条 unresolved 不带臆造依据。"
+    },
+    {
+      "target": "不可判定的引用不被猜",
+      "metric": "exact_match",
+      "actual_value": {
+        "flagged_unresolved": 2,
+        "rendered_as_question_mark": true,
+        "uncertainty_items": 47
+      },
+      "reference_value": {
+        "flagged_unresolved": 2,
+        "rendered_as_question_mark": true
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "uncertainty-json",
+      "explanation": "注入缺陷里恰有 2 条本就不可能解析（年份差 10 年、查无此人），产物同样是 2 条 [?]，没有把其中任何一条猜成某条记录。"
+    },
+    {
+      "target": "全量审计",
+      "metric": "exact_match",
+      "actual_value": {
+        "checks": 31,
+        "errors": 0,
+        "warnings": 4
+      },
+      "reference_value": {
+        "checks": 31,
+        "errors": 0,
+        "warnings": 4
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "qa-report-json",
+      "explanation": "4 条 warning 是可解释的缺口：未被引用的库记录、有论断无引用的句子、4 条组内离群、1 个整节未引用。"
+    }
+  ],
+  "envelope": [
+    {
+      "param": "insert_threshold",
+      "min": 0.34,
+      "max": 0.6,
+      "unit": "score",
+      "tested": true
+    },
+    {
+      "param": "target_style",
+      "min": 1,
+      "max": 3,
+      "unit": "styles (gbt7714-2015/apa-7/vancouver)",
+      "tested": true
+    },
+    {
+      "param": "library_size",
+      "min": 3,
+      "max": 41,
+      "unit": "records",
+      "tested": true
+    },
+    {
+      "param": "manuscript_size",
+      "min": 1,
+      "max": 49253,
+      "unit": "characters",
+      "tested": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "多引组里删掉其中一条，组内还剩别的引用",
+      "symptom": "正文没有痕迹，检不出来；只有整句无引用时才进 claim_without_citation",
+      "evidence_artifact": "uncertainty-json"
+    },
+    {
+      "condition": "摘要完全不覆盖论断（标题级元数据）",
+      "symptom": "48 条判为 undetermined，其中部分可能其实是 supported；这是数据限制，不是工具判断",
+      "evidence_artifact": "verification-json"
+    },
+    {
+      "condition": "同作者同年的两篇不同文章",
+      "symptom": "硬拒绝合并（Sheldon 2017/2017a），代价是列表多一条；反过来误合并不可逆",
+      "evidence_artifact": "dedup-log-json"
+    },
+    {
+      "condition": "PDF 输入且无文本层",
+      "symptom": "退出码 3，result.json 的 reason 说明 text_layer 为 false，不产出空文档"
+    },
+    {
+      "condition": "文献库少于 3 条",
+      "symptom": "LIBRARY_SMALL 警告；去重与消歧的统计失去意义"
+    }
+  ],
+  "sensitivity": [
+    {
+      "param": "insert_threshold",
+      "range": "0.30..0.60",
+      "outcome_metric": "插入的引用数",
+      "outcome_range": "11..0（0.30→11，0.34→8，0.40→7，0.52→0，0.60→0）",
+      "evidence_trace": "trace/trace.jsonl"
+    },
+    {
+      "param": "title_jaccard",
+      "range": "0.75..0.85",
+      "outcome_metric": "去重决策分布",
+      "outcome_range": "0.75 以下送审、0.85 以上且一方为预印本才合并；示例两对均落在 1.00",
+      "evidence_trace": "trace/trace.jsonl"
+    }
+  ]
+}

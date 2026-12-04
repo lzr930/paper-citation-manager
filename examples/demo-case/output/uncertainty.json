@@ -1,0 +1,451 @@
+{
+  "case_id": "demo-greemetrics-2026",
+  "items": [
+    {
+      "kind": "unresolved_citation",
+      "slot_id": "c004",
+      "sentence_id": "b0007s04",
+      "display": "Adhi et al., 2034",
+      "reason": "no record in the library has this author surname and year",
+      "candidates": [],
+      "locator": "src-manuscript/b0007@3225-3401",
+      "recommended_action": "check the original source; the marker was kept as '?' rather than filled with a guess"
+    },
+    {
+      "kind": "unresolved_citation",
+      "slot_id": "c008",
+      "sentence_id": "b0011s03",
+      "display": "Prat et al., 2011",
+      "reason": "no record in the library has this author surname and year",
+      "candidates": [],
+      "locator": "src-manuscript/b0011@5463-5660",
+      "recommended_action": "check the original source; the marker was kept as '?' rather than filled with a guess"
+    },
+    {
+      "kind": "citation_may_not_support_claim",
+      "slot_id": "c003",
+      "sentence_id": "b0006s01",
+      "display": "Godara and Tripathi, 2024",
+      "record_id": "rec-0035",
+      "reason": "no term of this record appears in the claim, while another citation of the same sentence matches 0.51 of its terms",
+      "locator": "src-manuscript/b0006@1589-2143",
+      "recommended_action": "confirm by reading the cited work; titles alone cannot settle this"
+    },
+    {
+      "kind": "citation_may_not_support_claim",
+      "slot_id": "c017",
+      "sentence_id": "b0025s02",
+      "display": "Organic Syntheses, 1922",
+      "record_id": "rec-0001",
+      "reason": "no term of this record appears in the claim, while another citation of the same sentence matches 0.45 of its terms",
+      "locator": "src-manuscript/b0025@13623-14004",
+      "recommended_action": "confirm by reading the cited work; titles alone cannot settle this"
+    },
+    {
+      "kind": "citation_may_not_support_claim",
+      "slot_id": "c024",
+      "sentence_id": "b0040s01",
+      "display": "Adhi and Aqsha, 2024",
+      "record_id": "rec-0019",
+      "reason": "no term of this record appears in the claim, while another citation of the same sentence matches 0.57 of its terms",
+      "locator": "src-manuscript/b0040@20821-21163",
+      "recommended_action": "confirm by reading the cited work; titles alone cannot settle this"
+    },
+    {
+      "kind": "citation_may_not_support_claim",
+      "slot_id": "c027",
+      "sentence_id": "b0046s03",
+      "display": "Hessel et al., 2005",
+      "record_id": "rec-0008",
+      "reason": "no term of this record appears in the claim, while another citation of the same sentence matches 0.30 of its terms",
+      "locator": "src-manuscript/b0046@23531-23813",
+      "recommended_action": "confirm by reading the cited work; titles alone cannot settle this"
+    },
+    {
+      "kind": "record_missing_fields",
+      "record_id": "rec-0001",
+      "raw_key": "anon1922",
+      "missing": [
+        "authors"
+      ],
+      "reason": "the library entry does not carry these fields; nothing was filled in",
+      "recommended_action": "complete the entry from the publisher record"
+    },
+    {
+      "kind": "citation_suggested_not_inserted",
+      "sentence_id": "b0005s01",
+      "block_id": "b0005",
+      "best": "rec-0015",
+      "score": 0.471,
+      "reason": "similarity below the insertion threshold",
+      "recommended_action": "read the sentence and the candidate; insert manually if it fits"
+    },
+    {
+      "kind": "citation_suggested_not_inserted",
+      "sentence_id": "b0015s01",
+      "block_id": "b0015",
+      "best": "rec-0019",
+      "score": 0.372,
+      "reason": "similarity below the insertion threshold",
+      "recommended_action": "read the sentence and the candidate; insert manually if it fits"
+    },
+    {
+      "kind": "citation_suggested_not_inserted",
+      "sentence_id": "b0022s01",
+      "block_id": "b0022",
+      "best": "rec-0002",
+      "score": 0.515,
+      "reason": "similarity below the insertion threshold",
+      "recommended_action": "read the sentence and the candidate; insert manually if it fits"
+    },
+    {
+      "kind": "citation_suggested_not_inserted",
+      "sentence_id": "b0026s06",
+      "block_id": "b0026",
+      "best": "rec-0002",
+      "score": 0.518,
+      "reason": "similarity below the insertion threshold",
+      "recommended_action": "read the sentence and the candidate; insert manually if it fits"
+    },
+    {
+      "kind": "citation_suggested_not_inserted",
+      "sentence_id": "b0042s02",
+      "block_id": "b0042",
+      "best": "rec-0002",
+      "score": 0.514,
+      "reason": "similarity below the insertion threshold",
+      "recommended_action": "read the sentence and the candidate; insert manually if it fits"
+    },
+    {
+      "kind": "citation_suggested_not_inserted",
+      "sentence_id": "b0056s01",
+      "block_id": "b0056",
+      "best": "rec-0024",
+      "score": 0.429,
+      "reason": "similarity below the insertion threshold",
+      "recommended_action": "read the sentence and the candidate; insert manually if it fits"
+    },
+    {
+      "kind": "citation_suggested_not_inserted",
+      "sentence_id": "b0082s04",
+      "block_id": "b0082",
+      "best": "rec-0002",
+      "score": 0.489,
+      "reason": "similarity below the insertion threshold",
+      "recommended_action": "read the sentence and the candidate; insert manually if it fits"
+    },
+    {
+      "kind": "citation_suggested_not_inserted",
+      "sentence_id": "b0083s02",
+      "block_id": "b0083",
+      "best": "rec-0002",
+      "score": 0.484,
+      "reason": "similarity below the insertion threshold",
+      "recommended_action": "read the sentence and the candidate; insert manually if it fits"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0004s02",
+      "block_id": "b0004",
+      "best": "rec-0010",
+      "score": 0.374,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 37% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0005s01",
+      "block_id": "b0005",
+      "best": "rec-0015",
+      "score": 0.471,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 47% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0007s03",
+      "block_id": "b0007",
+      "best": "rec-0002",
+      "score": 0.497,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 49% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0008s02",
+      "block_id": "b0008",
+      "best": "rec-0005",
+      "score": 0.634,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 63% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0008s04",
+      "block_id": "b0008",
+      "best": "rec-0002",
+      "score": 0.701,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 70% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0010s02",
+      "block_id": "b0010",
+      "best": "rec-0002",
+      "score": 0.524,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 52% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0012s01",
+      "block_id": "b0012",
+      "best": "rec-0013",
+      "score": 0.398,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 39% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0015s01",
+      "block_id": "b0015",
+      "best": "rec-0019",
+      "score": 0.372,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 37% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0016s02",
+      "block_id": "b0016",
+      "best": "rec-0002",
+      "score": 0.484,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 48% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0018s01",
+      "block_id": "b0018",
+      "best": "rec-0002",
+      "score": 0.407,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 40% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0019s01",
+      "block_id": "b0019",
+      "best": "rec-0002",
+      "score": 0.503,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 50% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0021s04",
+      "block_id": "b0021",
+      "best": "rec-0002",
+      "score": 0.683,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 68% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0022s01",
+      "block_id": "b0022",
+      "best": "rec-0002",
+      "score": 0.515,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 51% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0025s03",
+      "block_id": "b0025",
+      "best": "rec-0002",
+      "score": 0.686,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 68% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0026s06",
+      "block_id": "b0026",
+      "best": "rec-0002",
+      "score": 0.518,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 51% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0034s01",
+      "block_id": "b0034",
+      "best": "rec-0031",
+      "score": 0.35,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 35% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0039s01",
+      "block_id": "b0039",
+      "best": "rec-0021",
+      "score": 0.476,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 47% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0039s02",
+      "block_id": "b0039",
+      "best": "rec-0007",
+      "score": 0.602,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 60% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0041s01",
+      "block_id": "b0041",
+      "best": "rec-0002",
+      "score": 0.665,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 66% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0042s02",
+      "block_id": "b0042",
+      "best": "rec-0002",
+      "score": 0.514,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 51% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0044s01",
+      "block_id": "b0044",
+      "best": "rec-0002",
+      "score": 0.503,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 50% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0047s03",
+      "block_id": "b0047",
+      "best": "rec-0002",
+      "score": 0.785,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 78% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0048s02",
+      "block_id": "b0048",
+      "best": "rec-0002",
+      "score": 0.351,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 35% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0049s01",
+      "block_id": "b0049",
+      "best": "rec-0002",
+      "score": 0.494,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 49% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0056s01",
+      "block_id": "b0056",
+      "best": "rec-0024",
+      "score": 0.429,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 42% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0075s01",
+      "block_id": "b0075",
+      "best": "rec-0002",
+      "score": 0.558,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 55% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0081s01",
+      "block_id": "b0081",
+      "best": "rec-0002",
+      "score": 0.589,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 58% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0081s03",
+      "block_id": "b0081",
+      "best": "rec-0002",
+      "score": 0.504,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 50% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0082s04",
+      "block_id": "b0082",
+      "best": "rec-0002",
+      "score": 0.489,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 48% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0083s02",
+      "block_id": "b0083",
+      "best": "rec-0002",
+      "score": 0.484,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 48% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0086s01",
+      "block_id": "b0086",
+      "best": "rec-0002",
+      "score": 0.524,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 52% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    },
+    {
+      "kind": "claim_without_citation",
+      "sentence_id": "b0090s01",
+      "block_id": "b0090",
+      "best": "rec-0002",
+      "score": 0.711,
+      "reason": "the sentence makes a checkable claim but carries no citation, and a library record shares 71% of its terms",
+      "recommended_action": "confirm whether a source is needed; nothing was inserted"
+    }
+  ],
+  "summary": {
+    "items": 47,
+    "by_kind": {
+      "unresolved_citation": 2,
+      "citation_may_not_support_claim": 4,
+      "record_missing_fields": 1,
+      "citation_suggested_not_inserted": 8,
+      "claim_without_citation": 32
+    }
+  },
+  "limits": [
+    "Claim-to-reference support is judged from titles and abstracts only; without full text, 'undetermined' means undecidable, not doubtful.",
+    "A citation deleted from a group that still has citations leaves no trace in the text; only wholly uncited sentences can be detected.",
+    "DOI resolution was not attempted: the pipeline runs offline, so a DOI is checked for shape and uniqueness, not for existence at the registration agency.",
+    "Tables and figure captions are read but never used as insertion points."
+  ]
+}

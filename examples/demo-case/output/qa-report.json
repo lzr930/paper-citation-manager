@@ -1,0 +1,331 @@
+{
+  "checks": [
+    {
+      "id": "RESULT_CONTRACT",
+      "severity": "error",
+      "description": "result.json carries case_id, status and every key the case asked for",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "MANUSCRIPT_PRESERVED",
+      "severity": "error",
+      "description": "every input sentence survives in the rewritten manuscript",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "MARKER_RESOLVES",
+      "severity": "error",
+      "description": "every rendered marker points at a number between 1 and 34",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "NUMBERING_FIRST_APPEARANCE",
+      "severity": "error",
+      "description": "numbers are assigned in order of first appearance",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "NUMBERING_CONTIGUOUS",
+      "severity": "error",
+      "description": "the cited numbers are exactly 1..N with no repeats inside a marker",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "LIST_MATCHES_MARKERS",
+      "severity": "error",
+      "description": "the reference list holds exactly the cited records, in number order",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "MARKER_IN_CLAIM_SENTENCE",
+      "severity": "error",
+      "description": "every marker sits inside the sentence that carries its claim",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "MARKER_NOT_IN_CAPTION",
+      "severity": "error",
+      "description": "no citation was placed in a table or a figure caption",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "OFFSET_ROUNDTRIP",
+      "severity": "error",
+      "description": "every sentence offset reproduces the sentence from the canonical text",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "BASIS_RECORDED",
+      "severity": "error",
+      "description": "every resolved citation records why it resolved",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "RECORD_TRACEABLE",
+      "severity": "error",
+      "description": "every record in the list traces back to a library entry",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "NO_FABRICATED_METADATA",
+      "severity": "error",
+      "description": "no rendered field was invented; each value exists in a source record",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "STYLE_CONFORMANCE",
+      "severity": "error",
+      "description": "every rendered entry matches the gbt7714-2015 pattern for its type",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "REQUIRED_FIELDS_FLAGGED",
+      "severity": "error",
+      "description": "every record missing a required field says so in the output",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "NO_DUPLICATE_ENTRY",
+      "severity": "error",
+      "description": "no two list entries are the same work",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "DEDUP_JUSTIFIED",
+      "severity": "error",
+      "description": "every merge and every refusal carries its signals and its reason",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "VERDICT_PRESENT",
+      "severity": "error",
+      "description": "every citation has a support verdict and an integrity status",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "UNSUPPORTED_FLAGGED",
+      "severity": "error",
+      "description": "every questionable citation is written into uncertainty.json",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "UNRESOLVED_MARKED",
+      "severity": "error",
+      "description": "an unresolved citation is visible in the text as '?', not silently dropped",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "CHANGE_LOG_COMPLETE",
+      "severity": "error",
+      "description": "every edited block has a before/after record",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "ACTION_COVERAGE",
+      "severity": "error",
+      "description": "each action the case asked for has a status and a count",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "SOURCE_IDENTITY",
+      "severity": "error",
+      "description": "each source keeps its own DOI, licence and hash",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "UNCITED_RECORD",
+      "severity": "warning",
+      "description": "library records that never appear in the text",
+      "pass": false,
+      "failures": [
+        "rec-0003 (anastas1998)",
+        "rec-0016 (romagnoli2008)",
+        "rec-0020 (enoki2007)",
+        "rec-0037 (alidmat2026)",
+        "rec-0038 (jimenezgonzalez2011)"
+      ],
+      "count": 5,
+      "hint": ""
+    },
+    {
+      "id": "CLAIM_WITHOUT_CITATION",
+      "severity": "warning",
+      "description": "sentences that make a checkable claim but carry no citation",
+      "pass": false,
+      "failures": [
+        "b0004s02: Their structural simplicity, combined with pharmacological potential, has positi",
+        "b0005s01: The Claisen–Schmidt condensation remains the most widely employed synthetic rout",
+        "b0007s03: Green chemistry metrics—such as reaction mass efficiency (RME), process mass int",
+        "b0008s02: To the best of our knowledge, no previous review has comprehensively evaluated r",
+        "b0008s04: Accordingly, this Mini Review critically examines recent advances in sustainable",
+        "b0010s02: In this context, green chemistry metrics have emerged as valuable instruments fo",
+        "b0012s01: Despite their widespread use, these metrics present inherent limitations.",
+        "b0015s01: In addition to mass-based metrics, specific energy consumption (SEC) is especial",
+        "b0016s02: In many cases, incomplete experimental information—such as missing solvent quant",
+        "b0018s01: In the present review, representative Claisen–Schmidt condensation methodologies",
+        "b0019s01: Therefore, while green chemistry metrics provide a valuable framework for evalua",
+        "b0021s04: Only methodologies providing sufficient experimental information to enable recal"
+      ],
+      "count": 32,
+      "hint": ""
+    },
+    {
+      "id": "YEAR_TOLERANCE",
+      "severity": "warning",
+      "description": "citations whose year differs from the record by one",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "FIELD_INFERRED",
+      "severity": "warning",
+      "description": "records whose metadata came from a citation string, not from a deposit",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "AMBIGUOUS_CITATION",
+      "severity": "warning",
+      "description": "citations the library cannot separate",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "CITATION_GROUP_OUTLIER",
+      "severity": "warning",
+      "description": "a citation with no lexical support inside a group that has some",
+      "pass": false,
+      "failures": [
+        "c003: Rapid synthesis and antifungal evaluation of prenylated chalcones: A s",
+        "c017: BENZALACETOPHENONE",
+        "c024: Comparative studies on thermal, microwave‐assisted, and ultrasound‐pro",
+        "c027: Micromixers-a review on passive and active mixing principles"
+      ],
+      "count": 4,
+      "hint": ""
+    },
+    {
+      "id": "SHORT_ENTRY",
+      "severity": "warning",
+      "description": "list entries too short to be a complete reference",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "LIBRARY_SMALL",
+      "severity": "warning",
+      "description": "the library is suspiciously small",
+      "pass": true,
+      "failures": [],
+      "count": 0,
+      "hint": ""
+    },
+    {
+      "id": "SECTION_WITHOUT_CITATIONS",
+      "severity": "warning",
+      "description": "sections that cite nothing at all",
+      "pass": false,
+      "failures": [
+        "3. Green strategies for Claisen–Schmidt condensation",
+        "3.2. Catalytic systems",
+        "6. Conclusion",
+        "Author contributions",
+        "Conflict of interest",
+        "Funding Statement",
+        "Generative AI statement",
+        "Publisher’s note"
+      ],
+      "count": 8,
+      "hint": ""
+    }
+  ],
+  "counts": {
+    "checks": 31,
+    "errors": 0,
+    "warnings": 4,
+    "passed": 27
+  },
+  "failed_ids": {
+    "error": [],
+    "warning": [
+      "UNCITED_RECORD",
+      "CLAIM_WITHOUT_CITATION",
+      "CITATION_GROUP_OUTLIER",
+      "SECTION_WITHOUT_CITATIONS"
+    ]
+  }
+}

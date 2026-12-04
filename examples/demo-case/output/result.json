@@ -1,0 +1,603 @@
+{
+  "case_id": "demo-greemetrics-2026",
+  "status": "success",
+  "built_at": "2026-12-04T00:00:00Z",
+  "task": "Repair the citations in manuscript.md and rebuild a GB/T 7714-2015 numeric reference list from library.bib, merging duplicates and verifying that every citation resolves and matches its claim.",
+  "contract": {
+    "output_contract": [
+      "manuscript",
+      "bibliography",
+      "citation_map",
+      "dedup_log",
+      "verification",
+      "uncertainty",
+      "change_log",
+      "qa_report"
+    ],
+    "style": "gbt7714-2015",
+    "citation_system": "numeric",
+    "actions": [
+      "convert",
+      "insert",
+      "renumber",
+      "dedup",
+      "verify"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "src-review",
+      "title": "Green metrics in chalcone synthesis via Claisen-Schmidt condensation: a critical mini review",
+      "doi": "10.3389/fchem.2026.1909081",
+      "authors": [
+        "Pamela Mendioroz",
+        "M Julia Castro",
+        "Vanina Estrada",
+        "Darío C Gerbino"
+      ],
+      "license": "CC BY 4.0",
+      "path": "manuscript.md",
+      "sha256": "c3507bec04604afffe7dfc4f66c77726d06707f6ebe9a60ac884c05f6b7e89de"
+    }
+  ],
+  "manuscript": {
+    "input_format": "markdown",
+    "blocks": 106,
+    "sentences": 285,
+    "chars": 49253,
+    "citations_before": {
+      "author_year": 60
+    },
+    "citations_after": {
+      "slots": 60,
+      "inserted": 0
+    },
+    "artifacts": {
+      "markdown": "manuscript.revised.md",
+      "docx": "manuscript.revised.docx",
+      "html_preview": "manuscript.revised.html"
+    }
+  },
+  "citations": {
+    "slots": 60,
+    "items": 84,
+    "resolved": 82,
+    "unresolved": 2,
+    "inserted": 0,
+    "map": "citation-map.csv",
+    "numbering": {
+      "system": "numeric",
+      "order": [
+        "rec-0011",
+        "rec-0035",
+        "rec-0018",
+        "rec-0022",
+        "rec-0023",
+        "rec-0021",
+        "rec-0032",
+        "rec-0026",
+        "rec-0028",
+        "rec-0033",
+        "rec-0014",
+        "rec-0001",
+        "rec-0005",
+        "rec-0012",
+        "rec-0006",
+        "rec-0013",
+        "rec-0002",
+        "rec-0029",
+        "rec-0017",
+        "rec-0019",
+        "rec-0010",
+        "rec-0025",
+        "rec-0039",
+        "rec-0031",
+        "rec-0007",
+        "rec-0009",
+        "rec-0027",
+        "rec-0008",
+        "rec-0004",
+        "rec-0030",
+        "rec-0015",
+        "rec-0024",
+        "rec-0034",
+        "rec-0036"
+      ],
+      "numbers": {
+        "rec-0011": 1,
+        "rec-0035": 2,
+        "rec-0018": 3,
+        "rec-0022": 4,
+        "rec-0023": 5,
+        "rec-0021": 6,
+        "rec-0032": 7,
+        "rec-0026": 8,
+        "rec-0028": 9,
+        "rec-0033": 10,
+        "rec-0014": 11,
+        "rec-0001": 12,
+        "rec-0005": 13,
+        "rec-0012": 14,
+        "rec-0006": 15,
+        "rec-0013": 16,
+        "rec-0002": 17,
+        "rec-0029": 18,
+        "rec-0017": 19,
+        "rec-0019": 20,
+        "rec-0010": 21,
+        "rec-0025": 22,
+        "rec-0039": 23,
+        "rec-0031": 24,
+        "rec-0007": 25,
+        "rec-0009": 26,
+        "rec-0027": 27,
+        "rec-0008": 28,
+        "rec-0004": 29,
+        "rec-0030": 30,
+        "rec-0015": 31,
+        "rec-0024": 32,
+        "rec-0034": 33,
+        "rec-0036": 34
+      }
+    }
+  },
+  "bibliography": {
+    "style": "gbt7714-2015",
+    "records": 34,
+    "input_records": 41,
+    "duplicates_merged": 2,
+    "artifacts": [
+      "references.gbt7714-2015.txt",
+      "references.normalised.bib"
+    ],
+    "gaps": [
+      {
+        "record_id": "rec-0001",
+        "raw_key": "anon1922",
+        "missing": [
+          "authors"
+        ]
+      }
+    ],
+    "list": [
+      {
+        "number": 1,
+        "record_id": "rec-0011",
+        "raw_key": "cheenpracha2006",
+        "rendered": "[1] CHEENPRACHA S, KARALAI C, PONGLIMANONT C, et al. Anti-HIV-1 protease activity of compounds from Boesenbergia pandurata[J]. Bioorganic & Medicinal Chemistry, 2006, 14(6): 1710-1714. DOI:10.1016/j.bmc.2005.10.019."
+      },
+      {
+        "number": 2,
+        "record_id": "rec-0035",
+        "raw_key": "godara2024",
+        "rendered": "[2] GODARA R, TRIPATHI K, KUMAR R, et al. Rapid synthesis and antifungal evaluation of prenylated chalcones: A structure-activity relationship and molecular docking study[J]. Results in Chemistry, 2024, 12: 101912. DOI:10.1016/j.rechem.2024.101912."
+      },
+      {
+        "number": 3,
+        "record_id": "rec-0018",
+        "raw_key": "turani2024",
+        "rendered": "[3] TURANI O, CASTRO MJ, VAZZANA J, et al. Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach[J]. ChemMedChem, 2024, 19(13). DOI:10.1002/cmdc.202400071."
+      },
+      {
+        "number": 4,
+        "record_id": "rec-0022",
+        "raw_key": "chimenti2010",
+        "rendered": "[4] CHIMENTI F, FIORAVANTI R, BOLASCO A, et al. A new series of flavones, thioflavones, and flavanones as selective monoamine oxidase-B inhibitors[J]. Bioorganic & Medicinal Chemistry, 2010, 18(3): 1273-1279. DOI:10.1016/j.bmc.2009.12.029."
+      },
+      {
+        "number": 5,
+        "record_id": "rec-0023",
+        "raw_key": "sashidhara2010",
+        "rendered": "[5] SASHIDHARA KV, KUMAR A, KUMAR M, et al. Synthesis and in vitro evaluation of novel coumarin-chalcone hybrids as potential anticancer agents[J]. Bioorganic & Medicinal Chemistry Letters, 2010, 20(24): 7205-7211. DOI:10.1016/j.bmcl.2010.10.116."
+      },
+      {
+        "number": 6,
+        "record_id": "rec-0021",
+        "raw_key": "dotta2025",
+        "rendered": "[6] DOTTA D, GASTALDI M, FIN A, et al. Chalcone Synthesis by Green Claisen-Schmidt Reaction in Cationic and Nonionic Micellar Media[J]. The Journal of Organic Chemistry, 2025, 90(8): 2915-2926. DOI:10.1021/acs.joc.4c02616."
+      },
+      {
+        "number": 7,
+        "record_id": "rec-0032",
+        "raw_key": "lahyani2013",
+        "rendered": "[7] LAHYANI A, CHTOUROU M, FRIKHA MH, et al. Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation[J]. Ultrasonics Sonochemistry, 2013, 20(5): 1296-1301. DOI:10.1016/j.ultsonch.2013.01.017."
+      },
+      {
+        "number": 8,
+        "record_id": "rec-0026",
+        "raw_key": "qian2011",
+        "rendered": "[8] QIAN H, LIU D, LV C. Synthesis of Chalcones via Claisen-Schmidt Reaction Catalyzed by Sulfonic Acid-Functional Ionic Liquids[J]. Industrial & Engineering Chemistry Research, 2011, 50(2): 1146-1149. DOI:10.1021/ie101790k."
+      },
+      {
+        "number": 9,
+        "record_id": "rec-0028",
+        "raw_key": "shen2008",
+        "rendered": "[9] SHEN J, WANG H, LIU H, et al. Brønsted acidic ionic liquids as dual catalyst and solvent for environmentally friendly synthesis of chalcone[J]. Journal of Molecular Catalysis A: Chemical, 2008, 280(1-2): 24-28. DOI:10.1016/j.molcata.2007.10.021."
+      },
+      {
+        "number": 10,
+        "record_id": "rec-0033",
+        "raw_key": "tedesco2026",
+        "rendered": "[10] TEDESCO L, VERDINI F, CALCIO GAUDINO E, et al. Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO[J]. Green Chemistry, 2026, 28(12): 5334-5346. DOI:10.1039/d5gc06471f."
+      },
+      {
+        "number": 11,
+        "record_id": "rec-0014",
+        "raw_key": "yadav2020",
+        "rendered": "[11] YADAV GD, WAGH DP. Claisen-Schmidt Condensation using Green Catalytic Processes: A Critical Review[J]. ChemistrySelect, 2020, 5(29): 9059-9085. DOI:10.1002/slct.202001737."
+      },
+      {
+        "number": 12,
+        "record_id": "rec-0001",
+        "raw_key": "anon1922",
+        "rendered": "[12] Anon. BENZALACETOPHENONE[J]. Organic Syntheses, 1922, 2: 1. DOI:10.15227/orgsyn.002.0001."
+      },
+      {
+        "number": 13,
+        "record_id": "rec-0005",
+        "raw_key": "constable2002",
+        "rendered": "[13] CONSTABLE DJC, CURZONS AD, CUNNINGHAM VL. Metrics to ‘green’ chemistry-which are the best?[J]. Green Chem., 2002, 4(6): 521-527. DOI:10.1039/b206169b."
+      },
+      {
+        "number": 14,
+        "record_id": "rec-0012",
+        "raw_key": "sheldon2017",
+        "rendered": "[14] SHELDON RA. The E factor 25 years on: the rise of green chemistry and sustainability[J]. Green Chemistry, 2017, 19(1): 18-43. DOI:10.1039/c6gc02157c."
+      },
+      {
+        "number": 15,
+        "record_id": "rec-0006",
+        "raw_key": "trost1991",
+        "rendered": "[15] TROST B. The Atom Economy-A Search for Synthetic Efficiency[J]. Science, 1991, 254(5037): 1471-1477. DOI:10.1126/science.1962206."
+      },
+      {
+        "number": 16,
+        "record_id": "rec-0013",
+        "raw_key": "sheldon2017a",
+        "rendered": "[16] SHELDON RA. Metrics of Green Chemistry and Sustainability: Past, Present, and Future[J]. ACS Sustainable Chemistry & Engineering, 2017, 6(1): 32-48. DOI:10.1021/acssuschemeng.7b03505."
+      },
+      {
+        "number": 17,
+        "record_id": "rec-0002",
+        "raw_key": "martnez2022",
+        "rendered": "[17] MARTÍNEZ J, CORTÉS JF, MIRANDA R. Green Chemistry Metrics, A Review[J]. Processes, 2022, 10(7): 1274. DOI:10.3390/pr10071274."
+      },
+      {
+        "number": 18,
+        "record_id": "rec-0029",
+        "raw_key": "vanaken2006",
+        "rendered": "[18] VAN AKEN K, STREKOWSKI L, PATINY L. EcoScale, a semi-quantitative tool to select an organic preparation based on economical and ecological parameters[J]. Beilstein Journal of Organic Chemistry, 2006, 2. DOI:10.1186/1860-5397-2-3."
+      },
+      {
+        "number": 19,
+        "record_id": "rec-0017",
+        "raw_key": "mcelroy2015",
+        "rendered": "[19] MCELROY CR, CONSTANTINOU A, JONES LC, et al. Towards a holistic approach to metrics for the 21st century pharmaceutical industry[J]. Green Chemistry, 2015, 17(5): 3111-3121. DOI:10.1039/c5gc00340g."
+      },
+      {
+        "number": 20,
+        "record_id": "rec-0019",
+        "raw_key": "adhi2024",
+        "rendered": "[20] ADHI TP, AQSHA A, INDARTO A. Comparative studies on thermal, microwave-assisted, and ultrasound-promoted preparations[J]. Green chemical synthesis with microwaves and ultrasound, 2024: 337-380."
+      },
+      {
+        "number": 21,
+        "record_id": "rec-0010",
+        "raw_key": "mulugeta2022",
+        "rendered": "[21] MULUGETA D. A Review of Synthesis Methods of Chalcones, Flavonoids, and Coumarins[J]. Science Journal of Chemistry, 2022, 10(2): 41-52. DOI:10.11648/j.sjc.20221002.12."
+      },
+      {
+        "number": 22,
+        "record_id": "rec-0025",
+        "raw_key": "narender2007",
+        "rendered": "[22] NARENDER T, PAPI REDDY K. A simple and highly efficient method for the synthesis of chalcones by using borontrifluoride-etherate[J]. Tetrahedron Letters, 2007, 48(18): 3177-3180. DOI:10.1016/j.tetlet.2007.03.054."
+      },
+      {
+        "number": 23,
+        "record_id": "rec-0039",
+        "raw_key": "climent1995",
+        "rendered": "[23] CLIMENT MJ, CORMA A, IBORRA S, et al. Base Catalysis for Fine Chemicals Production: Claisen-Schmidt Condensation on Zeolites and Hydrotalcites for the Production of Chalcones and Flavanones of Pharmaceutical Interest[J]. Journal of Catalysis, 1995, 151(1): 60-66. DOI:10.1006/jcat.1995.1008."
+      },
+      {
+        "number": 24,
+        "record_id": "rec-0031",
+        "raw_key": "yang2016",
+        "rendered": "[24] YANG S, HUANG P, PENG L, et al. Hierarchical flowerlike magnesium oxide hollow spheres with extremely high surface area for adsorption and catalysis[J]. Journal of Materials Chemistry A, 2016, 4(2): 400-406. DOI:10.1039/c5ta08542j."
+      },
+      {
+        "number": 25,
+        "record_id": "rec-0007",
+        "raw_key": "smith2014",
+        "rendered": "[25] SMITH EL, ABBOTT AP, RYDER KS. Deep Eutectic Solvents (DESs) and Their Applications[J]. Chemical Reviews, 2014, 114(21): 11060-11082. DOI:10.1021/cr300162p."
+      },
+      {
+        "number": 26,
+        "record_id": "rec-0009",
+        "raw_key": "welton1999",
+        "rendered": "[26] WELTON T. Room-Temperature Ionic Liquids. Solvents for Synthesis and Catalysis[J]. Chemical Reviews, 1999, 99(8): 2071-2084. DOI:10.1021/cr980032t."
+      },
+      {
+        "number": 27,
+        "record_id": "rec-0027",
+        "raw_key": "tiecco2016",
+        "rendered": "[27] TIECCO M, GERMANI R, CARDELLINI F. Carbon-carbon bond formation in acid deep eutectic solvent: chalcones synthesis via Claisen-Schmidt reaction[J]. RSC Advances, 2016, 6(49): 43740-43747. DOI:10.1039/c6ra04721a."
+      },
+      {
+        "number": 28,
+        "record_id": "rec-0008",
+        "raw_key": "hessel2005",
+        "rendered": "[28] HESSEL V, LÖWE H, SCHÖNFELD F. Micromixers-a review on passive and active mixing principles[J]. Chemical Engineering Science, 2005, 60(8-9): 2479-2501. DOI:10.1016/j.ces.2004.11.033."
+      },
+      {
+        "number": 29,
+        "record_id": "rec-0004",
+        "raw_key": "plutschack2017",
+        "rendered": "[29] PLUTSCHACK MB, PIEBER B, GILMORE K, et al. The Hitchhiker’s Guide to Flow Chemistry[J]. Chemical Reviews, 2017, 117(18): 11796-11893. DOI:10.1021/acs.chemrev.7b00183."
+      },
+      {
+        "number": 30,
+        "record_id": "rec-0030",
+        "raw_key": "pucihar2025",
+        "rendered": "[30] PUCIHAR U, VRAČAR P, BITENC M, et al. Self-optimization of Claisen-Schmidt condensation in an automated microflow reaction system using machine learning[J]. Computers & Chemical Engineering, 2025, 201: 109261. DOI:10.1016/j.compchemeng.2025.109261."
+      },
+      {
+        "number": 31,
+        "record_id": "rec-0015",
+        "raw_key": "calvino2006",
+        "rendered": "[31] CALVINO V, PICALLO M, LÓPEZ-PEINADO AJ, et al. Ultrasound accelerated Claisen-Schmidt condensation: A green route to chalcones[J]. Applied Surface Science, 2006, 252(17): 6071-6074. DOI:10.1016/j.apsusc.2005.11.006."
+      },
+      {
+        "number": 32,
+        "record_id": "rec-0024",
+        "raw_key": "adnan2020",
+        "rendered": "[32] ADNAN D, SINGH B, MEHTA SK, et al. Simple and solvent free practical procedure for chalcones: An expeditious, mild and greener approach[J]. Current Research in Green and Sustainable Chemistry, 2020, 3: 100041. DOI:10.1016/j.crgsc.2020.100041."
+      },
+      {
+        "number": 33,
+        "record_id": "rec-0034",
+        "raw_key": "henderson2011",
+        "rendered": "[33] HENDERSON RK, JIMÉNEZ-GONZÁLEZ C, CONSTABLE DJC, et al. Expanding GSK's solvent selection guide - embedding sustainability into solvent selection starting at medicinal chemistry[J]. Green Chemistry, 2011, 13(4): 854. DOI:10.1039/c0gc00918k."
+      },
+      {
+        "number": 34,
+        "record_id": "rec-0036",
+        "raw_key": "kernaghan2024",
+        "rendered": "[34] KERNAGHAN SM, COADY T, KINSELLA M, et al. A tutorial review for research laboratories to support the vital path toward inherently sustainable and green synthetic chemistry[J]. RSC Sustainability, 2024, 2(3): 578-607. DOI:10.1039/d3su00324h."
+      }
+    ]
+  },
+  "dedup": {
+    "input": 41,
+    "output": 39,
+    "merges": 2,
+    "reviews": 0,
+    "refusals": 1,
+    "log": "dedup-log.json",
+    "decisions": [
+      {
+        "pair": [
+          "sheldon2017",
+          "sheldon2017a"
+        ],
+        "decision": "keep_separate",
+        "kind": "same_author_year",
+        "basis": "same author surname(s) and the same year, but a different title and DOI: distinct works by the same author are the most expensive thing to merge by accident, so they stay apart"
+      },
+      {
+        "pair": [
+          "calvino2006",
+          "calvino2005preprint"
+        ],
+        "decision": "merge",
+        "kind": "version",
+        "basis": "same title and authors; one record is a preprint, so the published record becomes canonical and both DOIs are retained"
+      },
+      {
+        "pair": [
+          "adnan2020",
+          "adnan2020duplicate"
+        ],
+        "decision": "merge",
+        "kind": "identical",
+        "basis": "same DOI; the DOI is an identifier, so the records are the same work"
+      }
+    ]
+  },
+  "verification": {
+    "citations": 84,
+    "group_outliers": 4,
+    "ok": 82,
+    "needs_review": 0,
+    "unresolved": 2,
+    "supported": 4,
+    "weak": 32,
+    "undetermined": 48,
+    "artifact": "verification.json",
+    "reasons": {
+      "no_lexical_support": 46,
+      "no_support_in_group": 4,
+      "unresolved_citation": 2,
+      "missing_fields": 5
+    }
+  },
+  "changes": {
+    "blocks_changed": 32,
+    "log": "change-log.json",
+    "citations_changed": 60
+  },
+  "uncertainty": {
+    "items": 47,
+    "by_kind": {
+      "unresolved_citation": 2,
+      "citation_may_not_support_claim": 4,
+      "record_missing_fields": 1,
+      "citation_suggested_not_inserted": 8,
+      "claim_without_citation": 32
+    },
+    "artifact": "uncertainty.json",
+    "limits": [
+      "Claim-to-reference support is judged from titles and abstracts only; without full text, 'undetermined' means undecidable, not doubtful.",
+      "A citation deleted from a group that still has citations leaves no trace in the text; only wholly uncited sentences can be detected.",
+      "DOI resolution was not attempted: the pipeline runs offline, so a DOI is checked for shape and uniqueness, not for existence at the registration agency.",
+      "Tables and figure captions are read but never used as insertion points."
+    ]
+  },
+  "actions": [
+    {
+      "action": "convert",
+      "status": "done",
+      "count": 60,
+      "note": "60 citations rewritten into gbt7714-2015, 2 left marked"
+    },
+    {
+      "action": "insert",
+      "status": "done",
+      "count": 0,
+      "note": "inserted only where a library record matched above 0.52; 8 further candidates were reported instead"
+    },
+    {
+      "action": "renumber",
+      "status": "done",
+      "count": 34,
+      "note": "32 of 34 numbers differ from the library order; numbers are derived from first appearance"
+    },
+    {
+      "action": "dedup",
+      "status": "done",
+      "count": 2,
+      "note": "2 merges, 0 reviews, 1 refusals logged"
+    },
+    {
+      "action": "verify",
+      "status": "done",
+      "count": 84,
+      "note": "82 ok, 0 to review, 2 unresolved, 4 group outliers"
+    }
+  ],
+  "qa": {
+    "checks": 31,
+    "errors": 0,
+    "warnings": 4,
+    "artifact": "qa-report.json",
+    "failed": {
+      "error": [],
+      "warning": [
+        "UNCITED_RECORD",
+        "CLAIM_WITHOUT_CITATION",
+        "CITATION_GROUP_OUTLIER",
+        "SECTION_WITHOUT_CITATIONS"
+      ]
+    }
+  },
+  "pipeline": [
+    {
+      "step": "intake",
+      "status": "ok"
+    },
+    {
+      "step": "parse",
+      "status": "ok"
+    },
+    {
+      "step": "dedup",
+      "status": "ok"
+    },
+    {
+      "step": "match",
+      "status": "ok"
+    },
+    {
+      "step": "cite",
+      "status": "ok"
+    },
+    {
+      "step": "verify",
+      "status": "ok"
+    },
+    {
+      "step": "render",
+      "status": "ok"
+    },
+    {
+      "step": "export",
+      "status": "ok"
+    },
+    {
+      "step": "audit",
+      "status": "ok"
+    },
+    {
+      "step": "assemble",
+      "status": "ok"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "manuscript.revised.md",
+      "bytes": 55507,
+      "sha256": "8315a82d1803cea31ab330417705a75dd118f7ed86d6a16f42fa44fd4e4b057c"
+    },
+    {
+      "path": "manuscript.revised.docx",
+      "bytes": 20687,
+      "sha256": "939110ff5c610538e29955182ab24ea1b41bf158be82cee6b482a81d25587bdb"
+    },
+    {
+      "path": "manuscript.revised.html",
+      "bytes": 59500,
+      "sha256": "2a5d2042a6474996f934f1548e756e7e4b5636127dc0c58c24b9827944e53a03"
+    },
+    {
+      "path": "references.gbt7714-2015.txt",
+      "bytes": 7097,
+      "sha256": "81e4485822ee1d28a30a9a6cbaa995ff974f25ff2ab7017e091c5632a0004ce2"
+    },
+    {
+      "path": "references.normalised.bib",
+      "bytes": 14272,
+      "sha256": "cfbf775d633ef674879809f400aee44a7b68beff52e8df86b0bdecfefbf01e47"
+    },
+    {
+      "path": "citation-map.csv",
+      "bytes": 34646,
+      "sha256": "8cde7a42710288eb66938fa186ef2854bb2ec1260297b37bddef0056e9a56ddf"
+    },
+    {
+      "path": "citation-map.json",
+      "bytes": 58313,
+      "sha256": "dc59ff2f6cd22158cb773fbd785a0808b405a67814b8041fb3949ba83af1a3c7"
+    },
+    {
+      "path": "dedup-log.json",
+      "bytes": 59119,
+      "sha256": "442c9d9ac68346361af694629efdfc58cd716aa1ea1204d45b270df0b6d7b2cf"
+    },
+    {
+      "path": "dedup-log.md",
+      "bytes": 1026,
+      "sha256": "9c428198e4ec35312377435ca32b54488ececcf5ed88ea721fda0992e719025e"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 113928,
+      "sha256": "dd092f383928f0e6b5e54312d0850d46b4567494cd73799a32110f5c85d1a0d8"
+    },
+    {
+      "path": "change-log.json",
+      "bytes": 21060,
+      "sha256": "dff7da7a07d7e8f7d5335a728e26b9aa78f058996dd3412e522d4a9d4a00f47a"
+    },
+    {
+      "path": "uncertainty.json",
+      "bytes": 18459,
+      "sha256": "0fc118532b551b5c5d2e360fcc34611eae17b703992a3241dd2e511c8872f77f"
+    }
+  ],
+  "uncertainty_items": 47,
+  "citation_map": "citation-map.json",
+  "dedup_log": "dedup-log.json",
+  "verification_report": "verification.json",
+  "change_log": "change-log.json",
+  "qa_report": "qa-report.json",
+  "bibliography_output": "references.gbt7714-2015.txt"
+}

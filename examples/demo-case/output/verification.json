@@ -1,0 +1,3097 @@
+{
+  "citations": [
+    {
+      "slot_id": "c001",
+      "sid": "b0004s01",
+      "block_id": "b0004",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Cheenpracha et al., 2006",
+      "record_id": "rec-0011",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Chalcones (1,3-diaryl-2-propen-1-ones) represent a versatile class of α,β-unsaturated carbonyl compounds with a broad spectrum of biological activities, including antifungal, anthelmintic, anticancer, antiviral, antioxidant, and antidiabetic effects (Cheenpracha et al., 2006; Godara et al., 2024; Turani et al., 2024).",
+        "locator": "src-manuscript/b0004@243-562"
+      },
+      "record": {
+        "title": "Anti-HIV-1 protease activity of compounds from Boesenbergia pandurata",
+        "year": 2006,
+        "doi": "10.1016/j.bmc.2005.10.019",
+        "authors": [
+          "Cheenpracha",
+          "Karalai",
+          "Ponglimanont",
+          "Subhadhirasakul",
+          "Tewtrakul"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.151,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c001",
+      "sid": "b0004s01",
+      "block_id": "b0004",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Godara et al., 2024",
+      "record_id": "rec-0035",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Chalcones (1,3-diaryl-2-propen-1-ones) represent a versatile class of α,β-unsaturated carbonyl compounds with a broad spectrum of biological activities, including antifungal, anthelmintic, anticancer, antiviral, antioxidant, and antidiabetic effects (Cheenpracha et al., 2006; Godara et al., 2024; Turani et al., 2024).",
+        "locator": "src-manuscript/b0004@243-562"
+      },
+      "record": {
+        "title": "Rapid synthesis and antifungal evaluation of prenylated chalcones: A structure-activity relationship and molecular docking study",
+        "year": 2024,
+        "doi": "10.1016/j.rechem.2024.101912",
+        "authors": [
+          "Godara",
+          "Tripathi",
+          "Kumar",
+          "Kaushik",
+          "Rana",
+          "Kumar"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.154,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c001",
+      "sid": "b0004s01",
+      "block_id": "b0004",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Turani et al., 2024",
+      "record_id": "rec-0018",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Chalcones (1,3-diaryl-2-propen-1-ones) represent a versatile class of α,β-unsaturated carbonyl compounds with a broad spectrum of biological activities, including antifungal, anthelmintic, anticancer, antiviral, antioxidant, and antidiabetic effects (Cheenpracha et al., 2006; Godara et al., 2024; Turani et al., 2024).",
+        "locator": "src-manuscript/b0004@243-562",
+        "matched_terms": [
+          "anthelmintic",
+          "chalcones"
+        ]
+      },
+      "record": {
+        "title": "Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach",
+        "year": 2024,
+        "doi": "10.1002/cmdc.202400071",
+        "authors": [
+          "Turani",
+          "Castro",
+          "Vazzana",
+          "Mendioroz",
+          "Volpe",
+          "Gerbino"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.224,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c002",
+      "sid": "b0004s03",
+      "block_id": "b0004",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Chimenti et al., 2010",
+      "record_id": "rec-0022",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "In addition, several chalcone derivatives have shown relevant enzyme inhibitory properties, including monoamine oxidase inhibition and other biologically relevant targets (Chimenti et al., 2010; Sashidhara et al., 2010).",
+        "locator": "src-manuscript/b0004@787-1007",
+        "matched_terms": [
+          "monoamine",
+          "oxidase"
+        ]
+      },
+      "record": {
+        "title": "A new series of flavones, thioflavones, and flavanones as selective monoamine oxidase-B inhibitors",
+        "year": 2010,
+        "doi": "10.1016/j.bmc.2009.12.029",
+        "authors": [
+          "Chimenti",
+          "Fioravanti",
+          "Bolasco",
+          "Chimenti",
+          "Secci",
+          "Rossi"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.227,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c002",
+      "sid": "b0004s03",
+      "block_id": "b0004",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Sashidhara et al., 2010",
+      "record_id": "rec-0023",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "In addition, several chalcone derivatives have shown relevant enzyme inhibitory properties, including monoamine oxidase inhibition and other biologically relevant targets (Chimenti et al., 2010; Sashidhara et al., 2010).",
+        "locator": "src-manuscript/b0004@787-1007"
+      },
+      "record": {
+        "title": "Synthesis and in vitro evaluation of novel coumarin-chalcone hybrids as potential anticancer agents",
+        "year": 2010,
+        "doi": "10.1016/j.bmcl.2010.10.116",
+        "authors": [
+          "Sashidhara",
+          "Kumar",
+          "Kumar",
+          "Sarkar",
+          "Sinha"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.081,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c003",
+      "sid": "b0006s01",
+      "block_id": "b0006",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Godara and Tripathi, 2024",
+      "record_id": "rec-0035",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        },
+        {
+          "code": "no_support_in_group",
+          "detail": "no term of this record appears in the claim, while another citation of the same sentence matches 0.51 of its terms"
+        }
+      ],
+      "evidence": {
+        "claim": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Godara and Tripathi, 2024; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0006@1589-2143"
+      },
+      "record": {
+        "title": "Rapid synthesis and antifungal evaluation of prenylated chalcones: A structure-activity relationship and molecular docking study",
+        "year": 2024,
+        "doi": "10.1016/j.rechem.2024.101912",
+        "authors": [
+          "Godara",
+          "Tripathi",
+          "Kumar",
+          "Kaushik",
+          "Rana",
+          "Kumar"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title",
+      "group_outlier": true
+    },
+    {
+      "slot_id": "c003",
+      "sid": "b0006s01",
+      "block_id": "b0006",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Dotta et al., 2025",
+      "record_id": "rec-0021",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "supported",
+      "reasons": [],
+      "evidence": {
+        "claim": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Godara and Tripathi, 2024; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0006@1589-2143",
+        "matched_terms": [
+          "media",
+          "micellar",
+          "reaction",
+          "claisen",
+          "schmidt"
+        ]
+      },
+      "record": {
+        "title": "Chalcone Synthesis by Green Claisen-Schmidt Reaction in Cationic and Nonionic Micellar Media",
+        "year": 2025,
+        "doi": "10.1021/acs.joc.4c02616",
+        "authors": [
+          "Dotta",
+          "Gastaldi",
+          "Fin",
+          "Barbero",
+          "Barolo",
+          "Cardano"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.51,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c003",
+      "sid": "b0006s01",
+      "block_id": "b0006",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Lahyani et al., 2013",
+      "record_id": "rec-0032",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Godara and Tripathi, 2024; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0006@1589-2143",
+        "matched_terms": [
+          "catalysts",
+          "irradiation",
+          "ultrasound",
+          "condensation"
+        ]
+      },
+      "record": {
+        "title": "Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation",
+        "year": 2013,
+        "doi": "10.1016/j.ultsonch.2013.01.017",
+        "authors": [
+          "Lahyani",
+          "Chtourou",
+          "Frikha",
+          "Trabelsi"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.362,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c003",
+      "sid": "b0006s01",
+      "block_id": "b0006",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Qian et al., 2011",
+      "record_id": "rec-0026",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Godara and Tripathi, 2024; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0006@1589-2143",
+        "matched_terms": [
+          "ionic",
+          "liquids",
+          "reaction",
+          "claisen",
+          "schmidt"
+        ]
+      },
+      "record": {
+        "title": "Synthesis of Chalcones via Claisen-Schmidt Reaction Catalyzed by Sulfonic Acid-Functional Ionic Liquids",
+        "year": 2011,
+        "doi": "10.1021/ie101790k",
+        "authors": [
+          "Qian",
+          "Liu",
+          "Lv"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.369,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c003",
+      "sid": "b0006s01",
+      "block_id": "b0006",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Shen et al., 2008",
+      "record_id": "rec-0028",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Godara and Tripathi, 2024; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0006@1589-2143",
+        "matched_terms": [
+          "ionic",
+          "liquids",
+          "solvent"
+        ]
+      },
+      "record": {
+        "title": "Brønsted acidic ionic liquids as dual catalyst and solvent for environmentally friendly synthesis of chalcone",
+        "year": 2008,
+        "doi": "10.1016/j.molcata.2007.10.021",
+        "authors": [
+          "Shen",
+          "Wang",
+          "Liu",
+          "Sun",
+          "Liu"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.221,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c003",
+      "sid": "b0006s01",
+      "block_id": "b0006",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Tedesco et al., 2026",
+      "record_id": "rec-0033",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Godara and Tripathi, 2024; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0006@1589-2143",
+        "matched_terms": [
+          "recyclable",
+          "free",
+          "microwave",
+          "solvent"
+        ]
+      },
+      "record": {
+        "title": "Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO",
+        "year": 2026,
+        "doi": "10.1039/d5gc06471f",
+        "authors": [
+          "Tedesco",
+          "Verdini",
+          "Calcio Gaudino",
+          "Tabasso",
+          "Arduino",
+          "Lembo"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.353,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c003",
+      "sid": "b0006s01",
+      "block_id": "b0006",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Yadav and Wagh, 2020",
+      "record_id": "rec-0014",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "In recent years, numerous strategies have been proposed to improve the sustainability of the Claisen–Schmidt condensation, including solvent-free methodologies, heterogeneous and recyclable catalysts, alternative reaction media such as ionic liquids, deep eutectic solvents, polyethylene glycol, and micellar systems, and process intensification techniques such as microwave and ultrasound irradiation (Godara and Tripathi, 2024; Dotta et al., 2025; Lahyani et al., 2013; Qian et al., 2011; Shen et al., 2008; Tedesco et al., 2026; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0006@1589-2143",
+        "matched_terms": [
+          "condensation",
+          "claisen",
+          "schmidt"
+        ]
+      },
+      "record": {
+        "title": "Claisen‐Schmidt Condensation using Green Catalytic Processes: A Critical Review",
+        "year": 2020,
+        "doi": "10.1002/slct.202001737",
+        "authors": [
+          "Yadav",
+          "Wagh"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.299,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c004",
+      "sid": "b0007s04",
+      "block_id": "b0007",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Adhi et al., 2034",
+      "record_id": null,
+      "mode": "author_year",
+      "status": "unresolved",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "unresolved_citation",
+          "detail": "no record in the library has this author surname and year"
+        }
+      ],
+      "evidence": {
+        "claim": "Moreover, energy consumption, especially in intensified processes, is rarely quantified despite its critical contribution to overall process sustainability (Adhi et al., 2034).",
+        "locator": "src-manuscript/b0007@3225-3401"
+      }
+    },
+    {
+      "slot_id": "c005",
+      "sid": "b0008s03",
+      "block_id": "b0008",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Organic Syntheses, 1922",
+      "record_id": "rec-0001",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "missing_fields",
+          "detail": "authors"
+        },
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "To facilitate direct comparison between conventional and sustainable approaches, a representative homogeneous Claisen–Schmidt protocol was selected as a benchmark, and its green chemistry metrics were calculated using the same methodological assumptions applied to the sustainable methodologies discussed herein (Organic Syntheses, 1922; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0008@3782-4142"
+      },
+      "record": {
+        "title": "BENZALACETOPHENONE",
+        "year": 1922,
+        "doi": "10.15227/orgsyn.002.0001",
+        "authors": [],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c005",
+      "sid": "b0008s03",
+      "block_id": "b0008",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Yadav and Wagh, 2020",
+      "record_id": "rec-0014",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "To facilitate direct comparison between conventional and sustainable approaches, a representative homogeneous Claisen–Schmidt protocol was selected as a benchmark, and its green chemistry metrics were calculated using the same methodological assumptions applied to the sustainable methodologies discussed herein (Organic Syntheses, 1922; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0008@3782-4142",
+        "matched_terms": [
+          "claisen",
+          "schmidt",
+          "green"
+        ]
+      },
+      "record": {
+        "title": "Claisen‐Schmidt Condensation using Green Catalytic Processes: A Critical Review",
+        "year": 2020,
+        "doi": "10.1002/slct.202001737",
+        "authors": [
+          "Yadav",
+          "Wagh"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.266,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c006",
+      "sid": "b0010s03",
+      "block_id": "b0010",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Constable et al., 2002",
+      "record_id": "rec-0005",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Among these, reaction mass efficiency, process mass intensity, and the E-factor are the most widely applied indicators in organic synthesis (Constable et al., 2002; Sheldon, 2018).",
+        "locator": "src-manuscript/b0010@4982-5162",
+        "matched_terms": [
+          "metrics",
+          "chemistry",
+          "green"
+        ]
+      },
+      "record": {
+        "title": "Metrics to ‘green’ chemistry-which are the best?",
+        "year": 2002,
+        "doi": "10.1039/b206169b",
+        "authors": [
+          "Constable",
+          "Curzons",
+          "Cunningham"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c006",
+      "sid": "b0010s03",
+      "block_id": "b0010",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Sheldon, 2018",
+      "record_id": "rec-0012",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Among these, reaction mass efficiency, process mass intensity, and the E-factor are the most widely applied indicators in organic synthesis (Constable et al., 2002; Sheldon, 2018).",
+        "locator": "src-manuscript/b0010@4982-5162",
+        "matched_terms": [
+          "factor"
+        ]
+      },
+      "record": {
+        "title": "The E factor 25 years on: the rise of green chemistry and sustainability",
+        "year": 2017,
+        "doi": "10.1039/c6gc02157c",
+        "authors": [
+          "Sheldon"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.217,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c007",
+      "sid": "b0011s02",
+      "block_id": "b0011",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Sheldon, 2018",
+      "record_id": "rec-0012",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "This metric provides insight into how effectively the starting materials are incorporated into the final product (Sheldon, 2018; Trost, 1991).",
+        "locator": "src-manuscript/b0011@5320-5462"
+      },
+      "record": {
+        "title": "The E factor 25 years on: the rise of green chemistry and sustainability",
+        "year": 2017,
+        "doi": "10.1039/c6gc02157c",
+        "authors": [
+          "Sheldon"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c007",
+      "sid": "b0011s02",
+      "block_id": "b0011",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Trost, 1991",
+      "record_id": "rec-0006",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "This metric provides insight into how effectively the starting materials are incorporated into the final product (Sheldon, 2018; Trost, 1991).",
+        "locator": "src-manuscript/b0011@5320-5462"
+      },
+      "record": {
+        "title": "The Atom Economy-A Search for Synthetic Efficiency",
+        "year": 1991,
+        "doi": "10.1126/science.1962206",
+        "authors": [
+          "Trost"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.032,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c008",
+      "sid": "b0011s03",
+      "block_id": "b0011",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Prat et al., 2011",
+      "record_id": null,
+      "mode": "author_year",
+      "status": "unresolved",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "unresolved_citation",
+          "detail": "no record in the library has this author surname and year"
+        }
+      ],
+      "evidence": {
+        "claim": "In contrast, PMI considers the total mass of all materials used in the process, including solvents, reagents, and auxiliary substances, relative to the mass of product obtained (Prat et al., 2011).",
+        "locator": "src-manuscript/b0011@5463-5660"
+      }
+    },
+    {
+      "slot_id": "c009",
+      "sid": "b0011s05",
+      "block_id": "b0011",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Sheldon, 2017",
+      "record_id": "rec-0012",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "The E-factor, introduced by Sheldon, quantifies the amount of waste generated per unit mass of product and is particularly useful for benchmarking industrial and laboratory-scale processes (Sheldon, 2017).",
+        "locator": "src-manuscript/b0011@5753-5958",
+        "matched_terms": [
+          "factor"
+        ]
+      },
+      "record": {
+        "title": "The E factor 25 years on: the rise of green chemistry and sustainability",
+        "year": 2017,
+        "doi": "10.1039/c6gc02157c",
+        "authors": [
+          "Sheldon"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.217,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c010",
+      "sid": "b0012s04",
+      "block_id": "b0012",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Constable et al., 2002",
+      "record_id": "rec-0005",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Similarly, the E-factor does not distinguish between different types of waste, thereby overlooking qualitative aspects such as toxicity or environmental persistence (Constable et al., 2002; Sheldon, 2018).",
+        "locator": "src-manuscript/b0012@6345-6550"
+      },
+      "record": {
+        "title": "Metrics to ‘green’ chemistry-which are the best?",
+        "year": 2002,
+        "doi": "10.1039/b206169b",
+        "authors": [
+          "Constable",
+          "Curzons",
+          "Cunningham"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c010",
+      "sid": "b0012s04",
+      "block_id": "b0012",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Sheldon, 2018",
+      "record_id": "rec-0013",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Similarly, the E-factor does not distinguish between different types of waste, thereby overlooking qualitative aspects such as toxicity or environmental persistence (Constable et al., 2002; Sheldon, 2018).",
+        "locator": "src-manuscript/b0012@6345-6550"
+      },
+      "record": {
+        "title": "Metrics of Green Chemistry and Sustainability: Past, Present, and Future",
+        "year": 2017,
+        "doi": "10.1021/acssuschemeng.7b03505",
+        "authors": [
+          "Sheldon"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c011",
+      "sid": "b0014s01",
+      "block_id": "b0014",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Martínez et al., 2022",
+      "record_id": "rec-0002",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Although several more comprehensive sustainability assessment tools integrating environmental, safety, energy, and process-related criteria have also been proposed (Martínez et al., 2022; Van Aken et al., 2006), their application generally requires experimental information that is not consistently reported in the primary literature analyzed here.",
+        "locator": "src-manuscript/b0014@6955-7303",
+        "matched_terms": [
+          "environmental",
+          "information",
+          "literature",
+          "process",
+          "proposed",
+          "reported",
+          "sustainability"
+        ]
+      },
+      "record": {
+        "title": "Green Chemistry Metrics, A Review",
+        "year": 2022,
+        "doi": "10.3390/pr10071274",
+        "authors": [
+          "Martínez",
+          "Cortés",
+          "Miranda"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.066,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c011",
+      "sid": "b0014s01",
+      "block_id": "b0014",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Van Aken et al., 2006",
+      "record_id": "rec-0029",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Although several more comprehensive sustainability assessment tools integrating environmental, safety, energy, and process-related criteria have also been proposed (Martínez et al., 2022; Van Aken et al., 2006), their application generally requires experimental information that is not consistently reported in the primary literature analyzed here.",
+        "locator": "src-manuscript/b0014@6955-7303"
+      },
+      "record": {
+        "title": "EcoScale, a semi-quantitative tool to select an organic preparation based on economical and ecological parameters",
+        "year": 2006,
+        "doi": "10.1186/1860-5397-2-3",
+        "authors": [
+          "Van Aken",
+          "Strekowski",
+          "Patiny"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c012",
+      "sid": "b0014s03",
+      "block_id": "b0014",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "McElroy et al., 2015",
+      "record_id": "rec-0017",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "From a practical standpoint, the routine reporting of standardized mass-based metrics following established calculation protocols, such as those proposed in the Green Chemistry Metrics Toolkit (McElroy et al., 2015), would represent an important first step toward a more comprehensive sustainability assessment.",
+        "locator": "src-manuscript/b0014@7483-7794"
+      },
+      "record": {
+        "title": "Towards a holistic approach to metrics for the 21st century pharmaceutical industry",
+        "year": 2015,
+        "doi": "10.1039/c5gc00340g",
+        "authors": [
+          "McElroy",
+          "Constantinou",
+          "Jones",
+          "Summerton",
+          "Clark"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.194,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c013",
+      "sid": "b0015s03",
+      "block_id": "b0015",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Adhi et al., 2024",
+      "record_id": "rec-0019",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Contrary to common assumptions, shorter reaction times do not necessarily translate into lower overall energy demand, and quantitative energy assessments remain relatively scarce in the literature (Adhi et al., 2024).",
+        "locator": "src-manuscript/b0015@8477-8694"
+      },
+      "record": {
+        "title": "Comparative studies on thermal, microwave‐assisted, and ultrasound‐promoted preparations",
+        "year": 2024,
+        "doi": "",
+        "authors": [
+          "Adhi",
+          "Aqsha",
+          "Indarto"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c014",
+      "sid": "b0024s02",
+      "block_id": "b0024",
+      "block_kind": "paragraph",
+      "section": "3.1. Conventional methodology",
+      "display": "Mulugeta, 2022",
+      "record_id": "rec-0010",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "This transformation is typically carried out under homogeneous basic or acidic conditions, frequently employing strong bases in alcoholic solvents such as ethanol or methanol (Mulugeta, 2022).",
+        "locator": "src-manuscript/b0024@13039-13231"
+      },
+      "record": {
+        "title": "A Review of Synthesis Methods of Chalcones, Flavonoids, and Coumarins",
+        "year": 2022,
+        "doi": "10.11648/j.sjc.20221002.12",
+        "authors": [
+          "Mulugeta"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c015",
+      "sid": "b0024s03",
+      "block_id": "b0024",
+      "block_kind": "paragraph",
+      "section": "3.1. Conventional methodology",
+      "display": "Lahyani et al., 2013",
+      "record_id": "rec-0032",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Acid-catalyzed variants have also been reported using Brønsted acids such as HCl and p-toluenesulfonic acid, as well as Lewis acids including AlCl3, TiCl4, and BF3 (Lahyani et al., 2013; Narender and Reddy, 2007).",
+        "locator": "src-manuscript/b0024@13232-13445"
+      },
+      "record": {
+        "title": "Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation",
+        "year": 2013,
+        "doi": "10.1016/j.ultsonch.2013.01.017",
+        "authors": [
+          "Lahyani",
+          "Chtourou",
+          "Frikha",
+          "Trabelsi"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c015",
+      "sid": "b0024s03",
+      "block_id": "b0024",
+      "block_kind": "paragraph",
+      "section": "3.1. Conventional methodology",
+      "display": "Narender and Reddy, 2007",
+      "record_id": "rec-0025",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Acid-catalyzed variants have also been reported using Brønsted acids such as HCl and p-toluenesulfonic acid, as well as Lewis acids including AlCl3, TiCl4, and BF3 (Lahyani et al., 2013; Narender and Reddy, 2007).",
+        "locator": "src-manuscript/b0024@13232-13445"
+      },
+      "record": {
+        "title": "A simple and highly efficient method for the synthesis of chalcones by using borontrifluoride-etherate",
+        "year": 2007,
+        "doi": "10.1016/j.tetlet.2007.03.054",
+        "authors": [
+          "Narender",
+          "Papi Reddy"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c016",
+      "sid": "b0025s02",
+      "block_id": "b0025",
+      "block_kind": "paragraph",
+      "section": "3.1. Conventional methodology",
+      "display": "Syntheses, 1922",
+      "record_id": "rec-0001",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "missing_fields",
+          "detail": "authors"
+        },
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "The benchmark protocol was based on the widely adopted KOH/ethanol procedure described in Organic Syntheses (1922), which remains one of the most representative laboratory methods for chalcone synthesis and has been recognized as a reference conventional methodology in recent critical reviews of green Claisen–Schmidt condensations (Organic Syntheses, 1922; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0025@13623-14004"
+      },
+      "record": {
+        "title": "BENZALACETOPHENONE",
+        "year": 1922,
+        "doi": "10.15227/orgsyn.002.0001",
+        "authors": [],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c017",
+      "sid": "b0025s02",
+      "block_id": "b0025",
+      "block_kind": "paragraph",
+      "section": "3.1. Conventional methodology",
+      "display": "Organic Syntheses, 1922",
+      "record_id": "rec-0001",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "missing_fields",
+          "detail": "authors"
+        },
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        },
+        {
+          "code": "no_support_in_group",
+          "detail": "no term of this record appears in the claim, while another citation of the same sentence matches 0.45 of its terms"
+        }
+      ],
+      "evidence": {
+        "claim": "The benchmark protocol was based on the widely adopted KOH/ethanol procedure described in Organic Syntheses (1922), which remains one of the most representative laboratory methods for chalcone synthesis and has been recognized as a reference conventional methodology in recent critical reviews of green Claisen–Schmidt condensations (Organic Syntheses, 1922; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0025@13623-14004"
+      },
+      "record": {
+        "title": "BENZALACETOPHENONE",
+        "year": 1922,
+        "doi": "10.15227/orgsyn.002.0001",
+        "authors": [],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title",
+      "group_outlier": true
+    },
+    {
+      "slot_id": "c017",
+      "sid": "b0025s02",
+      "block_id": "b0025",
+      "block_kind": "paragraph",
+      "section": "3.1. Conventional methodology",
+      "display": "Yadav and Wagh, 2020",
+      "record_id": "rec-0014",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "The benchmark protocol was based on the widely adopted KOH/ethanol procedure described in Organic Syntheses (1922), which remains one of the most representative laboratory methods for chalcone synthesis and has been recognized as a reference conventional methodology in recent critical reviews of green Claisen–Schmidt condensations (Organic Syntheses, 1922; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0025@13623-14004",
+        "matched_terms": [
+          "critical",
+          "claisen",
+          "schmidt",
+          "green"
+        ]
+      },
+      "record": {
+        "title": "Claisen‐Schmidt Condensation using Green Catalytic Processes: A Critical Review",
+        "year": 2020,
+        "doi": "10.1002/slct.202001737",
+        "authors": [
+          "Yadav",
+          "Wagh"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.451,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c018",
+      "sid": "b0030s02",
+      "block_id": "b0030",
+      "block_kind": "paragraph",
+      "section": "3.2.1. Solid acid/base catalysts",
+      "display": "Climent et al., 1995",
+      "record_id": "rec-0039",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Numerous heterogeneous catalysts have been reported for Claisen–Schmidt condensations, including layered double hydroxides (hydrotalcites), zeolites, hydroxyapatites, ion-exchange resins, and supported metal oxides (Climent et al., 1995; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0030@16713-16973",
+        "matched_terms": [
+          "hydrotalcites",
+          "zeolites",
+          "claisen",
+          "schmidt"
+        ]
+      },
+      "record": {
+        "title": "Base Catalysis for Fine Chemicals Production: Claisen-Schmidt Condensation on Zeolites and Hydrotalcites for the Production of Chalcones and Flavanones of Pharmaceutical Interest",
+        "year": 1995,
+        "doi": "10.1006/jcat.1995.1008",
+        "authors": [
+          "Climent",
+          "Corma",
+          "Iborra",
+          "Primo"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.269,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c018",
+      "sid": "b0030s02",
+      "block_id": "b0030",
+      "block_kind": "paragraph",
+      "section": "3.2.1. Solid acid/base catalysts",
+      "display": "Yadav and Wagh, 2020",
+      "record_id": "rec-0014",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Numerous heterogeneous catalysts have been reported for Claisen–Schmidt condensations, including layered double hydroxides (hydrotalcites), zeolites, hydroxyapatites, ion-exchange resins, and supported metal oxides (Climent et al., 1995; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0030@16713-16973"
+      },
+      "record": {
+        "title": "Claisen‐Schmidt Condensation using Green Catalytic Processes: A Critical Review",
+        "year": 2020,
+        "doi": "10.1002/slct.202001737",
+        "authors": [
+          "Yadav",
+          "Wagh"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.19,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c019",
+      "sid": "b0030s03",
+      "block_id": "b0030",
+      "block_kind": "paragraph",
+      "section": "3.2.1. Solid acid/base catalysts",
+      "display": "Lahyani et al., 2013",
+      "record_id": "rec-0032",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Among these, the Amberlyst-15 methodology reported by Lahyani et al. (2013) was selected as a representative example because it provides sufficient experimental information to allow recalculation of the green chemistry metrics using the harmonized methodology adopted throughout this review.",
+        "locator": "src-manuscript/b0030@16974-17265"
+      },
+      "record": {
+        "title": "Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation",
+        "year": 2013,
+        "doi": "10.1016/j.ultsonch.2013.01.017",
+        "authors": [
+          "Lahyani",
+          "Chtourou",
+          "Frikha",
+          "Trabelsi"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.11,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c020",
+      "sid": "b0031s01",
+      "block_id": "b0031",
+      "block_kind": "paragraph",
+      "section": "3.2.1. Solid acid/base catalysts",
+      "display": "Lahyani et al., 2013",
+      "record_id": "rec-0032",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Lahyani et al. (2013) described the use of ion-exchange resins such as Amberlyst-15 under solvent-free conditions combined with ultrasound irradiation as part of intensified heterogeneous catalytic systems.",
+        "locator": "src-manuscript/b0031@17267-17473",
+        "matched_terms": [
+          "amberlyst",
+          "irradiation",
+          "ultrasound"
+        ]
+      },
+      "record": {
+        "title": "Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation",
+        "year": 2013,
+        "doi": "10.1016/j.ultsonch.2013.01.017",
+        "authors": [
+          "Lahyani",
+          "Chtourou",
+          "Frikha",
+          "Trabelsi"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.298,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c021",
+      "sid": "b0034s02",
+      "block_id": "b0034",
+      "block_kind": "paragraph",
+      "section": "3.2.2. Nanocatalysts",
+      "display": "Yadav and Wagh, 2020",
+      "record_id": "rec-0014",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "A broad range of nanostructured catalysts has been investigated for Claisen–Schmidt condensations, including MgO, ZnO, TiO2, hydroxyapatite-based nanomaterials, magnetic Fe3O4-supported catalysts, and hierarchical porous MgO materials (Yadav and Wagh, 2020; Yang et al., 2016).",
+        "locator": "src-manuscript/b0034@18672-18949",
+        "matched_terms": [
+          "claisen",
+          "schmidt"
+        ]
+      },
+      "record": {
+        "title": "Claisen‐Schmidt Condensation using Green Catalytic Processes: A Critical Review",
+        "year": 2020,
+        "doi": "10.1002/slct.202001737",
+        "authors": [
+          "Yadav",
+          "Wagh"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.19,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c021",
+      "sid": "b0034s02",
+      "block_id": "b0034",
+      "block_kind": "paragraph",
+      "section": "3.2.2. Nanocatalysts",
+      "display": "Yang et al., 2016",
+      "record_id": "rec-0031",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "A broad range of nanostructured catalysts has been investigated for Claisen–Schmidt condensations, including MgO, ZnO, TiO2, hydroxyapatite-based nanomaterials, magnetic Fe3O4-supported catalysts, and hierarchical porous MgO materials (Yadav and Wagh, 2020; Yang et al., 2016).",
+        "locator": "src-manuscript/b0034@18672-18949"
+      },
+      "record": {
+        "title": "Hierarchical flowerlike magnesium oxide hollow spheres with extremely high surface area for adsorption and catalysis",
+        "year": 2016,
+        "doi": "10.1039/c5ta08542j",
+        "authors": [
+          "Yang",
+          "Huang",
+          "Peng",
+          "Cao",
+          "Zhu",
+          "Wei"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.157,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c022",
+      "sid": "b0034s03",
+      "block_id": "b0034",
+      "block_kind": "paragraph",
+      "section": "3.2.2. Nanocatalysts",
+      "display": "Tedesco et al., 2026",
+      "record_id": "rec-0033",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "The MgO nanopowder methodology reported by Tedesco et al. (2026) was selected as a representative example because complete experimental information was available for the harmonized comparative analysis performed in this review.",
+        "locator": "src-manuscript/b0034@18950-19177"
+      },
+      "record": {
+        "title": "Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO",
+        "year": 2026,
+        "doi": "10.1039/d5gc06471f",
+        "authors": [
+          "Tedesco",
+          "Verdini",
+          "Calcio Gaudino",
+          "Tabasso",
+          "Arduino",
+          "Lembo"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.109,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c023",
+      "sid": "b0035s01",
+      "block_id": "b0035",
+      "block_kind": "paragraph",
+      "section": "3.2.2. Nanocatalysts",
+      "display": "Tedesco et al., 2026",
+      "record_id": "rec-0033",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Tedesco et al. (2026) reported the use of MgO nanopowder as a recyclable heterogeneous catalyst for solvent-free Claisen–Schmidt condensation under microwave irradiation.",
+        "locator": "src-manuscript/b0035@19179-19349",
+        "matched_terms": [
+          "mgo",
+          "recyclable",
+          "free",
+          "microwave",
+          "solvent"
+        ]
+      },
+      "record": {
+        "title": "Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO",
+        "year": 2026,
+        "doi": "10.1039/d5gc06471f",
+        "authors": [
+          "Tedesco",
+          "Verdini",
+          "Calcio Gaudino",
+          "Tabasso",
+          "Arduino",
+          "Lembo"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.462,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c024",
+      "sid": "b0040s01",
+      "block_id": "b0040",
+      "block_kind": "paragraph",
+      "section": "3.2.3. Alternative catalytic media",
+      "display": "Adhi and Aqsha, 2024",
+      "record_id": "rec-0019",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        },
+        {
+          "code": "no_support_in_group",
+          "detail": "no term of this record appears in the claim, while another citation of the same sentence matches 0.57 of its terms"
+        }
+      ],
+      "evidence": {
+        "claim": "Besides aqueous micellar systems, several environmentally benign reaction media have been explored for Claisen–Schmidt condensations, including ionic liquids, deep eutectic solvents, polyethylene glycol, surfactant-based systems, and other aqueous reaction media (Adhi and Aqsha, 2024; Smith et al., 2014; Welton, 1999; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0040@20821-21163"
+      },
+      "record": {
+        "title": "Comparative studies on thermal, microwave‐assisted, and ultrasound‐promoted preparations",
+        "year": 2024,
+        "doi": "",
+        "authors": [
+          "Adhi",
+          "Aqsha",
+          "Indarto"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title",
+      "group_outlier": true
+    },
+    {
+      "slot_id": "c024",
+      "sid": "b0040s01",
+      "block_id": "b0040",
+      "block_kind": "paragraph",
+      "section": "3.2.3. Alternative catalytic media",
+      "display": "Smith et al., 2014",
+      "record_id": "rec-0007",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "supported",
+      "reasons": [],
+      "evidence": {
+        "claim": "Besides aqueous micellar systems, several environmentally benign reaction media have been explored for Claisen–Schmidt condensations, including ionic liquids, deep eutectic solvents, polyethylene glycol, surfactant-based systems, and other aqueous reaction media (Adhi and Aqsha, 2024; Smith et al., 2014; Welton, 1999; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0040@20821-21163",
+        "matched_terms": [
+          "deep",
+          "eutectic",
+          "solvents"
+        ]
+      },
+      "record": {
+        "title": "Deep Eutectic Solvents (DESs) and Their Applications",
+        "year": 2014,
+        "doi": "10.1021/cr300162p",
+        "authors": [
+          "Smith",
+          "Abbott",
+          "Ryder"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.575,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c024",
+      "sid": "b0040s01",
+      "block_id": "b0040",
+      "block_kind": "paragraph",
+      "section": "3.2.3. Alternative catalytic media",
+      "display": "Welton, 1999",
+      "record_id": "rec-0009",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Besides aqueous micellar systems, several environmentally benign reaction media have been explored for Claisen–Schmidt condensations, including ionic liquids, deep eutectic solvents, polyethylene glycol, surfactant-based systems, and other aqueous reaction media (Adhi and Aqsha, 2024; Smith et al., 2014; Welton, 1999; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0040@20821-21163",
+        "matched_terms": [
+          "solvents",
+          "ionic",
+          "liquids"
+        ]
+      },
+      "record": {
+        "title": "Room-Temperature Ionic Liquids. Solvents for Synthesis and Catalysis",
+        "year": 1999,
+        "doi": "10.1021/cr980032t",
+        "authors": [
+          "Welton"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.42,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c024",
+      "sid": "b0040s01",
+      "block_id": "b0040",
+      "block_kind": "paragraph",
+      "section": "3.2.3. Alternative catalytic media",
+      "display": "Yadav and Wagh, 2020",
+      "record_id": "rec-0014",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Besides aqueous micellar systems, several environmentally benign reaction media have been explored for Claisen–Schmidt condensations, including ionic liquids, deep eutectic solvents, polyethylene glycol, surfactant-based systems, and other aqueous reaction media (Adhi and Aqsha, 2024; Smith et al., 2014; Welton, 1999; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0040@20821-21163"
+      },
+      "record": {
+        "title": "Claisen‐Schmidt Condensation using Green Catalytic Processes: A Critical Review",
+        "year": 2020,
+        "doi": "10.1002/slct.202001737",
+        "authors": [
+          "Yadav",
+          "Wagh"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.19,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c025",
+      "sid": "b0040s02",
+      "block_id": "b0040",
+      "block_kind": "paragraph",
+      "section": "3.2.3. Alternative catalytic media",
+      "display": "Tiecco et al., 2016",
+      "record_id": "rec-0027",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Representative examples of these alternative media include acidic DESs capable of promoting the condensation without additional catalysts (Tiecco et al., 2016) and sulfonic acid-functionalized ionic liquids that simultaneously act as solvent and Brønsted acid catalyst while allowing medium recycling.",
+        "locator": "src-manuscript/b0040@21164-21465",
+        "matched_terms": [
+          "catalyst",
+          "acid",
+          "solvent"
+        ]
+      },
+      "record": {
+        "title": "Carbon-carbon bond formation in acid deep eutectic solvent: chalcones synthesis via Claisen-Schmidt reaction",
+        "year": 2016,
+        "doi": "10.1039/c6ra04721a",
+        "authors": [
+          "Tiecco",
+          "Germani",
+          "Cardellini"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.359,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c026",
+      "sid": "b0042s01",
+      "block_id": "b0042",
+      "block_kind": "paragraph",
+      "section": "3.2.3. Alternative catalytic media",
+      "display": "Dotta et al., 2025",
+      "record_id": "rec-0021",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Among the methodologies identified in the literature, only the Tween-80 micellar system reported by Dotta et al. (2025) fulfilled these requirements.",
+        "locator": "src-manuscript/b0042@22034-22183"
+      },
+      "record": {
+        "title": "Chalcone Synthesis by Green Claisen-Schmidt Reaction in Cationic and Nonionic Micellar Media",
+        "year": 2025,
+        "doi": "10.1021/acs.joc.4c02616",
+        "authors": [
+          "Dotta",
+          "Gastaldi",
+          "Fin",
+          "Barbero",
+          "Barolo",
+          "Cardano"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.139,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c027",
+      "sid": "b0046s03",
+      "block_id": "b0046",
+      "block_kind": "paragraph",
+      "section": "3.3. Process intensification strategies",
+      "display": "Hessel et al., 2005",
+      "record_id": "rec-0008",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        },
+        {
+          "code": "no_support_in_group",
+          "detail": "no term of this record appears in the claim, while another citation of the same sentence matches 0.30 of its terms"
+        }
+      ],
+      "evidence": {
+        "claim": "More recently, continuous-flow processing and microreactor technology have also attracted considerable attention in sustainable organic synthesis owing to their enhanced heat and mass transfer, improved process safety, and scalability (Hessel et al., 2005; Plutschack et al., 2017).",
+        "locator": "src-manuscript/b0046@23531-23813"
+      },
+      "record": {
+        "title": "Micromixers-a review on passive and active mixing principles",
+        "year": 2005,
+        "doi": "10.1016/j.ces.2004.11.033",
+        "authors": [
+          "Hessel",
+          "Löwe",
+          "Schönfeld"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title",
+      "group_outlier": true
+    },
+    {
+      "slot_id": "c027",
+      "sid": "b0046s03",
+      "block_id": "b0046",
+      "block_kind": "paragraph",
+      "section": "3.3. Process intensification strategies",
+      "display": "Plutschack et al., 2017",
+      "record_id": "rec-0004",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "More recently, continuous-flow processing and microreactor technology have also attracted considerable attention in sustainable organic synthesis owing to their enhanced heat and mass transfer, improved process safety, and scalability (Hessel et al., 2005; Plutschack et al., 2017).",
+        "locator": "src-manuscript/b0046@23531-23813",
+        "matched_terms": [
+          "flow"
+        ]
+      },
+      "record": {
+        "title": "The Hitchhiker’s Guide to Flow Chemistry",
+        "year": 2017,
+        "doi": "10.1021/acs.chemrev.7b00183",
+        "authors": [
+          "Plutschack",
+          "Pieber",
+          "Gilmore",
+          "Seeberger"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.303,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c028",
+      "sid": "b0046s04",
+      "block_id": "b0046",
+      "block_kind": "paragraph",
+      "section": "3.3. Process intensification strategies",
+      "display": "Pucihar et al., 2025",
+      "record_id": "rec-0030",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "supported",
+      "reasons": [],
+      "evidence": {
+        "claim": "Furthermore, Pucihar et al. (2025) recently reported an automated microflow platform coupled with machine-learning algorithms capable of autonomously optimizing reaction temperature, residence time, and reactant flow rates to maximize product formation.",
+        "locator": "src-manuscript/b0046@23814-24067",
+        "matched_terms": [
+          "automated",
+          "learning",
+          "machine",
+          "microflow",
+          "reaction"
+        ]
+      },
+      "record": {
+        "title": "Self-optimization of Claisen-Schmidt condensation in an automated microflow reaction system using machine learning",
+        "year": 2025,
+        "doi": "10.1016/j.compchemeng.2025.109261",
+        "authors": [
+          "Pucihar",
+          "Vračar",
+          "Bitenc",
+          "Kopač"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.502,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c029",
+      "sid": "b0051s02",
+      "block_id": "b0051",
+      "block_kind": "paragraph",
+      "section": "3.3.1. Microwave-assisted reactions",
+      "display": "Turani et al., 2024",
+      "record_id": "rec-0018",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Turani et al. (2024) reported a microwave-assisted synthesis using biochar-based catalysts derived from biomass, highlighting the integration of renewable catalytic materials with microwave activation.",
+        "locator": "src-manuscript/b0051@25445-25646"
+      },
+      "record": {
+        "title": "Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach",
+        "year": 2024,
+        "doi": "10.1002/cmdc.202400071",
+        "authors": [
+          "Turani",
+          "Castro",
+          "Vazzana",
+          "Mendioroz",
+          "Volpe",
+          "Gerbino"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.026,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c030",
+      "sid": "b0055s02",
+      "block_id": "b0055",
+      "block_kind": "paragraph",
+      "section": "3.3.2. Ultrasound-assisted reactions",
+      "display": "Calvino et al., 2006",
+      "record_id": "rec-0015",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Calvino et al. (2006) investigated Claisen–Schmidt condensation using alkaline-doped activated carbons under ultrasound irradiation.",
+        "locator": "src-manuscript/b0055@26514-26646",
+        "matched_terms": [
+          "ultrasound",
+          "condensation",
+          "claisen",
+          "schmidt"
+        ]
+      },
+      "record": {
+        "title": "Ultrasound accelerated Claisen-Schmidt condensation: A green route to chalcones",
+        "year": 2006,
+        "doi": "10.1016/j.apsusc.2005.11.006",
+        "authors": [
+          "Calvino",
+          "Picallo",
+          "López-Peinado",
+          "Martín-Aranda",
+          "Durán-Valle"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.472,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c031",
+      "sid": "b0059s02",
+      "block_id": "b0059",
+      "block_kind": "paragraph",
+      "section": "3.3.3. Solvent-free mechanochemical approaches",
+      "display": "Adnan et al., 2020",
+      "record_id": "rec-0024",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Adnan et al. (2020) reported a rapid mechanochemical synthesis using mechanochemical activation under solvent-free conditions, using p-TSA as promoter.",
+        "locator": "src-manuscript/b0059@27405-27556"
+      },
+      "record": {
+        "title": "Simple and solvent free practical procedure for chalcones: An expeditious, mild and greener approach",
+        "year": 2020,
+        "doi": "10.1016/j.crgsc.2020.100041",
+        "authors": [
+          "Adnan",
+          "Singh",
+          "Mehta",
+          "Kumar",
+          "Kataria"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.169,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c032",
+      "sid": "b0063s03",
+      "block_id": "b0063",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Organic Syntheses, 1922",
+      "record_id": "rec-0001",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "missing_fields",
+          "detail": "authors"
+        },
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "The inclusion of a representative conventional homogeneous protocol (Organic Syntheses, 1922) provides a reference point against which the advantages and limitations of the alternative systems can be assessed.",
+        "locator": "src-manuscript/b0063@28474-28683"
+      },
+      "record": {
+        "title": "BENZALACETOPHENONE",
+        "year": 1922,
+        "doi": "10.15227/orgsyn.002.0001",
+        "authors": [],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c033",
+      "sid": "b0064s01",
+      "block_id": "b0064",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Trost, 1991",
+      "record_id": "rec-0006",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "As expected for Claisen–Schmidt condensations, atom economy is intrinsically high due to the stoichiometry of the condensation reaction itself (Trost, 1991; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0064@28838-29017",
+        "matched_terms": [
+          "atom",
+          "economy"
+        ]
+      },
+      "record": {
+        "title": "The Atom Economy-A Search for Synthetic Efficiency",
+        "year": 1991,
+        "doi": "10.1126/science.1962206",
+        "authors": [
+          "Trost"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.415,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c033",
+      "sid": "b0064s01",
+      "block_id": "b0064",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Yadav and Wagh, 2020",
+      "record_id": "rec-0014",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "As expected for Claisen–Schmidt condensations, atom economy is intrinsically high due to the stoichiometry of the condensation reaction itself (Trost, 1991; Yadav and Wagh, 2020).",
+        "locator": "src-manuscript/b0064@28838-29017",
+        "matched_terms": [
+          "condensation",
+          "claisen",
+          "schmidt"
+        ]
+      },
+      "record": {
+        "title": "Claisen‐Schmidt Condensation using Green Catalytic Processes: A Critical Review",
+        "year": 2020,
+        "doi": "10.1002/slct.202001737",
+        "authors": [
+          "Yadav",
+          "Wagh"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.299,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c034",
+      "sid": "b0065s02",
+      "block_id": "b0065",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Syntheses, 1922",
+      "record_id": "rec-0001",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "missing_fields",
+          "detail": "authors"
+        },
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Although the conventional homogeneous KOH protocol reported in Organic Syntheses (1922) afforded one of the highest yields (97%) and, consequently, one of the highest RMEs (89.3%), its material efficiency was penalized by the large quantities of ethanol employed as reaction medium.",
+        "locator": "src-manuscript/b0065@29268-29550"
+      },
+      "record": {
+        "title": "BENZALACETOPHENONE",
+        "year": 1922,
+        "doi": "10.15227/orgsyn.002.0001",
+        "authors": [],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c035",
+      "sid": "b0065s03",
+      "block_id": "b0065",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Adnan et al., 2020",
+      "record_id": "rec-0024",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Interestingly, the mechanochemical protocol reported by Adnan et al. (2020) achieved an identical RME under solvent-free conditions, whereas others like MgO-based methodology by Tedesco et al. (2026) exhibited a considerably lower RME (54.3%) because the benchmark reaction provided only moderate yield despite otherwise favorable process characteristics.",
+        "locator": "src-manuscript/b0065@29551-29906"
+      },
+      "record": {
+        "title": "Simple and solvent free practical procedure for chalcones: An expeditious, mild and greener approach",
+        "year": 2020,
+        "doi": "10.1016/j.crgsc.2020.100041",
+        "authors": [
+          "Adnan",
+          "Singh",
+          "Mehta",
+          "Kumar",
+          "Kataria"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.169,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c036",
+      "sid": "b0065s03",
+      "block_id": "b0065",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Tedesco et al., 2026",
+      "record_id": "rec-0033",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Interestingly, the mechanochemical protocol reported by Adnan et al. (2020) achieved an identical RME under solvent-free conditions, whereas others like MgO-based methodology by Tedesco et al. (2026) exhibited a considerably lower RME (54.3%) because the benchmark reaction provided only moderate yield despite otherwise favorable process characteristics.",
+        "locator": "src-manuscript/b0065@29551-29906",
+        "matched_terms": [
+          "mgo",
+          "protocol",
+          "free",
+          "solvent"
+        ]
+      },
+      "record": {
+        "title": "Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO",
+        "year": 2026,
+        "doi": "10.1039/d5gc06471f",
+        "authors": [
+          "Tedesco",
+          "Verdini",
+          "Calcio Gaudino",
+          "Tabasso",
+          "Arduino",
+          "Lembo"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.372,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c037",
+      "sid": "b0067s01",
+      "block_id": "b0067",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Tedesco et al., 2026",
+      "record_id": "rec-0033",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "For example, the methodology developed by Tedesco et al. (2026) was specifically designed to extend solvent-free microwave-assisted Claisen–Schmidt condensations to biomass-derived furanic aldehydes, while the catalyst reported by Turani et al. (2024) was prepared from biochar obtained by biomass waste pyrolysis.",
+        "locator": "src-manuscript/b0067@30127-30441",
+        "matched_terms": [
+          "assisted",
+          "free",
+          "microwave",
+          "solvent"
+        ]
+      },
+      "record": {
+        "title": "Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO",
+        "year": 2026,
+        "doi": "10.1039/d5gc06471f",
+        "authors": [
+          "Tedesco",
+          "Verdini",
+          "Calcio Gaudino",
+          "Tabasso",
+          "Arduino",
+          "Lembo"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.333,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c038",
+      "sid": "b0067s01",
+      "block_id": "b0067",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Turani et al., 2024",
+      "record_id": "rec-0018",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "For example, the methodology developed by Tedesco et al. (2026) was specifically designed to extend solvent-free microwave-assisted Claisen–Schmidt condensations to biomass-derived furanic aldehydes, while the catalyst reported by Turani et al. (2024) was prepared from biochar obtained by biomass waste pyrolysis.",
+        "locator": "src-manuscript/b0067@30127-30441"
+      },
+      "record": {
+        "title": "Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach",
+        "year": 2024,
+        "doi": "10.1002/cmdc.202400071",
+        "authors": [
+          "Turani",
+          "Castro",
+          "Vazzana",
+          "Mendioroz",
+          "Volpe",
+          "Gerbino"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.085,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c039",
+      "sid": "b0067s02",
+      "block_id": "b0067",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Lahyani et al., 2013",
+      "record_id": "rec-0032",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Likewise, Lahyani et al. (2013) also evaluated Amberlyst-200C alongside Amberlyst-15, obtaining comparable catalytic performance over repeated reuse cycles, whereas Amberlyst-15 was selected as the representative catalyst because it served as the reference system for the quantitative comparison adopted throughout this review.",
+        "locator": "src-manuscript/b0067@30442-30769",
+        "matched_terms": [
+          "200c",
+          "amberlyst"
+        ]
+      },
+      "record": {
+        "title": "Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation",
+        "year": 2013,
+        "doi": "10.1016/j.ultsonch.2013.01.017",
+        "authors": [
+          "Lahyani",
+          "Chtourou",
+          "Frikha",
+          "Trabelsi"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.219,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c040",
+      "sid": "b0068s02",
+      "block_id": "b0068",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Dotta et al., 2025",
+      "record_id": "rec-0021",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "The micellar methodology reported by Dotta et al. (2025) afforded the lowest PMI (1.41) and E-factor (0.41) followed by the Amberlyst-15 system reported by Lahyani et al. (2013) (1.61; 0.61), the activated carbon catalyst reported by Calvino et al. (2006), and the MgO nanopowder of Tedesco et al. (2026) (1.89; 0.89), demonstrating the benefits of solvent-free conditions and alternative reaction media, particularly when combined with catalyst reuse.",
+        "locator": "src-manuscript/b0068@31092-31544",
+        "matched_terms": [
+          "media",
+          "micellar",
+          "reaction"
+        ]
+      },
+      "record": {
+        "title": "Chalcone Synthesis by Green Claisen-Schmidt Reaction in Cationic and Nonionic Micellar Media",
+        "year": 2025,
+        "doi": "10.1021/acs.joc.4c02616",
+        "authors": [
+          "Dotta",
+          "Gastaldi",
+          "Fin",
+          "Barbero",
+          "Barolo",
+          "Cardano"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.368,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c041",
+      "sid": "b0068s02",
+      "block_id": "b0068",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Lahyani et al., 2013",
+      "record_id": "rec-0032",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "The micellar methodology reported by Dotta et al. (2025) afforded the lowest PMI (1.41) and E-factor (0.41) followed by the Amberlyst-15 system reported by Lahyani et al. (2013) (1.61; 0.61), the activated carbon catalyst reported by Calvino et al. (2006), and the MgO nanopowder of Tedesco et al. (2026) (1.89; 0.89), demonstrating the benefits of solvent-free conditions and alternative reaction media, particularly when combined with catalyst reuse.",
+        "locator": "src-manuscript/b0068@31092-31544"
+      },
+      "record": {
+        "title": "Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation",
+        "year": 2013,
+        "doi": "10.1016/j.ultsonch.2013.01.017",
+        "authors": [
+          "Lahyani",
+          "Chtourou",
+          "Frikha",
+          "Trabelsi"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.11,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c042",
+      "sid": "b0068s02",
+      "block_id": "b0068",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Calvino et al., 2006",
+      "record_id": "rec-0015",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "The micellar methodology reported by Dotta et al. (2025) afforded the lowest PMI (1.41) and E-factor (0.41) followed by the Amberlyst-15 system reported by Lahyani et al. (2013) (1.61; 0.61), the activated carbon catalyst reported by Calvino et al. (2006), and the MgO nanopowder of Tedesco et al. (2026) (1.89; 0.89), demonstrating the benefits of solvent-free conditions and alternative reaction media, particularly when combined with catalyst reuse.",
+        "locator": "src-manuscript/b0068@31092-31544"
+      },
+      "record": {
+        "title": "Ultrasound accelerated Claisen-Schmidt condensation: A green route to chalcones",
+        "year": 2006,
+        "doi": "10.1016/j.apsusc.2005.11.006",
+        "authors": [
+          "Calvino",
+          "Picallo",
+          "López-Peinado",
+          "Martín-Aranda",
+          "Durán-Valle"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c043",
+      "sid": "b0068s02",
+      "block_id": "b0068",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Tedesco et al., 2026",
+      "record_id": "rec-0033",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "The micellar methodology reported by Dotta et al. (2025) afforded the lowest PMI (1.41) and E-factor (0.41) followed by the Amberlyst-15 system reported by Lahyani et al. (2013) (1.61; 0.61), the activated carbon catalyst reported by Calvino et al. (2006), and the MgO nanopowder of Tedesco et al. (2026) (1.89; 0.89), demonstrating the benefits of solvent-free conditions and alternative reaction media, particularly when combined with catalyst reuse.",
+        "locator": "src-manuscript/b0068@31092-31544",
+        "matched_terms": [
+          "mgo",
+          "free",
+          "solvent"
+        ]
+      },
+      "record": {
+        "title": "Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO",
+        "year": 2026,
+        "doi": "10.1039/d5gc06471f",
+        "authors": [
+          "Tedesco",
+          "Verdini",
+          "Calcio Gaudino",
+          "Tabasso",
+          "Arduino",
+          "Lembo"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.263,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c044",
+      "sid": "b0069s01",
+      "block_id": "b0069",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Turani et al., 2024",
+      "record_id": "rec-0018",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "In contrast, the microwave-assisted biochar system described by Turani et al. (2024) exhibited comparatively high PMI (10.20) and E-factor (9.20) despite its excellent yield (93%) and associated RME (79.9%).",
+        "locator": "src-manuscript/b0069@31546-31753"
+      },
+      "record": {
+        "title": "Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach",
+        "year": 2024,
+        "doi": "10.1002/cmdc.202400071",
+        "authors": [
+          "Turani",
+          "Castro",
+          "Vazzana",
+          "Mendioroz",
+          "Volpe",
+          "Gerbino"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.035,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c045",
+      "sid": "b0069s02",
+      "block_id": "b0069",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "McElroy et al., 2015",
+      "record_id": "rec-0017",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Examination of the material inventory (see Supplementary File S2) shows that this behavior is largely attributable to the relatively large solvent-to-substrate ratio of ethanol used as reaction medium: if ethanol is excluded from the inventory, the calculated PMI for reactants, reagents, and catalyst according to McElroy et al. (2015) decreases to 1.47, placing this methodology among the best-performing systems evaluated.",
+        "locator": "src-manuscript/b0069@31754-32179"
+      },
+      "record": {
+        "title": "Towards a holistic approach to metrics for the 21st century pharmaceutical industry",
+        "year": 2015,
+        "doi": "10.1039/c5gc00340g",
+        "authors": [
+          "McElroy",
+          "Constantinou",
+          "Jones",
+          "Summerton",
+          "Clark"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.033,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c046",
+      "sid": "b0069s03",
+      "block_id": "b0069",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Dotta et al., 2025",
+      "record_id": "rec-0021",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Under these considerations, the methodology is only surpassed by the conventional benchmark (1.37, excluding reaction media) and the micellar system reported by Dotta et al. (2025) (1.41, even considering all reported synthesis inputs).",
+        "locator": "src-manuscript/b0069@32180-32416",
+        "matched_terms": [
+          "media",
+          "micellar",
+          "reaction",
+          "synthesis"
+        ]
+      },
+      "record": {
+        "title": "Chalcone Synthesis by Green Claisen-Schmidt Reaction in Cationic and Nonionic Micellar Media",
+        "year": 2025,
+        "doi": "10.1021/acs.joc.4c02616",
+        "authors": [
+          "Dotta",
+          "Gastaldi",
+          "Fin",
+          "Barbero",
+          "Barolo",
+          "Cardano"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.423,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c047",
+      "sid": "b0070s04",
+      "block_id": "b0070",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Henderson et al., 2011",
+      "record_id": "rec-0034",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "PMI and E-factor quantify resource consumption rather than chemical hazard and complementary solvent selection frameworks, such as the solvent guide proposed by Henderson et al. (2011), provide valuable additional context.",
+        "locator": "src-manuscript/b0070@32881-33103",
+        "matched_terms": [
+          "selection",
+          "guide",
+          "solvent"
+        ]
+      },
+      "record": {
+        "title": "Expanding GSK's solvent selection guide - embedding sustainability into solvent selection starting at medicinal chemistry",
+        "year": 2011,
+        "doi": "10.1039/c0gc00918k",
+        "authors": [
+          "Henderson",
+          "Jiménez-González",
+          "Constable",
+          "Alston",
+          "Inglis",
+          "Fisher"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.28,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c048",
+      "sid": "b0071s02",
+      "block_id": "b0071",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Lahyani et al., 2013",
+      "record_id": "rec-0032",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Amberlyst-15 (Lahyani et al., 2013) and the BC-4 biochar catalyst (Turani et al., 2024) were assessed through successive reuse cycles by monitoring product yield, whereas MgO nanopowder (Tedesco et al., 2026) was evaluated primarily in terms of catalyst recovery efficiency.",
+        "locator": "src-manuscript/b0071@33300-33574"
+      },
+      "record": {
+        "title": "Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation",
+        "year": 2013,
+        "doi": "10.1016/j.ultsonch.2013.01.017",
+        "authors": [
+          "Lahyani",
+          "Chtourou",
+          "Frikha",
+          "Trabelsi"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.11,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c049",
+      "sid": "b0071s02",
+      "block_id": "b0071",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Turani et al., 2024",
+      "record_id": "rec-0018",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Amberlyst-15 (Lahyani et al., 2013) and the BC-4 biochar catalyst (Turani et al., 2024) were assessed through successive reuse cycles by monitoring product yield, whereas MgO nanopowder (Tedesco et al., 2026) was evaluated primarily in terms of catalyst recovery efficiency.",
+        "locator": "src-manuscript/b0071@33300-33574"
+      },
+      "record": {
+        "title": "Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach",
+        "year": 2024,
+        "doi": "10.1002/cmdc.202400071",
+        "authors": [
+          "Turani",
+          "Castro",
+          "Vazzana",
+          "Mendioroz",
+          "Volpe",
+          "Gerbino"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.037,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c050",
+      "sid": "b0071s02",
+      "block_id": "b0071",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Tedesco et al., 2026",
+      "record_id": "rec-0033",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Amberlyst-15 (Lahyani et al., 2013) and the BC-4 biochar catalyst (Turani et al., 2024) were assessed through successive reuse cycles by monitoring product yield, whereas MgO nanopowder (Tedesco et al., 2026) was evaluated primarily in terms of catalyst recovery efficiency.",
+        "locator": "src-manuscript/b0071@33300-33574"
+      },
+      "record": {
+        "title": "Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO",
+        "year": 2026,
+        "doi": "10.1039/d5gc06471f",
+        "authors": [
+          "Tedesco",
+          "Verdini",
+          "Calcio Gaudino",
+          "Tabasso",
+          "Arduino",
+          "Lembo"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.109,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c051",
+      "sid": "b0071s03",
+      "block_id": "b0071",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Dotta et al., 2025",
+      "record_id": "rec-0021",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "Likewise, Dotta et al. (2025) investigated the reuse of the micellar reaction medium without quantifying surfactant recovery.",
+        "locator": "src-manuscript/b0071@33575-33700",
+        "matched_terms": [
+          "micellar",
+          "reaction"
+        ]
+      },
+      "record": {
+        "title": "Chalcone Synthesis by Green Claisen-Schmidt Reaction in Cationic and Nonionic Micellar Media",
+        "year": 2025,
+        "doi": "10.1021/acs.joc.4c02616",
+        "authors": [
+          "Dotta",
+          "Gastaldi",
+          "Fin",
+          "Barbero",
+          "Barolo",
+          "Cardano"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.229,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c052",
+      "sid": "b0074s01",
+      "block_id": "b0074",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Turani et al., 2024",
+      "record_id": "rec-0018",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Within the limitations discussed above, microwave-assisted systems such as that reported by Turani et al. (2024) exhibit comparatively low SEC values due to the combination of moderate power input and short reaction times.",
+        "locator": "src-manuscript/b0074@34933-35155"
+      },
+      "record": {
+        "title": "Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach",
+        "year": 2024,
+        "doi": "10.1002/cmdc.202400071",
+        "authors": [
+          "Turani",
+          "Castro",
+          "Vazzana",
+          "Mendioroz",
+          "Volpe",
+          "Gerbino"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.059,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c053",
+      "sid": "b0074s02",
+      "block_id": "b0074",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Lahyani et al., 2013",
+      "record_id": "rec-0032",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "In contrast, prolonged ultrasound irradiation, particularly at very small scale as in Lahyani et al. (2013), results in significantly higher estimated energy demand.",
+        "locator": "src-manuscript/b0074@35156-35321"
+      },
+      "record": {
+        "title": "Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation",
+        "year": 2013,
+        "doi": "10.1016/j.ultsonch.2013.01.017",
+        "authors": [
+          "Lahyani",
+          "Chtourou",
+          "Frikha",
+          "Trabelsi"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.188,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c054",
+      "sid": "b0076s01",
+      "block_id": "b0076",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Dotta et al., 2025",
+      "record_id": "rec-0021",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "The micellar methodology reported by Dotta et al. (2025) provides the lowest PMI and E-factor, indicating the highest overall material efficiency.",
+        "locator": "src-manuscript/b0076@35933-36079"
+      },
+      "record": {
+        "title": "Chalcone Synthesis by Green Claisen-Schmidt Reaction in Cationic and Nonionic Micellar Media",
+        "year": 2025,
+        "doi": "10.1021/acs.joc.4c02616",
+        "authors": [
+          "Dotta",
+          "Gastaldi",
+          "Fin",
+          "Barbero",
+          "Barolo",
+          "Cardano"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.139,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c055",
+      "sid": "b0076s02",
+      "block_id": "b0076",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Lahyani et al., 2013",
+      "record_id": "rec-0032",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "The solvent-free Amberlyst-15 system (Lahyani et al., 2013) combines excellent yield with catalyst reusability and similarly favorable material efficiency, although at relatively high catalyst loading.",
+        "locator": "src-manuscript/b0076@36080-36281"
+      },
+      "record": {
+        "title": "Amberlyst-15 and Amberlite-200C: Efficient catalysts for aldol and cross-aldol condensation under ultrasound irradiation",
+        "year": 2013,
+        "doi": "10.1016/j.ultsonch.2013.01.017",
+        "authors": [
+          "Lahyani",
+          "Chtourou",
+          "Frikha",
+          "Trabelsi"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.11,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c056",
+      "sid": "b0076s03",
+      "block_id": "b0076",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Tedesco et al., 2026",
+      "record_id": "rec-0033",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "weak",
+      "reasons": [],
+      "evidence": {
+        "claim": "The MgO nanopowder methodology developed by Tedesco et al. (2026) achieves competitive PMI and E-factor values while additionally offering solvent-free operation, catalyst recyclability, and applicability to biomass-derived substrates beyond the benchmark reaction.",
+        "locator": "src-manuscript/b0076@36282-36547",
+        "matched_terms": [
+          "mgo",
+          "free",
+          "solvent"
+        ]
+      },
+      "record": {
+        "title": "Sustainable route to antiviral furano-chalcones via microwave-assisted solvent-free synthesis with recyclable MgO",
+        "year": 2026,
+        "doi": "10.1039/d5gc06471f",
+        "authors": [
+          "Tedesco",
+          "Verdini",
+          "Calcio Gaudino",
+          "Tabasso",
+          "Arduino",
+          "Lembo"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.263,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c057",
+      "sid": "b0076s04",
+      "block_id": "b0076",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Calvino et al., 2006",
+      "record_id": "rec-0015",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "The activated carbon catalyst reported by Calvino et al. (2006) also exhibits an attractive balance between material efficiency and operational simplicity.",
+        "locator": "src-manuscript/b0076@36548-36703"
+      },
+      "record": {
+        "title": "Ultrasound accelerated Claisen-Schmidt condensation: A green route to chalcones",
+        "year": 2006,
+        "doi": "10.1016/j.apsusc.2005.11.006",
+        "authors": [
+          "Calvino",
+          "Picallo",
+          "López-Peinado",
+          "Martín-Aranda",
+          "Durán-Valle"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.0,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c058",
+      "sid": "b0076s05",
+      "block_id": "b0076",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Adnan et al., 2020",
+      "record_id": "rec-0024",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with title-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "Meanwhile, the mechanochemical protocol described by Adnan et al. (2020) reaches the highest RME under solvent-free conditions, although its material efficiency is partly limited by the stoichiometric use of p-TSA.",
+        "locator": "src-manuscript/b0076@36704-36918"
+      },
+      "record": {
+        "title": "Simple and solvent free practical procedure for chalcones: An expeditious, mild and greener approach",
+        "year": 2020,
+        "doi": "10.1016/j.crgsc.2020.100041",
+        "authors": [
+          "Adnan",
+          "Singh",
+          "Mehta",
+          "Kumar",
+          "Kataria"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.169,
+      "support_scope": "title"
+    },
+    {
+      "slot_id": "c059",
+      "sid": "b0076s06",
+      "block_id": "b0076",
+      "block_kind": "paragraph",
+      "section": "4. Comparative analysis of green metrics and process performance",
+      "display": "Turani et al., 2024",
+      "record_id": "rec-0018",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "In contrast, the biochar-supported catalyst reported by Turani et al. (2024) presents comparatively high PMI and E-factor values owing to solvent consumption, despite combining excellent yield, the lowest SEC among the electrically assisted methodologies, catalyst recyclability, and the use of a catalyst derived from biomass waste.",
+        "locator": "src-manuscript/b0076@36919-37252"
+      },
+      "record": {
+        "title": "Potent Anthelmintic Activity of Chalcones Synthesized by an Effective Green Approach",
+        "year": 2024,
+        "doi": "10.1002/cmdc.202400071",
+        "authors": [
+          "Turani",
+          "Castro",
+          "Vazzana",
+          "Mendioroz",
+          "Volpe",
+          "Gerbino"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.06,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c060",
+      "sid": "b0087s01",
+      "block_id": "b0087",
+      "block_kind": "paragraph",
+      "section": "5. Perspectives and future directions",
+      "display": "Kernaghan et al., 2024",
+      "record_id": "rec-0036",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "no_lexical_support",
+          "detail": "no title term of the record appears in the claim or its paragraph; with abstract-level metadata this cannot be adjudicated"
+        }
+      ],
+      "evidence": {
+        "claim": "The conclusions drawn from the present comparative analysis are consistent with broader observations reported in recent reviews on the application of green chemistry metrics and sustainability assessment in synthetic organic synthesis (Kernaghan et al., 2024; Martínez et al., 2022).",
+        "locator": "src-manuscript/b0087@43839-44122"
+      },
+      "record": {
+        "title": "A tutorial review for research laboratories to support the vital path toward inherently sustainable and green synthetic chemistry",
+        "year": 2024,
+        "doi": "10.1039/d3su00324h",
+        "authors": [
+          "Kernaghan",
+          "Coady",
+          "Kinsella",
+          "Lennon"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.156,
+      "support_scope": "abstract"
+    },
+    {
+      "slot_id": "c060",
+      "sid": "b0087s01",
+      "block_id": "b0087",
+      "block_kind": "paragraph",
+      "section": "5. Perspectives and future directions",
+      "display": "Martínez et al., 2022",
+      "record_id": "rec-0002",
+      "mode": "author_year",
+      "status": "ok",
+      "support": "supported",
+      "reasons": [],
+      "evidence": {
+        "claim": "The conclusions drawn from the present comparative analysis are consistent with broader observations reported in recent reviews on the application of green chemistry metrics and sustainability assessment in synthetic organic synthesis (Kernaghan et al., 2024; Martínez et al., 2022).",
+        "locator": "src-manuscript/b0087@43839-44122",
+        "matched_terms": [
+          "metrics",
+          "chemistry",
+          "green"
+        ]
+      },
+      "record": {
+        "title": "Green Chemistry Metrics, A Review",
+        "year": 2022,
+        "doi": "10.3390/pr10071274",
+        "authors": [
+          "Martínez",
+          "Cortés",
+          "Miranda"
+        ],
+        "metadata_source": "library"
+      },
+      "support_score": 0.737,
+      "support_scope": "abstract"
+    }
+  ],
+  "summary": {
+    "citations": 84,
+    "group_outliers": 4,
+    "ok": 82,
+    "needs_review": 0,
+    "unresolved": 2,
+    "supported": 4,
+    "weak": 32,
+    "undetermined": 48
+  },
+  "flagged": [
+    {
+      "slot_id": "c004",
+      "sid": "b0007s04",
+      "block_id": "b0007",
+      "block_kind": "paragraph",
+      "section": "1. Introduction",
+      "display": "Adhi et al., 2034",
+      "record_id": null,
+      "mode": "author_year",
+      "status": "unresolved",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "unresolved_citation",
+          "detail": "no record in the library has this author surname and year"
+        }
+      ],
+      "evidence": {
+        "claim": "Moreover, energy consumption, especially in intensified processes, is rarely quantified despite its critical contribution to overall process sustainability (Adhi et al., 2034).",
+        "locator": "src-manuscript/b0007@3225-3401"
+      }
+    },
+    {
+      "slot_id": "c008",
+      "sid": "b0011s03",
+      "block_id": "b0011",
+      "block_kind": "paragraph",
+      "section": "2. Sustainability metrics in organic synthesis",
+      "display": "Prat et al., 2011",
+      "record_id": null,
+      "mode": "author_year",
+      "status": "unresolved",
+      "support": "undetermined",
+      "reasons": [
+        {
+          "code": "unresolved_citation",
+          "detail": "no record in the library has this author surname and year"
+        }
+      ],
+      "evidence": {
+        "claim": "In contrast, PMI considers the total mass of all materials used in the process, including solvents, reagents, and auxiliary substances, relative to the mass of product obtained (Prat et al., 2011).",
+        "locator": "src-manuscript/b0011@5463-5660"
+      }
+    }
+  ],
+  "reasons": {
+    "no_lexical_support": 46,
+    "no_support_in_group": 4,
+    "unresolved_citation": 2,
+    "missing_fields": 5
+  }
+}

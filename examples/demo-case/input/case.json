@@ -1,0 +1,29 @@
+{
+  "case_id": "demo-greemetrics-2026",
+  "task": "Repair the citations in manuscript.md and rebuild a GB/T 7714-2015 numeric reference list from library.bib, merging duplicates and verifying that every citation resolves and matches its claim.",
+  "style": "gbt7714-2015",
+  "citation_system": "numeric",
+  "language": "en",
+  "actions": [
+    "convert",
+    "insert",
+    "renumber",
+    "dedup",
+    "verify"
+  ],
+  "inputs": {
+    "manuscript": "manuscript.md",
+    "library": "library.bib",
+    "corpus_manifest": "corpus-manifest.json"
+  },
+  "output_contract": [
+    "manuscript",
+    "bibliography",
+    "citation_map",
+    "dedup_log",
+    "verification",
+    "uncertainty",
+    "change_log",
+    "qa_report"
+  ]
+}

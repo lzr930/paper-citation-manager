@@ -1,0 +1,83 @@
+# 运行时契约：这个技能在什么环境里、被怎么调用、产出什么
+# 由 scripts/run_all.py 实现；src/reproduce.py 会校验这里声明的限额。
+
+runtime:
+  language: python
+  version: ">=3.9"
+  dependencies: stdlib-only     # 不需要 pip install；见 Dockerfile 与 requirements.txt
+  network: false                # 全程离线：不解析 DOI、不联网核对元数据
+  optional:
+    - render.docx               # 直写 OOXML，不用 python-docx
+    - render.html               # 内嵌 CSS，可直接双击预览
+
+entrypoint:
+  command: >-
+    python scripts/run_all.py
+    --input {input}
+    --work {work}
+    --out {output}
+  inputs:
+    - {input}/case.json                 # 可选：case_id / style / actions / output_contract
+    - {input}/task.md                   # 可选：用于推断样式与动作
+    - {input}/manuscript.(md|txt|tex|pdf)
+    - {input}/library.(bib|ris|json|txt)
+  work: {work}
+  outputs: {output}
+  exit_codes:
+    0: 可用结果（warning 不影响）
+    1: 审计存在 error，result.json 的 status 为 failed
+    2: 参数错误
+    3: 输入不可用（缺稿件 / 缺文献库 / PDF 无文本层）
+
+verify:
+  command: python scripts/selfcheck.py --work {work} --out {output} --input {input}
+  expect: "27/27 checks passed"       # 重放审计 + 19 个故意缺陷
+package_check:
+  command: python src/reproduce.py
+  expect: "11/11 rows passed"         # 预算 / 语法 / 两次运行一致 / 示例一致 / docx
+trace:
+  command: python src/write_trace.py
+  writes: trace/trace.jsonl, results/run.log
+
+budget:
+  requests: 64          # 平台限额
+  wall_seconds: 900
+  tokens: 16384
+  actual:
+    requests: 0         # 离线，无网络调用
+    wall_seconds: 1.0   # 示例案例
+    files: 12           # 交付产物数
+
+limits:
+  files: 50             # 技能资源文件数（不含示例产物）
+  file_bytes: 512000
+  total_bytes: 2097152
+  measured:
+    resources: 27
+    total_kb: 382
+
+artifacts:
+  - manuscript.revised.md      # 改写后的稿件
+  - manuscript.revised.docx    # Word 版本（真实上标）
+  - manuscript.revised.html    # 渲染预览
+  - references.<style>.txt     # 文末参考文献表
+  - references.normalised.bib  # 归一化 BibTeX
+  - citation-map.csv           # 逐条引用映射（14 列）
+  - citation-map.json          # 同上，含 basis 数组
+  - dedup-log.json             # 去重信号与决策
+  - dedup-log.md               # 三张表：合并 / 送审 / 拒绝
+  - verification.json          # 逐条核验判定
+  - change-log.json            # 改动段落 before/after
+  - uncertainty.json           # 待议事项 + limits
+  - result.json                # 汇总（含 qa 与 outputs 哈希）
+  - qa-report.json             # 31 项审计明细
+  - SHA256SUMS                 # 全部文本产物的哈希
+
+styles:
+  - gbt7714-2015
+  - apa-7
+  - vancouver
+
+inputs:
+  manuscript_formats: [markdown, latex, text, pdf]
+  library_formats: [bibtex, ris, csl-json, plain-numbered]
